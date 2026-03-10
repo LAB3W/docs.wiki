@@ -20,6 +20,9 @@ O.Romain.Jaillet-ramey
 - [ZW3B.COM :-: The Web Communication](https://www.zw3b.com/) - The service management platform (Web / FTP / DB).
 - [ZW3B.BLOG :-: The Web Blog](https://www.zw3b.blog/) - Me.
 
+The purpose of these websites is to inform their users with recent content from me and various web platforms ; such as news feeds, documentations, and videos.
+
+I'm going to look into adding the scripts/pages from the GitHub projects to the websites mentioned above.
 
 ### Intersites
 
