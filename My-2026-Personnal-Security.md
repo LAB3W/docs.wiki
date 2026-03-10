@@ -470,6 +470,7 @@ FIDO2 : Fast IDentity Online.
 FIDO prend en charge une gamme complète de technologies d'authentification, y compris la biométrie – empreintes digitales et iris, reconnaissance vocale et faciale – ainsi que les solutions et les normes de communication existantes, telles que les modules de plateforme sécurisée (TPM), les jetons de sécurité USB, les éléments sécurisés intégrés (eSE), les cartes à puce et la communication en champ proche (NFC) - Source WikipediA : https://fr.wikipedia.org/wiki/Alliance_FIDO
 
 CTAP : Client to Authenticator Protocol
+
 MITM : Man-In-The-Middle
 
 
