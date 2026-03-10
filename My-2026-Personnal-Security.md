@@ -386,6 +386,8 @@ MITM : Man-In-The-Middle
 
 ---
 
-@LAB3W/O.Romain.Jaillet-ramey : +33 616****65
+```
+LAB3W/O.Romain.Jaillet-ramey : +33 616****65
 Freelance | Consultant LAMP (W3C.Master : Analyste.SSI/Dev.OpS)
 ZW3B’s LAB3W : The Web’s Laboratory ; Engineering of the Internet.
+```
