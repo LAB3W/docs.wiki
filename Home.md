@@ -10,7 +10,7 @@ O.Romain.Jaillet-ramey
 
 ### Websites
 
-We have different websites to distribute content.
+⏷ We have different websites to distribute content.
 
 - [ZW3B.FR :-: The Web XXI](https://www.zw3b.fr/) - The general platform (News / Docs / Links / Videos).
 - [ZW3B.TV :-: The Web TV](https://www.zw3b.tv/) - The video platform (Standard / YouTube / Dailymotion / UStream).
@@ -20,7 +20,13 @@ We have different websites to distribute content.
 - [ZW3B.COM - The Web Communication platform](https://www.zw3b.com/) - The service management platform (Web / FTP / DB).
 - [ZW3B.BLOG - The Web Blog](https://www.zw3b.blog/) - Me.
 
+
 ### Intersites
+
+<details>
+<summary>The FQDNs of International Sites.</summary>
+
+---
 
 * [SRV.🇨🇦.◕‿◕.ST](https://srv.xn--e77hd.xn--hwgz2tba.st/) 9389::1/64
 Dedicated [Linux Debian](https://www.debian.org/) [Proxmox VM Server](https://www.proxmox.com/) with connection [ASN 16276](https://www.peeringdb.com/asn/16276) [OVHCloud](https://www.ovhcloud.com/) in Montreal (CA), Canada (UTC-4) for Load-balancing Virtual Machine Services.
@@ -34,6 +40,9 @@ Interrupted/Intervention until XX/XX/2026 : Dedicated [Linux Debian](https://www
 [Linux Debian](https://www.debian.org/) [OVHCloud](https://www.ovhcloud.com/) VPS for connection testing [ASN 16276](https://www.peeringdb.com/asn/16276) in London (UK) - Great Britain (UTC+0).
 * [VPS.🇦🇺.IP❤10.WS](https://vps.xn--e77hib.xn--ip10-mw4b.ws/) 1/128
 [Linux Debian](https://www.debian.org/) [OVHCloud](https://www.ovhcloud.com/) VPS for connection testing [ASN 16276](https://www.peeringdb.com/asn/16276) in Sydney, New South Wales, Australia (UTC+11).
+
+</details>
+
 
 ## Documentations 
 
