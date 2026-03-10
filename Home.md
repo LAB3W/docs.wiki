@@ -30,7 +30,7 @@ Interrupted/Intervention until XX/XX/2026 : Dedicated [Linux Debian](https://www
 * [VPS.🇩🇪.IP❤10.WS](https://vps.xn--h77hc.xn--ip10-mw4b.ws/) 1/128
 [Linux Debian](https://www.debian.org/) [OVHCloud](https://www.ovhcloud.com/) VPS for connection testing [ASN 16276](https://www.peeringdb.com/asn/16276) in Frankfurt (DE), Germany (UTC+1).
 * [VPS.🇬🇧.IP❤10.WS](https://vps.xn--f77hja.xn--ip10-mw4b.ws/) 1/128
-[Linux Debian](https://www.debian.org/) [OVHCloud](https://www.ovhcloud.com/) VPS for connection testing [ASN 16276](https://www.peeringdb.com/asn/16276) in London (UK) - Great Britain (UTC+1).
+[Linux Debian](https://www.debian.org/) [OVHCloud](https://www.ovhcloud.com/) VPS for connection testing [ASN 16276](https://www.peeringdb.com/asn/16276) in London (UK) - Great Britain (UTC+0).
 * [VPS.🇦🇺.IP❤10.WS](https://vps.xn--e77hib.xn--ip10-mw4b.ws/) 1/128
 [Linux Debian](https://www.debian.org/) [OVHCloud](https://www.ovhcloud.com/) VPS for connection testing [ASN 16276](https://www.peeringdb.com/asn/16276) in Sydney, New South Wales, Australia (UTC+11).
 
