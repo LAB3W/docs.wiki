@@ -69,7 +69,7 @@ Saisissez la phrase secrète pour /dev/sdd5 :
 Vérifiez la phrase secrète :
 ```
 
-### J'ajoute ma Yubikey pour l'authentification de la clef 
+### J'ajoute ma Yubikey pour l'authentification de la clef USB
 
 #### Avant ; 
 
@@ -82,8 +82,9 @@ J'ai créé la, les clefs OpenSSL de cette manière ; çà crée les fichiers pr
 Ce qui me créait les fichiers "`.ssh/id_ed25519_sk`" (la clef private) et "`.ssh/id_ed25519_sk.pub`" (la clef public). La clef publique doit être dans le fichier "`.ssh/authorized_keys`" des serveurs où je souhaite m'authentifier avec la "Yubikey".
 
 
+### Command "`systemd-cryptenroll`"
 
-### Puis j'ajoute ma "sk" pour l'authentification du disque USB.
+#### Puis j'ajoute ma "sk" pour l'authentification du disque USB.
 
 ```bash
 ⛔🔜 root@srv-fr:~ # systemd-cryptenroll /dev/sdd5 --fido2-device=auto --fido2-with-client-pin=no --fido2-with-user-presence=yes --fido2-with-user-verification=no
@@ -208,13 +209,13 @@ Writing inode tables: done
 Writing superblocks and filesystem accounting information: done
 ```
 
-##### On monte la partition 
+##### On monte la partition :
 
 ```bash
 ⛔🔜 root@srv-fr:~ # mount /dev/mapper/webcrypt /mnt/webcrypt/
 ```
 
-##### Rendu
+##### Rendu de la commande "`df`":
 
 ```bash
 ⛔🔜 root@srv-fr:~ # df -h
@@ -227,18 +228,19 @@ tmpfs                  6,3G    3,1M  6,3G   1% /run
 /dev/mapper/webcrypt   111G    622M  105G   1% /mnt/webcrypt
 ```
 
+### Yubikey 
 
-### LinuxFR / Les bases de l'authentification, clé de sécurité FIDO2 sous Linux et Windows (23 novembre 2025)
+##### LinuxFR / Les bases de l'authentification, clé de sécurité FIDO2 sous Linux et Windows (23 novembre 2025)
 
 https://linuxfr.org/users/usawa/journaux/les-bases-de-l-authentification-cle-de-securite-fido2-sous-linux-et-windows
 
-### Debian-FR / FiDO2 : Web Authentication (WebAuthn) - NFC - Key biometric (mai 2022)
+##### Debian-FR / FiDO2 : Web Authentication (WebAuthn) - NFC - Key biometric (mai 2022)
 
 https://www.debian-fr.org/t/fido2-web-authentication-webauthn-nfc-key-biometric/86564
 
 ----
 
-# Les entrées cachées ?
+###### Les entrées cachées ?
 
 ```bash
 ⛔🔜 root@srv-fr:~ # ls -l /dev/hidraw{0,1,2,3,4}
@@ -248,6 +250,8 @@ crw------- 1 root root 241, 2  9 mars  15:28 /dev/hidraw2
 crw------- 1 root root 241, 3  9 mars  15:28 /dev/hidraw3
 crw------- 1 root root 241, 4 10 mars  16:32 /dev/hidraw4
 ```
+
+#### Command "`fido2-token`"
 
 ```bash
 ⛔🔜 root@srv-fr:~ # fido2-token -L
