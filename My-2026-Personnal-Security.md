@@ -329,7 +329,7 @@ systemd-cryptenroll silently ignores fido2-with-client-pin=no https://github.com
 ###### [Piotr Nowicki's Blog](https://piotrnowicki.com/)
 - [Configuring LUKS to work with YubiKey (June 17, 2024)](https://piotrnowicki.com/posts/2024-06-17/configuring-luks-to-work-with-yubikey/)
 
-## Connexion depuis depuis Windows sur serveur Linux.
+## Connexion depuis Windows sur un serveur Linux.
 
 Pour les non pro Windows -- et non utilisateur de "PowerShell" ;
 
