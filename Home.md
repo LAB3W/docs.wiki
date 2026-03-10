@@ -17,7 +17,7 @@ O.Romain.Jaillet-ramey
 - [ZW3B.EU :-: The Web Europa](https://www.zw3b.eu/) - The summaries and news page.
 - [ZW3B.NET :-: The Web Networks](https://www.zw3b.net/) - The search platform.
 - [ZW3B.APP :-: The Web Applications](https://www.zw3b.app/) - The API management platform.
-- [ZW3B.COM :-: The Web Communication platform](https://www.zw3b.com/) - The service management platform (Web / FTP / DB).
+- [ZW3B.COM :-: The Web Communication](https://www.zw3b.com/) - The service management platform (Web / FTP / DB).
 - [ZW3B.BLOG :-: The Web Blog](https://www.zw3b.blog/) - Me.
 
 
