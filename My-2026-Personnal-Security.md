@@ -59,7 +59,6 @@ Périphérique Amorçage    Début       Fin  Secteurs Taille Id Type
 
 ```bash
 ⛔🔜 root@srv-fr:~ # cryptsetup --verify-passphrase luksFormat /dev/sdd5
-```
 
 ATTENTION !
 ===========
@@ -74,7 +73,9 @@ Vérifiez la phrase secrète :
 
 #### Avant ; j'ai créé la, les clefs OpenSSL de cette manière ; çà crée les fichiers privé et public ; qui ne sont valident et associés seulement à la clef physique (Yubikey) ET à la méthode de l'authentificateur ; exemple par "fingerprint" (Bio) ou "PIN" et/ou "Touch" Only.
 
+```
 ⛔🔜 root@srv-fr:~ # ssh-keygen -t ed25519-sk -O resident -O verify-required -O application=ssh:personalkey -C "orj@lab3w.fr"
+```
 
 Ce qui me créait les fichiers "`.ssh/id_ed25519_sk`" (la clef private) et "`.ssh/id_ed25519_sk.pub`" (la clef public). La clef publique doit être dans le fichier "`.ssh/authorized_keys`" des serveurs où je souhaite m'authentifier avec la "Yubikey".
 
