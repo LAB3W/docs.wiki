@@ -2,7 +2,7 @@ Welcome to the "The Web’s LAB3W" wiki docs.
 
 ## ZW3B’s LAB3W :-: The Web’s Laboratory ; Engineering of the Internet
 
-The domain names ZW3B.(FR|TV|EU|NET|APP|COM|BLOG) are produced by [LAB3W.FR](https://www.lab3w.fr/): Web and Networks Laboratory - Internet Engineering of O.Romain.Jaillet-ramey (LAB3W.ORJ) owner of the websites, specializing in Information System Security analysis, IP network and Web development (Analytse.SSI, Dev.OpS, Web.Dev).
+The domain names ZW3B.(FR|TV|EU|NET|APP|COM|BLOG) are produced by [LAB3W.FR](https://portfolio.lab3w.fr/): Web and Networks Laboratory - Internet Engineering of O.Romain.Jaillet-ramey (LAB3W.ORJ) owner of the websites, specializing in Information System Security analysis, IP network and Web development (Analytse.SSI, Dev.OpS, Web.Dev).
 
 2026 © ZW3B’s LAB3W : The Web’s Laboratory ; Engineering of the Internet
 
