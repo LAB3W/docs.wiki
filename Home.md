@@ -1,6 +1,6 @@
-Welcome to the docs wiki!
+Welcome to the "The Web’s LAB3W" wiki docs.
 
-...
+## ZW3B’s LAB3W :-: The Web’s Laboratory ; Engineering of the Internet
 
 ### Security
 
