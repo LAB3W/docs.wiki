@@ -1,6 +1,6 @@
 ## Protection / Security Hard-Drive and Authentification Yubikey.
 
-Pour tester ma [Yubokey Bio](https://www.yubico.com/de/product/yubikey-bio-series/yubikey-bio/) ; j'ai pensé à utiliser une [clef USB](https://www.amazon.fr/dp/B0FW4MBFMQ?ref=ppx_yo2ov_dt_b_fed_asin_title) que j'ai crypté grâce à [LUKS](https://gitlab.com/cryptsetup/cryptsetup).
+Pour tester ma [Yubikey Bio](https://www.yubico.com/de/product/yubikey-bio-series/yubikey-bio/) ; j'ai pensé à utiliser une [clef USB](https://www.amazon.fr/dp/B0FW4MBFMQ?ref=ppx_yo2ov_dt_b_fed_asin_title) que j'ai crypté grâce à [LUKS](https://gitlab.com/cryptsetup/cryptsetup).
 
 J'ai suivis le tutoriel d'Adrien de LinuxTricks.
 
