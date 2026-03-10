@@ -8,7 +8,7 @@ The domain names ZW3B.(FR|TV|EU|NET|APP|COM|BLOG) are produced by [LAB3W.FR](htt
 
 O.Romain.Jaillet-ramey
 
-#### Websites
+### Websites
 
 We have different websites to distribute content.
 
@@ -19,6 +19,21 @@ We have different websites to distribute content.
 - [ZW3B.APP :-: The Web Applications](https://www.zw3b.app/) - The API management platform.
 - [ZW3B.COM - The Web Communication platform](https://www.zw3b.com/) - The service management platform (Web / FTP / DB).
 
+### Intersites
+
+* [SRV.🇨🇦.◕‿◕.ST](https://srv.xn--e77hd.xn--hwgz2tba.st/) 9389::1/64
+Dedicated [Linux Debian](https://www.debian.org/) [Proxmox VM Server](https://www.proxmox.com/) with connection [ASN 16276](https://www.peeringdb.com/asn/16276) [OVHCloud](https://www.ovhcloud.com/) in Montreal (CA), Canada (UTC-4) for Load-balancing Virtual Machine Services.
+* [SRV.🇫🇷.◕‿◕.ST](https://srv.xn--j77hya.xn--hwgz2tba.st/) 4A00:1AB3::1/70
+Interrupted/Intervention until XX/XX/2026 : Dedicated [Linux Debian](https://www.debian.org/) [Proxmox VM Server](https://www.proxmox.com/) with connection [ASN 3215](https://www.peeringdb.com/asn/3215) [Orange S.A.](https://wholesale.orange.com/france/fr/) in Valdeblore (FR), France (UTC+1) for Load-balancing Virtual Machine Services.
+* [HST.🇫🇷.◕‿◕.ST](https://hst.xn--j77hya.xn--hwgz2tba.st/) 1/128
+[Linux Debian](https://www.debian.org/) [Hostinger](https://www.hostinger.com/) KVM for connection testing [ASN 47583](https://www.peeringdb.com/asn/47583) in Paris (FR), France (UTC+2).
+* [VPS.🇩🇪.IP❤10.WS](https://vps.xn--h77hc.xn--ip10-mw4b.ws/) 1/128
+[Linux Debian](https://www.debian.org/) [OVHCloud](https://www.ovhcloud.com/) VPS for connection testing [ASN 16276](https://www.peeringdb.com/asn/16276) in Frankfurt (DE), Germany (UTC+2).
+* [VPS.🇦🇺.IP❤10.WS](https://vps.xn--e77hib.xn--ip10-mw4b.ws/) 1/128
+[Linux Debian](https://www.debian.org/) [OVHCloud](https://www.ovhcloud.com/) VPS for connection testing [ASN 16276](https://www.peeringdb.com/asn/16276) in Sydney, New South Wales, Australia (UTC+10).
+
+## Documentations 
+
 ### Security
 
 [strongswan](https://github.com/strongswan) / [Discussions](https://github.com/strongswan/strongswan/discussions) / [🔑 How to configure strongSwan v6 Post-Quantum Cryptography NIST compliant](https://github.com/strongswan/strongswan/discussions/2731)
@@ -27,3 +42,7 @@ We have different websites to distribute content.
 #### My 2026 Personnal Security 
 
 * [Protection / Security Hard-Drive and Authentification Yubikey](https://github.com/LAB3W/docs/wiki/My-2026-Personnal-Security)
+
+---
+
+2026 © ZW3B’s LAB3W : The Web’s Laboratory ; Engineering of the Internet 
