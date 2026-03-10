@@ -331,7 +331,7 @@ systemd-cryptenroll silently ignores fido2-with-client-pin=no https://github.com
 
 ## Connexion depuis depuis Windows sur serveur Linux.
 
-Pour les non pro Windows -- et utilisateur de "PowerShell"
+Pour les non pro Windows -- et non utilisateur de "PowerShell" ;
 
 Ce sera plus simple pour moi d'installer "**Git Bash dans Windows**", un émulateur de commandes de type UNIX (avec les barres obliques comme dans Linux) qui comprend un certain nombre d'utilitaires Bash dans un environnement Windows.. 
 
