@@ -185,8 +185,9 @@ Digests:
 
 Maintenant pour pouvoir travailler sur la clef USB ; il faut l'ouvrir (avec la yubi clef ; 2 challenges d'authentifications).
 
-1. Il faut la clef physique ; 
-2. Il faut la Biométrie (ou le Touch).
+> [!NOTE]
+> 1. Il faut la clef physique ; 
+> 2. Il faut la Biométrie (ou le Touch).
 
 #MFA #2FA
 
