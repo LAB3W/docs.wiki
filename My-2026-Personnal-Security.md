@@ -42,7 +42,7 @@ Description: transitional dummy package for cryptsetup-{run,initramfs}
 
 ---
 
-## Ma clef USB (128G) bientôt cryptée et protégée par Biométrie
+## Ma clef USB (128G) cryptée et protégée par Biométrie
 
 ```bash
 ⛔🔜 root@srv-fr:~ # fdisk -l /dev/sdd
