@@ -1,10 +1,15 @@
 ## Protection / Security Hard-Drive and Authentification Yubikey.
 
+Suite à ma question sur Debian-FR / [FiDO2 : Web Authentication (WebAuthn) - NFC - Key biometric (mai 2022)](https://www.debian-fr.org/t/fido2-web-authentication-webauthn-nfc-key-biometric/86564)
+
 Pour tester ma [Yubikey Bio](https://www.yubico.com/de/product/yubikey-bio-series/yubikey-bio/) ; j'ai pensé à utiliser une [clef USB](https://www.amazon.fr/dp/B0FW4MBFMQ?ref=ppx_yo2ov_dt_b_fed_asin_title) que j'ai crypté grâce à [LUKS](https://gitlab.com/cryptsetup/cryptsetup).
 
 J'ai suivis le tutoriel d'Adrien de LinuxTricks.
 
 Linuxtricks.fr / [Cryptsetup : Créer une clé ou un disque USB chiffrée](https://www.linuxtricks.fr/wiki/cryptsetup-creer-une-cle-ou-un-disque-usb-chiffree).
+
+Et pour utiliser ma clef Yubico, j'ai suivis la documentation "[Les bases de l'authentification, clé de sécurité FIDO2 sous Linux et Windows (23 novembre 2025)](https://linuxfr.org/users/usawa/journaux/les-bases-de-l-authentification-cle-de-securite-fido2-sous-linux-et-windows
+)" sur le journal de [Sébastien Rohaut](https://linuxfr.org/users/usawa) sur LinuxFR.org
 
 ### Outils LUKS
 
@@ -227,16 +232,6 @@ tmpfs                  6,3G    3,1M  6,3G   1% /run
 /dev/mapper/usbcrypt    29G     40K   28G   1% /mnt/usbcrypt
 /dev/mapper/webcrypt   111G    622M  105G   1% /mnt/webcrypt
 ```
-
-### Yubikey 
-
-##### LinuxFR / Les bases de l'authentification, clé de sécurité FIDO2 sous Linux et Windows (23 novembre 2025)
-
-https://linuxfr.org/users/usawa/journaux/les-bases-de-l-authentification-cle-de-securite-fido2-sous-linux-et-windows
-
-##### Debian-FR / FiDO2 : Web Authentication (WebAuthn) - NFC - Key biometric (mai 2022)
-
-https://www.debian-fr.org/t/fido2-web-authentication-webauthn-nfc-key-biometric/86564
 
 ----
 
