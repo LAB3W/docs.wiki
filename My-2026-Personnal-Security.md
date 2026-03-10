@@ -341,6 +341,31 @@ Ajouter des clefs publique ; tester votre connexion SSH sur GitHub [https://docs
 
 "`ssh-agent`" "`ssh-add`" fonctionne 😉
 
+Mon fichier "`.profile`" avec l'agent ssh pour sa console : [https://howto.zw3b.fr/linux/reseaux/ssh-scp-par-certificats](https://howto.zw3b.fr/linux/reseaux/ssh-scp-par-certificats)
+
+```MINGW64
+SSH_ENV="$HOME/.ssh/environement"
+function start_agent {
+     echo "Initialising new SSH agent..."
+     /usr/bin/ssh-agent | sed 's/^echo/#echo/' > "${SSH_ENV}"
+     echo succeeded
+     chmod 600 "${SSH_ENV}"
+     . "${SSH_ENV}" > /dev/null
+     /usr/bin/ssh-add;
+}
+
+# Source SSH settings, if applicable
+if [ -f "${SSH_ENV}" ]; then
+     . "${SSH_ENV}" > /dev/null
+    #ps ${SSH_AGENT_PID} doesn't work under cywgin
+     ps -ef | grep ${SSH_AGENT_PID} | grep ssh-agent$ > /dev/null || {
+         start_agent;
+     }
+else
+     start_agent;
+fi
+```
+
 Un exemple avec "Git Bash" depuis Windows : 
 
 ```MINGW64
@@ -364,11 +389,6 @@ permitted by applicable law.
 Last login: Tue Feb 24 12:37:40 2026 from fc01::172:16:0:142
 Tue Feb 24 12:47:15 ⛔🔜 root@srv-ca.lb2:~ #
 ```
-
-Mon fichier "`.profile`" avec l'agent ssh pour sa console : [https://howto.zw3b.fr/linux/reseaux/ssh-scp-par-certificats](https://howto.zw3b.fr/linux/reseaux/ssh-scp-par-certificats)
-
-
-
 
 ##  WebAuthn + FIDO2
 
