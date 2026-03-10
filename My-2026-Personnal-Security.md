@@ -71,7 +71,9 @@ Vérifiez la phrase secrète :
 
 ### J'ajoute ma Yubikey pour l'authentification de la clef 
 
-#### Avant ; j'ai créé la, les clefs OpenSSL de cette manière ; çà crée les fichiers privé et public ; qui ne sont valident et associés seulement à la clef physique (Yubikey) ET à la méthode de l'authentificateur ; exemple par "fingerprint" (Bio) ou "PIN" et/ou "Touch" Only.
+#### Avant ; 
+
+J'ai créé la, les clefs OpenSSL de cette manière ; çà crée les fichiers privé et public ; qui ne sont valident et associés seulement à la clef physique (Yubikey) ET à la méthode de l'authentificateur ; exemple par "fingerprint" (Bio) ou "PIN" et/ou "Touch" Only.
 
 ```
 ⛔🔜 root@srv-fr:~ # ssh-keygen -t ed25519-sk -O resident -O verify-required -O application=ssh:personalkey -C "orj@lab3w.fr"
