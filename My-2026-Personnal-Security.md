@@ -181,22 +181,34 @@ Digests:
                     9d 4c 47 a1 4e 5c d5 36 f9 09 94 0c 71 32 2c 64
 ```
 
-##### On ouvre la partition cryptée LUKS - pour ensuite la formater ; comme l'on souhaite.
+##### On ouvre la partition cryptée LUKS - pour ensuite la formater ;
 
-Maintenant pour pouvoir travailler sur la clef ; il faut l'ouvrir (avec la clef ; 2 challenges d'authentifications ; 1. Il faut la clef physique ; 2. Il faut la Biométrie (ou le Touch). 
+Maintenant pour pouvoir travailler sur la clef USB ; il faut l'ouvrir (avec la yubi clef ; 2 challenges d'authentifications).
+
+1. Il faut la clef physique ; 
+2. Il faut la Biométrie (ou le Touch).
+
+#MFA #2FA
+
+On lance la commande pour "ouvrir" la partition cryptée et protégé par Biométrie.
 
 ```bash
 ⛔🔜 root@srv-fr:~ # cryptsetup luksOpen /dev/sdd5 webcrypt
 Asking FIDO2 token for authentication.
 👆 Please confirm presence on security token to unlock.
-mar. mars 10 17:07:25 ⛔🔜 root@srv-fr:~ # ll /dev/mapper/
+```
+
+On vérifie que le token est ouvert par le disque :
+
+```bash
+⛔🔜 root@srv-fr:~ # ll /dev/mapper/
 total 0
 crw------- 1 root root 10, 236  9 mars  15:28 control
 lrwxrwxrwx 1 root root       7 10 mars  16:29 usbcrypt -> ../dm-0
 lrwxrwxrwx 1 root root       7 10 mars  17:07 webcrypt -> ../dm-1
 ```
 
-##### On formate la partition en Linux (ext4)
+##### On formate la partition en File System Linux (ext4)
 
 On peut maintenant formater la clef ; J'ai ajouter l'option "avoir un journal ext4" ; sinon je n'arrivais pas à "`mount -t ext4 ...`"
 
