@@ -42,7 +42,7 @@ Description: transitional dummy package for cryptsetup-{run,initramfs}
 
 ---
 
-## Ma clef USB (128G)
+## Ma clef USB (128G) bientôt cryptée et protégée par Biométrie
 
 ```bash
 ⛔🔜 root@srv-fr:~ # fdisk -l /dev/sdd
@@ -190,7 +190,7 @@ Maintenant pour pouvoir travailler sur la clef USB ; il faut l'ouvrir (avec la y
 
 #MFA #2FA
 
-On lance la commande pour "ouvrir" la partition cryptée et protégé par Biométrie.
+On lance la commande pour "ouvrir" la partition cryptée et protégée par Biométrie.
 
 ```bash
 ⛔🔜 root@srv-fr:~ # cryptsetup luksOpen /dev/sdd5 webcrypt
