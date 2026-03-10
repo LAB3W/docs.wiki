@@ -2,7 +2,7 @@
 
 Pour tester ma [Yubokey Bio](https://www.yubico.com/de/product/yubikey-bio-series/yubikey-bio/) ; j'ai pensé à utiliser une [clef USB](https://www.amazon.fr/dp/B0FW4MBFMQ?ref=ppx_yo2ov_dt_b_fed_asin_title) que j'ai crypté grâce à [LUKS](https://gitlab.com/cryptsetup/cryptsetup).
 
-J'ai suivis le tutoriel d'Adrien de LinuxTriks.
+J'ai suivis le tutoriel d'Adrien de LinuxTricks.
 
 Linuxtricks.fr / [Cryptsetup : Créer une clé ou un disque USB chiffrée](https://www.linuxtricks.fr/wiki/cryptsetup-creer-une-cle-ou-un-disque-usb-chiffree).
 
