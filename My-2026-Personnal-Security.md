@@ -89,7 +89,7 @@ Ce qui me créait les fichiers "`.ssh/id_ed25519_sk`" (la clef private) et "`.ss
 
 ### Command "`systemd-cryptenroll`"
 
-#### Puis j'ajoute ma "sk" pour l'authentification du disque USB.
+#### Puis j'ajoute ma "sk" (secure key) pour l'authentification du disque USB.
 
 ```bash
 ⛔🔜 root@srv-fr:~ # systemd-cryptenroll /dev/sdd5 --fido2-device=auto --fido2-with-client-pin=no --fido2-with-user-presence=yes --fido2-with-user-verification=no
@@ -101,7 +101,7 @@ Generating secret key on FIDO2 security token.
 New FIDO2 token enrolled as key slot 1.
 ```
 
-#### Information LUKS de la clef USB 
+#### Information "LUKS" de la clef USB 
 
 ```bash
 ⛔🔜 root@srv-fr:~ # cryptsetup luksDump /dev/sdd5
@@ -198,7 +198,7 @@ Asking FIDO2 token for authentication.
 👆 Please confirm presence on security token to unlock.
 ```
 
-On vérifie que le token est ouvert par le disque :
+On vérifie que le token est ouvert pour le disque :
 
 ```bash
 ⛔🔜 root@srv-fr:~ # ll /dev/mapper/
@@ -210,7 +210,7 @@ lrwxrwxrwx 1 root root       7 10 mars  17:07 webcrypt -> ../dm-1
 
 ##### On formate la partition en File System Linux (ext4)
 
-On peut maintenant formater la clef ; J'ai ajouter l'option "avoir un journal ext4" ; sinon je n'arrivais pas à "`mount -t ext4 ...`"
+On peut maintenant formater la clef ; J'ai ajouté l'option "avoir un journal ext4" ; sinon je n'arrivais pas à "`mount -t ext4 ...`"
 
 ```bash
 ⛔🔜 root@srv-fr:~ # mke2fs -t ext4 -O ^has_journal /dev/mapper/webcrypt
@@ -226,7 +226,7 @@ Writing inode tables: done
 Writing superblocks and filesystem accounting information: done
 ```
 
-##### On monte la partition :
+##### On monte la partition cryptée et ouverte dans un dossier :
 
 ```bash
 ⛔🔜 root@srv-fr:~ # mount /dev/mapper/webcrypt /mnt/webcrypt/
@@ -463,10 +463,11 @@ Modern Web Authentication with PHP and JavaScript
 
 ---
 
+LUKS : Linux Unified Key Setup
+
 FIDO2 : Fast IDentity Online.
 
 FIDO prend en charge une gamme complète de technologies d'authentification, y compris la biométrie – empreintes digitales et iris, reconnaissance vocale et faciale – ainsi que les solutions et les normes de communication existantes, telles que les modules de plateforme sécurisée (TPM), les jetons de sécurité USB, les éléments sécurisés intégrés (eSE), les cartes à puce et la communication en champ proche (NFC) - Source WikipediA : https://fr.wikipedia.org/wiki/Alliance_FIDO
-
 
 CTAP : Client to Authenticator Protocol
 MITM : Man-In-The-Middle
