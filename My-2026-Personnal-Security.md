@@ -314,6 +314,61 @@ max samples: 16
 
 ---
 
+##### Links : 
+
+systemd-cryptenroll silently ignores fido2-with-client-pin=no https://github.com/systemd/systemd/issues/27971
+
+- https://packages.debian.org/sid/admin/yubikey-luks
+- https://doc.ycharbi.fr/index.php/Cryptsetup
+- https://wiki.archlinux.org/title/Systemd-cryptenroll
+- https://www.yubico.com/start
+
+###### [Kranzes](https://gist.github.com/Kranzes) 
+- [SSH Resident Key Guide](https://gist.github.com/Kranzes/be4fffba5da3799ee93134dc68a4c67b)
+
+###### [Piotr Nowicki's Blog](https://piotrnowicki.com/)
+- [Configuring LUKS to work with YubiKey (June 17, 2024)](https://piotrnowicki.com/posts/2024-06-17/configuring-luks-to-work-with-yubikey/)
+
+## Connexion depuis depuis Windows sur serveur Linux.
+
+Pour les non pro Windows -- et utilisateur de "PowerShell"
+
+Ce sera plus simple pour moi d'installer "**Git Bash dans Windows**", un émulateur de commandes de type UNIX (avec les barres obliques comme dans Linux) qui comprend un certain nombre d'utilitaires Bash dans un environnement Windows.. 
+
+Installation : [https://git-scm.com/install/windows](https://git-scm.com/install/windows)
+
+Ajouter des clefs publique ; tester votre connexion SSH sur GitHub [https://docs.github.com/.../testing-your-ssh-connection](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection)
+
+"`ssh-agent`" "`ssh-add`" fonctionne 😉
+
+Un exemple avec "Git Bash" depuis Windows : 
+
+```MINGW64
+ORJ@win11 MINGW64 /
+$ source .profile
+Initialising new SSH agent...
+succeeded
+Enter passphrase for /c/Users/ORJ/.ssh/id_ed25519_sk:
+Identity added: /c/Users/ORJ/.ssh/id_ed25519_sk (orj@lab3w.fr)
+```
+
+```MINGW64
+ORJ@win11 MINGW64 /
+$ ssh root@fc00:5300:60:9389:15:2:0:1
+Linux lb2 6.1.0-31-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.1.128-1 (2025-02-07) x86_64
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+Last login: Tue Feb 24 12:37:40 2026 from fc01::172:16:0:142
+Tue Feb 24 12:47:15 ⛔🔜 root@srv-ca.lb2:~ #
+```
+
+Mon fichier "`.profile`" avec l'agent ssh pour sa console : [https://howto.zw3b.fr/linux/reseaux/ssh-scp-par-certificats](https://howto.zw3b.fr/linux/reseaux/ssh-scp-par-certificats)
+
+
+
 
 ##  WebAuthn + FIDO2
 
