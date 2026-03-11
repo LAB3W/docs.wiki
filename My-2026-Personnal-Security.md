@@ -545,7 +545,9 @@ LUKS : Linux Unified Key Setup
 
 FIDO2 : Fast IDentity Online.
 
-FIDO supports a full range of authentication technologies, including biometrics – fingerprint and iris scanning, voice and facial recognition – as well as existing communication solutions and standards, such as Trusted Platform Modules (TPMs), USB security tokens, Embedded Secure Elements (eSEs), smart cards, and Near Field Communication (NFC). – Source: WikipediaA: https://en.wikipedia.org/wiki/Alliance_FIDO
+FIDO supports a full range of authentication technologies, including biometrics – fingerprint and iris scanning, voice and facial recognition – as well as existing communication solutions and standards, such as Trusted Platform Modules (TPMs), USB security tokens, Embedded Secure Elements (eSEs), smart cards, and Near Field Communication (NFC). 
+
+– Source: WikipediA: https://en.wikipedia.org/wiki/Alliance_FIDO
 
 CTAP : Client to Authenticator Protocol
 
