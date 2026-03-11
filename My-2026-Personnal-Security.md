@@ -500,13 +500,13 @@ W3C Recommendation / Web Authentication: An API for accessing Public Key Credent
 
 ### 
 
-###### Korben.info
+###### [Korben.info](https://korben.info)
 
 - [🇫🇷 Bypassing FIDO2 protection via a simple MITM attack (May 6, 2024)](https://korben.info/contourner-protections-cookies-faille-authentification-moderne.html)
 
 - [🇫🇷 Pocket ID - L'auth par passkey pour votre homelab (8 mars 2026)](https://korben.info/pocket-id-auth-oidc-passkey.html)
 
-###### Bortzmeyer
+###### [Stéphane Bortzmeyer](https://bortzmeyer.org)
 
 - [🇫🇷 Jouons et sécurisons avec une clé FIDO2/WebAuthn 5 (29 janvier 2024)](https://www.bortzmeyer.org/fido2-webauthn.html)
 
