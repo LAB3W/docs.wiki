@@ -1,17 +1,17 @@
 ## Protection / Security Hard-Drive and Authentification Yubikey.
 
-Suite à ma question sur Debian-FR / [FiDO2 : Web Authentication (WebAuthn) - NFC - Key biometric (mai 2022)](https://www.debian-fr.org/t/fido2-web-authentication-webauthn-nfc-key-biometric/86564)
+Following my question on Debian-FR / [🇫🇷 FiDO2: Web Authentication (WebAuthn) - NFC - Key biometric (May 2022)](https://www.debian-fr.org/t/fido2-web-authentication-webauthn-nfc-key-biometric/86564)
 
-Pour tester ma [Yubikey Bio](https://www.yubico.com/de/product/yubikey-bio-series/yubikey-bio/) ; j'ai pensé à utiliser une [clef USB](https://www.amazon.fr/dp/B0FW4MBFMQ?ref=ppx_yo2ov_dt_b_fed_asin_title) que j'ai crypté grâce à [LUKS](https://gitlab.com/cryptsetup/cryptsetup).
+To test my [Yubikey Bio](https://www.yubico.com/de/product/yubikey-bio-series/yubikey-bio/) ; I thought of using a [USB key](https://www.amazon.fr/dp/B0FW4MBFMQ?ref=ppx_yo2ov_dt_b_fed_asin_title) which I encrypted using [LUKS](https://gitlab.com/cryptsetup/cryptsetup).
 
-J'ai suivis le tutoriel d'Adrien de LinuxTricks.
+I followed Adrien's tutorial from LinuxTricks.
 
-Linuxtricks.fr / [Cryptsetup : Créer une clé ou un disque USB chiffrée](https://www.linuxtricks.fr/wiki/cryptsetup-creer-une-cle-ou-un-disque-usb-chiffree).
+Linuxtricks.fr / [🇫🇷 Cryptsetup: Create an encrypted USB drive or disk](https://www.linuxtricks.fr/wiki/cryptsetup-creer-une-cle-ou-un-disque-usb-chiffree).
 
-Et pour utiliser ma clef Yubico, j'ai suivis la documentation "[Les bases de l'authentification, clé de sécurité FIDO2 sous Linux et Windows (23 novembre 2025)](https://linuxfr.org/users/usawa/journaux/les-bases-de-l-authentification-cle-de-securite-fido2-sous-linux-et-windows
-)" sur le journal de [Sébastien Rohaut](https://linuxfr.org/users/usawa) sur LinuxFR.org
+And to use my Yubico key, I followed the documentation "[🇫🇷 The basics of authentication, FIDO2 security key under Linux and Windows (November 23, 2025)](https://linuxfr.org/users/usawa/journaux/les-bases-de-l-authentification-cle-de-securite-fido2-sous-linux-et-windows
+)" on [Sébastien Rohaut's](https://linuxfr.org/users/usawa) blog on LinuxFR.org.
 
-### Outils LUKS
+### Tools LUKS
 
 ```bash
 ⛔🔜 root@srv-fr:~ # apt show cryptsetup
@@ -34,7 +34,7 @@ Description: transitional dummy package for cryptsetup-{run,initramfs}
  once no other package depends on it.
 ```
 
-### Outils FIDO2
+### Tools FIDO2
 
 ```bash
 ⛔🔜 root@srv-fr:~ # apt install fido2-tools pamu2fcfg libpam-u2f
@@ -116,7 +116,7 @@ Device Descriptor:
 Device Status:     0x0000
   (Bus Powered)
 ```
-## Ma clef USB (128G) cryptée et protégée par Biométrie
+## My USB key (128GB) is encrypted and protected by biometrics.
 
 ```bash
 ⛔🔜 root@srv-fr:~ # fdisk -l /dev/sdd
@@ -134,7 +134,7 @@ Périphérique Amorçage    Début       Fin  Secteurs Taille Id Type
 /dev/sdd5             10489856 245759999 235270144 112,2G 83 Linux
 ```
 
-### Transformer la partition "`/dev/sdd5`" en partition cryptée 
+### Convert the partition "`/dev/sdd5`" into an encrypted partition 
 
 ```bash
 ⛔🔜 root@srv-fr:~ # cryptsetup --verify-passphrase luksFormat /dev/sdd5
@@ -148,22 +148,21 @@ Saisissez la phrase secrète pour /dev/sdd5 :
 Vérifiez la phrase secrète :
 ```
 
-### J'ajoute ma Yubikey pour l'authentification de la clef USB
+### I'm adding my YubiKey for USB key authentication.
 
-#### Avant ; 
+#### Before ; 
 
-J'ai créé la, les clefs OpenSSL de cette manière ; çà crée les fichiers privé et public ; qui ne sont valident et associés seulement à la clef physique (Yubikey) ET à la méthode de l'authentificateur ; exemple par "fingerprint" (Bio) ou "PIN" et/ou "Touch" Only.
+I created the OpenSSL keys in this way; it creates the private and public files; which are valid and associated only with the physical key (Yubikey) AND the authenticator method; for example by "fingerprint" (Bio) or "PIN" and/or "Touch" Only.
 
 ```
 ⛔🔜 root@srv-fr:~ # ssh-keygen -t ed25519-sk -O resident -O verify-required -O application=ssh:personalkey -C "orj@lab3w.fr"
 ```
 
-Ce qui me créait les fichiers "`.ssh/id_ed25519_sk`" (la clef private) et "`.ssh/id_ed25519_sk.pub`" (la clef public). La clef publique doit être dans le fichier "`.ssh/authorized_keys`" des serveurs où je souhaite m'authentifier avec la "Yubikey".
-
+This created the files "`.ssh/id_ed25519_sk`" (the private key) and "`.ssh/id_ed25519_sk.pub`" (the public key). The public key must be in the "`.ssh/authorized_keys`" file of the servers where I want to authenticate with the "Yubikey".
 
 ### Command "`systemd-cryptenroll`"
 
-#### Puis j'ajoute ma "sk" (secure key) pour l'authentification du disque USB.
+#### Then I add my "sk" (secure key) for USB disk authentication.
 
 ```bash
 ⛔🔜 root@srv-fr:~ # systemd-cryptenroll /dev/sdd5 --fido2-device=auto --fido2-with-client-pin=no --fido2-with-user-presence=yes --fido2-with-user-verification=no
@@ -175,7 +174,7 @@ Generating secret key on FIDO2 security token.
 New FIDO2 token enrolled as key slot 1.
 ```
 
-#### Information "LUKS" de la clef USB 
+#### "LUKS" information from the USB key
 
 ```bash
 ⛔🔜 root@srv-fr:~ # cryptsetup luksDump /dev/sdd5
@@ -255,17 +254,17 @@ Digests:
                     9d 4c 47 a1 4e 5c d5 36 f9 09 94 0c 71 32 2c 64
 ```
 
-##### On ouvre la partition cryptée LUKS - pour ensuite la formater ;
+##### We open the encrypted LUKS partition - and then format it;
 
-Maintenant pour pouvoir travailler sur la clef USB ; il faut l'ouvrir (avec la yubi clef ; 2 challenges d'authentifications).
+Now in order to work on the USB key; it must be opened (with the Yubi key; 2 authentication challenges).
 
 > [!NOTE]
-> 1. Il faut la clef physique ; 
-> 2. Il faut la Biométrie (ou le Touch).
+> 1. The physical key is needed;
+> 2. Biometrics (or Touch) is required.
 
 #MFA #2FA
 
-On lance la commande pour "ouvrir" la partition cryptée et protégée par Biométrie.
+We launch the command to "open" the encrypted partition protected by Biometrics.
 
 ```bash
 ⛔🔜 root@srv-fr:~ # cryptsetup luksOpen /dev/sdd5 webcrypt
@@ -273,7 +272,7 @@ Asking FIDO2 token for authentication.
 👆 Please confirm presence on security token to unlock.
 ```
 
-On vérifie que le token est ouvert pour le disque :
+We verify that the token is open for the disk:
 
 ```bash
 ⛔🔜 root@srv-fr:~ # ll /dev/mapper/
@@ -283,9 +282,9 @@ lrwxrwxrwx 1 root root       7 10 mars  16:29 usbcrypt -> ../dm-0
 lrwxrwxrwx 1 root root       7 10 mars  17:07 webcrypt -> ../dm-1
 ```
 
-##### On formate la partition en File System Linux (ext4)
+##### We format the partition in File System Linux (ext4)
 
-On peut maintenant formater la clef ; J'ai ajouté l'option "avoir un journal ext4" ; sinon je n'arrivais pas à "`mount -t ext4 ...`"
+We can now format the key ; I added the "have an ext4 journal" option; otherwise I couldn't get "`mount -t ext4 ...`"
 
 ```bash
 ⛔🔜 root@srv-fr:~ # mke2fs -t ext4 -O ^has_journal /dev/mapper/webcrypt
@@ -301,13 +300,13 @@ Writing inode tables: done
 Writing superblocks and filesystem accounting information: done
 ```
 
-##### On monte la partition cryptée et ouverte dans un dossier :
+##### We mount the encrypted partition and open it in a folder:
 
 ```bash
 ⛔🔜 root@srv-fr:~ # mount /dev/mapper/webcrypt /mnt/webcrypt/
 ```
 
-##### Rendu de la commande "`df`":
+##### Output of the "`df`" command:
 
 ```bash
 ⛔🔜 root@srv-fr:~ # df -h
@@ -322,7 +321,7 @@ tmpfs                  6,3G    3,1M  6,3G   1% /run
 
 ----
 
-###### Les entrées cachées ?
+###### Hidden entrances?
 
 ```bash
 ⛔🔜 root@srv-fr:~ # ls -l /dev/hidraw{0,1,2,3,4}
