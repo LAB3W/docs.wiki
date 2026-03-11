@@ -415,19 +415,19 @@ systemd-cryptenroll silently ignores fido2-with-client-pin=no https://github.com
 ###### [Piotr Nowicki's Blog](https://piotrnowicki.com/)
 - [Configuring LUKS to work with YubiKey (June 17, 2024)](https://piotrnowicki.com/posts/2024-06-17/configuring-luks-to-work-with-yubikey/)
 
-## Connexion depuis Windows sur un serveur Linux.
+## SSH connection from Windows to a Linux server.
 
-Pour les non pro Windows -- et non utilisateur de "PowerShell" ;
+For those who aren't Windows experts—and don't use PowerShell :
 
-Ce sera plus simple pour moi d'installer "**Git Bash dans Windows**", un émulateur de commandes de type UNIX (avec les barres obliques comme dans Linux) qui comprend un certain nombre d'utilitaires Bash dans un environnement Windows.. 
+It will be simpler for me to install "Git Bash in Windows," a UNIX-style command emulator (with slashes like in Linux) that includes several Bash utilities in a Windows environment. 
 
 Installation : [https://git-scm.com/install/windows](https://git-scm.com/install/windows)
 
-Ajouter des clefs publique ; tester votre connexion SSH sur GitHub [https://docs.github.com/.../testing-your-ssh-connection](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection)
+Add public keys ; test your SSH connection on GitHub [https://docs.github.com/.../testing-your-ssh-connection](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection)
 
-"`ssh-agent`" "`ssh-add`" fonctionne 😉
+"`ssh-agent`" "`ssh-add`" work 😉
 
-Mon fichier "`.profile`" avec l'agent ssh pour sa console : [https://howto.zw3b.fr/linux/reseaux/ssh-scp-par-certificats](https://howto.zw3b.fr/linux/reseaux/ssh-scp-par-certificats)
+My "`.profile`" file with the ssh agent for its console: [🇫🇷 https://howto.zw3b.fr/linux/reseaux/ssh-scp-par-certificats](https://howto.zw3b.fr/linux/reseaux/ssh-scp-par-certificats)
 
 ```MINGW64
 SSH_ENV="$HOME/.ssh/environement"
@@ -452,7 +452,7 @@ else
 fi
 ```
 
-Un exemple avec "Git Bash" depuis Windows : 
+An example using "Git Bash" from Windows :
 
 ```MINGW64
 ORJ@win11 MINGW64 /
@@ -485,13 +485,13 @@ W3C Recommendation / Web Authentication: An API for accessing Public Key Credent
 
 ###### Korben.info
 
-- Contourner la protection FIDO2 via une simple attaque MITM (6 mai 2024) https://korben.info/contourner-protections-cookies-faille-authentification-moderne.html
+- [🇫🇷 Bypassing FIDO2 protection via a simple MITM attack (May 6, 2024)](https://korben.info/contourner-protections-cookies-faille-authentification-moderne.html)
 
-- Pocket ID - L'auth par passkey pour votre homelab (8 mars 2026) https://korben.info/pocket-id-auth-oidc-passkey.html
+- [🇫🇷 Pocket ID - L'auth par passkey pour votre homelab (8 mars 2026)](https://korben.info/pocket-id-auth-oidc-passkey.html)
 
 ###### Bortzmeyer
 
-- Jouons et sécurisons avec une clé FIDO2/WebAuthn 5 (29 janvier 2024) https://www.bortzmeyer.org/fido2-webauthn.html
+- [🇫🇷 Jouons et sécurisons avec une clé FIDO2/WebAuthn 5 (29 janvier 2024)](https://www.bortzmeyer.org/fido2-webauthn.html)
 
 
 ### PingIdentity / Token Binding Comprendre son Concept et son Fonctionnement (25 févr. 2019)
@@ -541,7 +541,7 @@ LUKS : Linux Unified Key Setup
 
 FIDO2 : Fast IDentity Online.
 
-FIDO prend en charge une gamme complète de technologies d'authentification, y compris la biométrie – empreintes digitales et iris, reconnaissance vocale et faciale – ainsi que les solutions et les normes de communication existantes, telles que les modules de plateforme sécurisée (TPM), les jetons de sécurité USB, les éléments sécurisés intégrés (eSE), les cartes à puce et la communication en champ proche (NFC) - Source WikipediA : https://fr.wikipedia.org/wiki/Alliance_FIDO
+FIDO supports a full range of authentication technologies, including biometrics – fingerprint and iris scanning, voice and facial recognition – as well as existing communication solutions and standards, such as Trusted Platform Modules (TPMs), USB security tokens, Embedded Secure Elements (eSEs), smart cards, and Near Field Communication (NFC). – Source: WikipediaA: https://en.wikipedia.org/wiki/Alliance_FIDO
 
 CTAP : Client to Authenticator Protocol
 
