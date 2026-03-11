@@ -148,13 +148,23 @@ Saisissez la phrase secrète pour /dev/sdd5 :
 Vérifiez la phrase secrète :
 ```
 
+```bash
+⛔🔜 root@srv-fr:~ # lsblk -f /dev/sdd
+NAME         FSTYPE      FSVER LABEL UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
+sdd
+├─sdd1       vfat        FAT32       C7ED-E92F
+├─sdd2
+└─sdd5       crypto_LUKS 2           5be8bdac-0134-4720-9a20-ac363859f090
+  └─webcrypt ext4        1.0         9d99e696-eba7-42fe-a3ef-748201749f92  104,1G     1% /mnt/webcrypt
+```
+
 ### I'm adding my YubiKey for USB key authentication.
 
 #### Before ; 
 
 I created the OpenSSL keys in this way; it creates the private and public files; which are valid and associated only with the physical key (Yubikey) AND the authenticator method; for example by "fingerprint" (Bio) or "PIN" and/or "Touch" Only.
 
-```
+```bash
 ⛔🔜 root@srv-fr:~ # ssh-keygen -t ed25519-sk -O resident -O verify-required -O application=ssh:personalkey -C "orj@lab3w.fr"
 ```
 
