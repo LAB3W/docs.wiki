@@ -148,6 +148,8 @@ Saisissez la phrase secrète pour /dev/sdd5 :
 Vérifiez la phrase secrète :
 ```
 
+The end ; the return of the "`lsblk`" command to obtain the list and characteristics of the disk and its partitions.
+
 ```bash
 ⛔🔜 root@srv-fr:~ # lsblk -f /dev/sdd
 NAME         FSTYPE      FSVER LABEL UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
@@ -412,12 +414,13 @@ max samples: 16
 
 ##### Links : 
 
-systemd-cryptenroll silently ignores fido2-with-client-pin=no https://github.com/systemd/systemd/issues/27971
-
 - https://packages.debian.org/sid/admin/yubikey-luks
 - https://doc.ycharbi.fr/index.php/Cryptsetup
 - https://wiki.archlinux.org/title/Systemd-cryptenroll
+  - systemd-cryptenroll silently ignores fido2-with-client-pin=no https://github.com/systemd/systemd/issues/27971
 - https://www.yubico.com/start
+- https://debian-facile.org/doc:systeme:lsblk
+
 
 ###### [Kranzes](https://gist.github.com/Kranzes) 
 - [SSH Resident Key Guide](https://gist.github.com/Kranzes/be4fffba5da3799ee93134dc68a4c67b)
