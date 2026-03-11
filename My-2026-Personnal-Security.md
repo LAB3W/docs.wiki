@@ -9,7 +9,7 @@ I followed Adrien's tutorial from LinuxTricks.
 Linuxtricks.fr / [🇫🇷 Cryptsetup: Create an encrypted USB drive or disk](https://www.linuxtricks.fr/wiki/cryptsetup-creer-une-cle-ou-un-disque-usb-chiffree).
 
 And to use my Yubico key, I followed the documentation "[🇫🇷 The basics of authentication, FIDO2 security key under Linux and Windows (November 23, 2025)](https://linuxfr.org/users/usawa/journaux/les-bases-de-l-authentification-cle-de-securite-fido2-sous-linux-et-windows
-)" on [Sébastien Rohaut's](https://linuxfr.org/users/usawa) blog on LinuxFR.org.
+)" on [Sébastien Rohaut's](https://linuxfr.org/users/usawa) journal on LinuxFR.org.
 
 ### Tools LUKS
 
