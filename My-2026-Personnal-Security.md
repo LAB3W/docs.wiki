@@ -476,6 +476,10 @@ Last login: Tue Feb 24 12:37:40 2026 from fc01::172:16:0:142
 Tue Feb 24 12:47:15 ⛔🔜 root@srv-ca.lb2:~ #
 ```
 
+## SSH connection from PuTTy to a Linux server.
+
+TBS-Certificates.co.uk / [Convert a base64 private key (pem) `.pkey` to a `.ppk` file for Putty](https://www.tbs-certificats.com/FAQ/fr/openssl-pkey-pem-vers-ppk-putty.html)
+
 ##  WebAuthn + FIDO2
 
 W3C Recommendation / Web Authentication: An API for accessing Public Key Credentials Level 2 (8 April 2021) https://www.w3.org/TR/webauthn-2/
