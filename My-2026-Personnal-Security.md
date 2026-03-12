@@ -437,19 +437,26 @@ Delete a credential with a particular credential ID :
 
 Infos on this page : developers.yubico / [CTAP 2.1 Feature Reference: Enterprise Authentication and Credential Management](https://developers.yubico.com/CTAP/CTAP2.1.html) and on [Yubico / libfido2 / discussions / 801](https://github.com/Yubico/libfido2/discussions/801#discussioncomment-9067415) answered by [@LDVG](https://github.com/LDVG).
 
----
+<details>
+<summary>For infos (« uvopt+id » - « uvopt » - « uvreq »)</summary>
 
-For infos exemples (`uvopt+id` - `uvopt` - `uvreq`) : 
+`uvopt+id` - `uvopt` - `uvreq`
 
 ```bash
 ⛔🔜 root@srv-fr:~ # fido2-token -L -k login.microsoft.com /dev/hidraw4
-00: zBe9X....................................................Sok4Qv O Romain Jaillet-ramey TUY6......................................ALW2iM= es256 uvopt
+00: zBe9X..........Sok4Qv O Romain Jaillet-ramey TUY6..........ALW2iM= es256 uvopt
+```
+
+```bash
+⛔🔜 root@srv-fr:~ # fido2-token -L -k ssh: /dev/hidraw4
+00: O5szde2wz......cZ+JUc3p openssh AAAAA......AAAAAAAAAA= eddsa uvopt+id
 ```
 
 ```bash
 ⛔🔜 root@srv-fr:~ # fido2-token -L -k ssh:personalkey /dev/hidraw4
-00: ZdfN9....................................................tgQvQae openssh AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA= eddsa uvreq
+00: ZdfN9.........tgQvQae openssh AAAAA......AAAAAAAAAA= eddsa uvreq
 ```
+</details>
 
 ##### To create a PIN (maximum 63 alphanumeric characters) for your YubiKey.
 
