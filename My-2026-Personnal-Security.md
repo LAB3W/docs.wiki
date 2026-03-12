@@ -435,7 +435,7 @@ Delete a credential with a particular credential ID :
 ⛔🔜 root@srv-fr:~ # fido2-token -D -i "O5szde2wz2JNksva9+CPOxatLw5tOziBa3pYiUU35RT4ZB7KzZyuA55xcZ+JUc3p" /dev/hidraw4
 ```
 
-Infos on this page : developers.yubico / [CTAP 2.1 Feature Reference: Enterprise Authentication and Credential Management](https://developers.yubico.com/CTAP/CTAP2.1.html) and on [Yubico / libfido2 / discussions / 801](https://github.com/Yubico/libfido2/discussions/801) by [@LDVG](https://github.com/LDVG).
+Infos on this page : developers.yubico / [CTAP 2.1 Feature Reference: Enterprise Authentication and Credential Management](https://developers.yubico.com/CTAP/CTAP2.1.html) and on [Yubico / libfido2 / discussions / 801](https://github.com/Yubico/libfido2/discussions/801#discussioncomment-9067415) answered by [@LDVG](https://github.com/LDVG).
 
 ##### To create a PIN (maximum 63 alphanumeric characters) for your YubiKey.
 
