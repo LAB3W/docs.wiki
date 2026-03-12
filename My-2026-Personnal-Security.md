@@ -409,6 +409,32 @@ max samples: 16
 
 `-I -k rp_id -i cred_id device`
 
+##### To list discoverable credentials stored on a device :
+
+```bash
+⛔🔜 root@srv-fr:~ # fido2-token -L -r /dev/hidraw4
+00: NWye1K..................................CIE= login.microsoft.com
+01: 4wYQ6KFiEVlg/h7CI+ZSnJ9LboAgDcteXDIcivHisb8= ssh:
+02: ew6Fwn..................................eBA= ssh:personalkey
+```
+
+##### To delete a discoverable credential, use the `-D` option and specify its base64-encoded credential ID with `-i` :
+
+```bash
+⛔🔜 root@srv-fr:~ # echo "4wYQ6KFiEVlg/h7CI+ZSnJ9LboAgDcteXDIcivHisb8" | base64
+NHdZUTZLRmlFVmxnL2g3Q0krWlNuSjlMYm9BZ0RjdGVYREljaXZIaXNiOAo=
+
+⛔🔜 root@srv-fr:~ # fido2-token -D -i "NHdZUTZLRmlFVmxnL2g3Q0krWlNuSjlMYm9BZ0RjdGVYREljaXZIaXNiOAo=" /dev/hidraw4
+fido2-token: fido_credman_del_dev_rk: FIDO_ERR_NO_CREDENTIALS
+```
+
+At the moment I am unable to delete my credential ID slot 1.
+
+Infos on this page : developers.yubico / [CTAP 2.1 Feature Reference: Enterprise Authentication and Credential Management](https://developers.yubico.com/CTAP/CTAP2.1.html)
+
+##### To create a PIN (maximum 63 alphanumeric characters) for your YubiKey.
+
+PassAndSecure / [🇫🇷 Generate secure passwords on your Linux servers](https://passandsecure.fr/quelques_outils_pour_generer_des_mots_de_passe_securises)
 
 ---
 
@@ -560,9 +586,11 @@ FIDO2 : Fast IDentity Online.
 
 FIDO supports a full range of authentication technologies, including biometrics – fingerprint and iris scanning, voice and facial recognition – as well as existing communication solutions and standards, such as Trusted Platform Modules (TPMs), USB security tokens, Embedded Secure Elements (eSEs), smart cards, and Near Field Communication (NFC). 
 
-– Source: WikipediA: https://en.wikipedia.org/wiki/Alliance_FIDO
+– WikipediA: https://en.wikipedia.org/wiki/Alliance_FIDO
 
-CTAP : Client to Authenticator Protocol
+CTAP : Client to Authenticator Protocol 
+
+- WikipediA : https://en.wikipedia.org/wiki/Client_to_Authenticator_Protocol
 
 MITM : Man-In-The-Middle
 
