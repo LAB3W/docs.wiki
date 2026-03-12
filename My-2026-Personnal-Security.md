@@ -411,6 +411,8 @@ max samples: 16
 
 ##### To list discoverable credentials stored on a device :
 
+Produce a list of relying parties with discoverable credentials on the devce :
+
 ```bash
 ⛔🔜 root@srv-fr:~ # fido2-token -L -r /dev/hidraw4
 00: NWye1K..................................CIE= login.microsoft.com
@@ -420,17 +422,20 @@ max samples: 16
 
 ##### To delete a discoverable credential, use the `-D` option and specify its base64-encoded credential ID with `-i` :
 
-```bash
-⛔🔜 root@srv-fr:~ # echo "4wYQ6KFiEVlg/h7CI+ZSnJ9LboAgDcteXDIcivHisb8" | base64
-NHdZUTZLRmlFVmxnL2g3Q0krWlNuSjlMYm9BZ0RjdGVYREljaXZIaXNiOAo=
+Produce a list of discoverable credentials for a particular RP :
 
-⛔🔜 root@srv-fr:~ # fido2-token -D -i "NHdZUTZLRmlFVmxnL2g3Q0krWlNuSjlMYm9BZ0RjdGVYREljaXZIaXNiOAo=" /dev/hidraw4
-fido2-token: fido_credman_del_dev_rk: FIDO_ERR_NO_CREDENTIALS
+```bash
+⛔🔜 root@srv-fr:~ # fido2-token -L -k ssh: /dev/hidraw4
+00: O5szde2wz2JNksva9+CPOxatLw5tOziBa3pYiUU35RT4ZB7KzZyuA55xcZ+JUc3p openssh AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA= eddsa uvopt+id
 ```
 
-At the moment I am unable to delete my credential ID slot 1.
+Delete a credential with a particular credential ID :
 
-Infos on this page : developers.yubico / [CTAP 2.1 Feature Reference: Enterprise Authentication and Credential Management](https://developers.yubico.com/CTAP/CTAP2.1.html)
+```bash
+⛔🔜 root@srv-fr:~ # fido2-token -D -i "O5szde2wz2JNksva9+CPOxatLw5tOziBa3pYiUU35RT4ZB7KzZyuA55xcZ+JUc3p" /dev/hidraw4
+```
+
+Infos on this page : developers.yubico / [CTAP 2.1 Feature Reference: Enterprise Authentication and Credential Management](https://developers.yubico.com/CTAP/CTAP2.1.html) and on [Yubico / libfido2 / discussions / 801](https://github.com/Yubico/libfido2/discussions/801) by [@LDVG](https://github.com/LDVG).
 
 ##### To create a PIN (maximum 63 alphanumeric characters) for your YubiKey.
 
