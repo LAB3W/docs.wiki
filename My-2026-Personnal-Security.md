@@ -520,7 +520,7 @@ fi
 An example using "Git Bash" from Windows :
 
 ```MINGW64
-ORJ@win11 MINGW64 /
+ORJ@win11 MINGW64 ~
 $ source .profile
 Initialising new SSH agent...
 succeeded
@@ -529,7 +529,7 @@ Identity added: /c/Users/ORJ/.ssh/id_ed25519_sk (orj@lab3w.fr)
 ```
 
 ```MINGW64
-ORJ@win11 MINGW64 /
+ORJ@win11 MINGW64 ~
 $ ssh root@fc00:5300:60:9389:15:2:0:1
 Linux lb2 6.1.0-31-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.1.128-1 (2025-02-07) x86_64
 The programs included with the Debian GNU/Linux system are free software;
