@@ -480,6 +480,14 @@ PassAndSecure / [🇫🇷 Generate secure passwords on your Linux servers](https
 ###### [Piotr Nowicki's Blog](https://piotrnowicki.com/)
 - [Configuring LUKS to work with YubiKey (June 17, 2024)](https://piotrnowicki.com/posts/2024-06-17/configuring-luks-to-work-with-yubikey/)
 
+##### More ...
+
+developers.yubico : 
+- [SSH authentication](https://developers.yubico.com/PGP/SSH_authentication/)
+- [Securing SSH with OpenPGP or PIV](https://developers.yubico.com/PIV/Guides/Securing_SSH_with_OpenPGP_or_PIV.html)
+
+[drduh](https://github.com/drduh)[YubiKey-Guide](https://github.com/drduh/YubiKey-Guidetab=readme-ov-file)
+
 ## SSH connection from Windows to a Linux server.
 
 For those who aren't Windows experts—and don't use PowerShell :
