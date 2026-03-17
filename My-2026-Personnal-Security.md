@@ -486,7 +486,7 @@ developers.yubico :
 - [SSH authentication](https://developers.yubico.com/PGP/SSH_authentication/)
 - [Securing SSH with OpenPGP or PIV](https://developers.yubico.com/PIV/Guides/Securing_SSH_with_OpenPGP_or_PIV.html)
 
-[drduh](https://github.com/drduh) / [YubiKey-Guide](https://github.com/drduh/YubiKey-Guidetab=readme-ov-file)
+[drduh](https://github.com/drduh) / [YubiKey-Guide](https://github.com/drduh/YubiKey-Guide?tab=readme-ov-file)
 
 ## SSH connection from Windows to a Linux server.
 
