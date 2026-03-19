@@ -464,6 +464,8 @@ PassAndSecure / [🇫🇷 Generate secure passwords on your Linux servers](https
 
 ---
 
+More infos for use GnuPG with [YubiKey-Guide](https://github.com/drduh/YubiKey-Guide?tab=readme-ov-file) on GitHub's [drduh](https://github.com/drduh).
+
 ##### Links : 
 
 - https://packages.debian.org/sid/admin/yubikey-luks
@@ -485,8 +487,6 @@ PassAndSecure / [🇫🇷 Generate secure passwords on your Linux servers](https
 developers.yubico : 
 - [SSH authentication](https://developers.yubico.com/PGP/SSH_authentication/)
 - [Securing SSH with OpenPGP or PIV](https://developers.yubico.com/PIV/Guides/Securing_SSH_with_OpenPGP_or_PIV.html)
-
-[drduh](https://github.com/drduh) / [YubiKey-Guide](https://github.com/drduh/YubiKey-Guide?tab=readme-ov-file)
 
 ## SSH connection from Windows to a Linux server.
 
