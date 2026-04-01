@@ -558,6 +558,42 @@ sys     0m9.552s
 
 The Coreutils package contains the basic utilities required in all operating systems.
 
+Prepare the Coreutils compilation: `./configure`; Compile the `make` package; Install the `make` package: `DESTDIR=$LFS install`
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/coreutils-9.10 # time { ./configure --prefix=/usr --host=$LFS_TGT --build=$(build-aux/config.guess) --enable-install-program=hostname --enable-no-install-program=kill,uptime && make && make DESTDIR=$LFS install ; }
+[...]
+
+make[1]: Leaving directory '/mnt/usbcrypt/sources/coreutils-9.10'
+
+real    6m9.170s
+user    1m41.246s
+sys     0m20.809s
+
+```
+
+Move the programs to their final locations. Although not strictly necessary in this temporary environment, we must do so because some programs hardcode the position of their executables :
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/coreutils-9.10 # mv -v $LFS/usr/bin/chroot $LFS/usr/sbin
+renamed '/mnt/usbcrypt/usr/bin/chroot' -> '/mnt/usbcrypt/usr/sbin/chroot'
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/coreutils-9.10 # mkdir -pv $LFS/usr/share/man/man8
+mkdir: created directory '/mnt/usbcrypt/usr/share/man/man8'
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/coreutils-9.10 # mv -v $LFS/usr/share/man/man1/chroot.1 $LFS/usr/share/man/man8/chroot.8
+renamed '/mnt/usbcrypt/usr/share/man/man1/chroot.1' -> '/mnt/usbcrypt/usr/share/man/man8/chroot.8'
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/coreutils-9.10 # sed -i 's/"1"/"8"/' $LFS/usr/share/man/man8/chroot.8
+```
+
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [6.6. Diffutils-3.12](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/diffutils.html) 
+
+The Diffutils package contains programs that display the differences between files or directories.
+
+
+
 
 
 La Suite..
