@@ -461,7 +461,7 @@ removed '/mnt/usbcrypt/usr/lib/libsupc++.la'
 
 La Suite..
 
-#### Linux From Scratch - Version 13.0-systemd / [Partie III. Construction des outils croisés LFS et des outils temporaires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/chapter06.html)
+#### Linux From Scratch - Version 13.0-systemd / [🇫🇷 Partie III. Construction des outils croisés LFS et des outils temporaires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/chapter06.html)
 
 ##### Linux From Scratch - Version 13.0-systemd / Partie III. Construction des outils croisés LFS et des outils temporaires / [🇫🇷 6. Compilation croisée des outils temporaires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/introduction.html)
 
