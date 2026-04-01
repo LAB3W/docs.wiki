@@ -57,6 +57,9 @@ tmpfs                  6,3G    4,0K  6,3G   1% /run/user/0
 
 ---
 
+[🇫🇷 Linux From Scratch](http://fr.linuxfromscratch.org) - Version 13.0-systemd / Chapitre 2. Préparation du système hôte / [🇫🇷 2.2. Prérequis du système hôte](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter02/hostreqs.html)
+
+
 [🇫🇷 Linux From Scratch](http://fr.linuxfromscratch.org) - Version 13.0-systemd / Informations préliminaires importantes / [🇫🇷 iii. Instructions générales de compilation](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/partintro/generalinstructions.html)
 
 [Linux From Scratch](http://linuxfromscratch.org) - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [🇫🇷 5.2. Binutils-2.46.0 — Passe 1](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/binutils-pass1.html)
