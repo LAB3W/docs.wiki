@@ -554,6 +554,12 @@ sys     0m9.552s
 ```
 
 
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [6.5. Coreutils-9.10](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/coreutils.html)
+
+The Coreutils package contains the basic utilities required in all operating systems.
+
+
+
 La Suite..
 
 😉
