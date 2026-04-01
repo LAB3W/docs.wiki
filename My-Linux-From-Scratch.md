@@ -435,9 +435,9 @@ found ld-linux-x86-64.so.2 at /mnt/usbcrypt/usr/lib/ld-linux-x86-64.so.2
 ⛔🔜 lfs@srv-fr:~ # rm a.out dummy.log
 ```
 
+La Suite..
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [🇫🇷 5.6. Libstdc++ de GCC-15.2.0](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/gcc-libstdc++.html)
 
 😉
 
-La Suite..
