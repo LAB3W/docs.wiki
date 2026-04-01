@@ -218,6 +218,27 @@ OLDPWD=/mnt/usbcrypt/sources/glibc-2.43/build
 _=/usr/bin/env
 ```
 
+```
+⛔🔜 lfs@srv-fr:~ # sed '/RTLDLIST=/s@/usr@@g' -i $LFS/usr/bin/ldd
+```
+
+```
+⛔🔜 lfs@srv-fr:~ # echo 'int main(){}' | $LFS_TGT-gcc -x c - -v -Wl,--verbose &> dummy.log
+```
+
+```
+⛔🔜 lfs@srv-fr:~ # cat dummy.log
+Using built-in specs.
+COLLECT_GCC=x86_64-lfs-linux-gnu-gcc
+COLLECT_LTO_WRAPPER=/mnt/usbcrypt/tools/libexec/gcc/x86_64-lfs-linux-gnu/15.2.0/lto-wrapper
+Target: x86_64-lfs-linux-gnu
+Configured with: ../configure --target=x86_64-lfs-linux-gnu --prefix=/mnt/usbcrypt/tools --with-glibc-version=2.43 --with-sysroot=/mnt/usbcrypt --with-newlib --without-headers --enable-default-pie --enable-default-ssp --disable-nls --disable-shared --disable-multilib --disable-threads --disable-libatomic --disable-libgomp --disable-libquadmath --disable-libssp --disable-libvtv --disable-libstdcxx --enable-languages=c,c++
+Thread model: single
+Supported LTO compression algorithms: zlib zstd
+gcc version 15.2.0 (GCC)
+[...]
+```
+
 😉
 
 La Suite..
