@@ -1,6 +1,6 @@
 Après avoir configuré mes clefs USB - [My-2026-Personnal-Security](https://github.com/LAB3W/docs/wiki/My-2026-Personnal-Security) ;
 
-Je me dis qu'installer un OS serait une bonne idée ; je choisis de me créer un LFS un Linux de Zero : [Linux From Scratch - Version 13.0-systemd](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/index.html) (Publié le 05 mars 2026) sur une de mes clef (de 32G).
+Je me dis qu'installer un OS serait une bonne idée ; je choisis de me créer un LFS un Linux de Zero : [🇫🇷 Linux From Scratch - Version 13.0-systemd](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/index.html) (Publié le 05 mars 2026) sur une de mes clef (de 32G).
 
 Ca me permettra d'avoir une clef USB bootable (et encrypté par LUKS).
 
@@ -57,9 +57,9 @@ tmpfs                  6,3G    4,0K  6,3G   1% /run/user/0
 
 ---
 
-Linux From Scratch - Version 13.0-systemd / Informations préliminaires importantes / [iii. Instructions générales de compilation](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/partintro/generalinstructions.html)
+[🇫🇷 Linux From Scratch](http://fr.linuxfromscratch.org) - Version 13.0-systemd / Informations préliminaires importantes / [🇫🇷 iii. Instructions générales de compilation](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/partintro/generalinstructions.html)
 
-Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [5.2. Binutils-2.46.0 — Passe 1](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/binutils-pass1.html)
+[Linux From Scratch](http://linuxfromscratch.org) - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [🇫🇷 5.2. Binutils-2.46.0 — Passe 1](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/binutils-pass1.html)
 
 ```
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0/build # time { ../configure --prefix=$LFS/tools --with-sysroot=$LFS --target=$LFS_TGT --disable-nls --enable-gprofng=no --disable-werror --enable-new-dtags --enable-default-hash-style=gnu  && make && make install; }
