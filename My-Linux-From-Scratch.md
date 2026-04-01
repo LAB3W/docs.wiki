@@ -285,6 +285,37 @@ COLLECT_GCC_OPTIONS='-v' '-mtune=generic' '-march=x86-64' '-dumpdir' 'a.'
       [Requesting program interpreter: /lib64/ld-linux-x86-64.so.2]
 ```
 
+```
+⛔🔜 lfs@srv-fr:~ # grep -E -o "$LFS/lib.*/S?crt[1in].*succeeded" dummy.log
+/mnt/usbcrypt/lib/../lib/Scrt1.o succeeded
+/mnt/usbcrypt/lib/../lib/crti.o succeeded
+/mnt/usbcrypt/lib/../lib/crtn.o succeeded
+Wed Apr 01 22:35:55 ⛔🔜 lfs@srv-fr:~ # grep -B3 "^ $LFS/usr/include" dummy.log
+#include <...> search starts here:
+ /mnt/usbcrypt/tools/lib/gcc/x86_64-lfs-linux-gnu/15.2.0/include
+ /mnt/usbcrypt/tools/lib/gcc/x86_64-lfs-linux-gnu/15.2.0/include-fixed
+ /mnt/usbcrypt/usr/include
+Wed Apr 01 22:36:07 ⛔🔜 lfs@srv-fr:~ # grep 'SEARCH.*/usr/lib' dummy.log |sed 's|; |\n|g'
+SEARCH_DIR("=/mnt/usbcrypt/tools/x86_64-lfs-linux-gnu/lib64")
+SEARCH_DIR("=/usr/local/lib64")
+SEARCH_DIR("=/lib64")
+SEARCH_DIR("=/usr/lib64")
+SEARCH_DIR("=/mnt/usbcrypt/tools/x86_64-lfs-linux-gnu/lib")
+SEARCH_DIR("=/usr/local/lib")
+SEARCH_DIR("=/lib")
+SEARCH_DIR("=/usr/lib");
+```
+
+```
+⛔🔜 lfs@srv-fr:~ # grep "/lib.*/libc.so.6 " dummy.log
+attempt to open /mnt/usbcrypt/usr/lib/libc.so.6 succeeded
+```
+
+```
+⛔🔜 lfs@srv-fr:~ # grep found dummy.log
+found ld-linux-x86-64.so.2 at /mnt/usbcrypt/usr/lib/ld-linux-x86-64.so.2
+```
+
 😉
 
 La Suite..
