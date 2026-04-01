@@ -290,12 +290,18 @@ COLLECT_GCC_OPTIONS='-v' '-mtune=generic' '-march=x86-64' '-dumpdir' 'a.'
 /mnt/usbcrypt/lib/../lib/Scrt1.o succeeded
 /mnt/usbcrypt/lib/../lib/crti.o succeeded
 /mnt/usbcrypt/lib/../lib/crtn.o succeeded
-Wed Apr 01 22:35:55 ⛔🔜 lfs@srv-fr:~ # grep -B3 "^ $LFS/usr/include" dummy.log
+```
+
+```
+⛔🔜 lfs@srv-fr:~ # grep -B3 "^ $LFS/usr/include" dummy.log
 #include <...> search starts here:
  /mnt/usbcrypt/tools/lib/gcc/x86_64-lfs-linux-gnu/15.2.0/include
  /mnt/usbcrypt/tools/lib/gcc/x86_64-lfs-linux-gnu/15.2.0/include-fixed
  /mnt/usbcrypt/usr/include
-Wed Apr 01 22:36:07 ⛔🔜 lfs@srv-fr:~ # grep 'SEARCH.*/usr/lib' dummy.log |sed 's|; |\n|g'
+```
+
+```
+⛔🔜 lfs@srv-fr:~ # grep 'SEARCH.*/usr/lib' dummy.log |sed 's|; |\n|g'
 SEARCH_DIR("=/mnt/usbcrypt/tools/x86_64-lfs-linux-gnu/lib64")
 SEARCH_DIR("=/usr/local/lib64")
 SEARCH_DIR("=/lib64")
