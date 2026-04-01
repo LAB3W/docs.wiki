@@ -4,6 +4,7 @@ Je me dis qu'installer un OS serait une bonne idée ; je choisis de me créer un
 
 Ca me permettra d'avoir une clef USB bootable (et encrypté par LUKS).
 
+
 ```
 ⛔🔜 root@srv-fr:/mnt/usbcrypt/sources # blkid
 /dev/sdc2: UUID="5f6a2163-fb54-4332-a0e5-c978af578209" TYPE="swap" PARTUUID="924ff0d3-02"
@@ -59,6 +60,20 @@ tmpfs                  6,3G    4,0K  6,3G   1% /run/user/0
 
 [🇫🇷 Linux From Scratch](http://fr.linuxfromscratch.org) - Version 13.0-systemd / Chapitre 2. Préparation du système hôte / [🇫🇷 2.2. Prérequis du système hôte](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter02/hostreqs.html)
 
+```
+⛔🔜 lfs@srv-fr:~ # tree -a /home/lfs/
+/home/lfs/
+|-- .bash_aliases
+|-- .bash_history
+|-- .bash_profile
+|-- .bashrc
+|-- .profile
+|-- .viminfo
+|-- .wget-hsts
+|-- md5sums
+|-- version-check.sh
+`-- wget-list-systemd
+```
 
 [🇫🇷 Linux From Scratch](http://fr.linuxfromscratch.org) - Version 13.0-systemd / Informations préliminaires importantes / [🇫🇷 iii. Instructions générales de compilation](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/partintro/generalinstructions.html)
 
