@@ -5,7 +5,7 @@ Je me dis qu'installer un OS serait une bonne idée ; je choisis de me créer un
 Ca me permettra d'avoir une clef USB bootable (et encryptée par LUKS).
 
 ```
-⛔🔜 root@srv-fr:/mnt/usbcrypt/sources # blkid
+⛔🔜 root@srv-fr:/mnt/usbcrypt # blkid
 /dev/sdc2: UUID="5f6a2163-fb54-4332-a0e5-c978af578209" TYPE="swap" PARTUUID="924ff0d3-02"
 /dev/sdc5: UUID="11fb01e9-98ed-4607-bd44-67d29ba14bb9" BLOCK_SIZE="4096" TYPE="ext4" PARTUUID="924ff0d3-05"
 /dev/sdc3: UUID="0987ec53-536d-4fd0-baac-5fb5a18e315e" BLOCK_SIZE="4096" TYPE="ext4" PARTUUID="924ff0d3-03"
@@ -22,14 +22,14 @@ Ca me permettra d'avoir une clef USB bootable (et encryptée par LUKS).
 /dev/sde1: UUID="963db33a-3861-460f-ae66-a8ff27ba93c8" LABEL="mini_usb" TYPE="crypto_LUKS" PARTUUID="1ee51893-01"
 ```
 ```
-⛔🔜 root@srv-fr:/mnt/usbcrypt/sources # lsblk -f /dev/sde
+⛔🔜 root@srv-fr:/mnt/usbcrypt # lsblk -f /dev/sde
 NAME         FSTYPE      FSVER LABEL    UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
 sde          crypto_LUKS 2     mini_usb 963db33a-3861-460f-ae66-a8ff27ba93c8
 └─sde1       crypto_LUKS 2     mini_usb 963db33a-3861-460f-ae66-a8ff27ba93c8
   └─usbcrypt ext4        1.0            74f34b34-9f60-4f15-94f6-ba4d4aa8a07d   11,1G    56% /mnt/usbcrypt
 ```
 ```
-⛔🔜 root@srv-fr:/mnt/usbcrypt/sources # lsblk -f /dev/sdd
+⛔🔜 root@srv-fr:/mnt/usbcrypt # lsblk -f /dev/sdd
 NAME         FSTYPE      FSVER LABEL UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
 sdd
 ├─sdd1       vfat        FAT32       C7ED-E92F                                 5G     0% /mnt/usb
@@ -38,7 +38,7 @@ sdd
   └─webcrypt ext4        1.0         9d99e696-eba7-42fe-a3ef-748201749f92    7,1G    88% /mnt/webcrypt
 ```
 ```
-⛔🔜 root@srv-fr:/mnt/usbcrypt/sources # df -h
+⛔🔜 root@srv-fr:/mnt/usbcrypt # df -h
 Sys. de fichiers     Taille Utilisé Dispo Uti% Monté sur
 udev                    32G       0   32G   0% /dev
 tmpfs                  6,3G    3,1M  6,3G   1% /run
@@ -65,7 +65,89 @@ tmpfs                  6,3G    4,0K  6,3G   1% /run/user/0
 
 #### Linux From Scratch - Version 13.0-systemd / [Chapitre 2. Préparation du système hôte](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter02/chapter02.html)
 
+```
+⛔🔜 root@srv-fr:/mnt/usbcrypt # lshw -C cpu
+  *-cpu
+       description: CPU
+       produit: Intel(R) Core(TM) i9-9900K CPU @ 3.60GHz
+       fabriquant: Intel Corp.
+       identifiant matériel: 47
+       information bus: cpu@0
+       version: 6.158.12
+       numéro de série: To Be Filled By O.E.M.
+       emplacement: U3E1
+       taille: 4800MHz
+       capacité: 5GHz
+       bits: 64 bits
+       horloge: 100MHz
+       fonctionnalités: lm fpu fpu_exception wp vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp x86-64 constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault ssbd ibrs ibpb stibp tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp vnmi md_clear flush_l1d arch_capabilities ibpb_exit_to_user cpufreq
+       configuration: cores=8 enabledcores=8 microcode=248 threads=16
+```
+
+```
+⛔🔜 root@srv-fr:/mnt/usbcrypt # lshw -C memory
+  *-firmware
+       description: BIOS
+       fabriquant: American Megatrends Inc.
+       identifiant matériel: 0
+       version: F7
+       date: 10/15/2019
+       taille: 64KiB
+       capacité: 16MiB
+       fonctionnalités: pci upgrade shadowing cdboot bootselect socketedrom edd int13floppy1200 int13floppy720 int13floppy2880 int5printscreen int14serial int17printer acpi usb biosbootspecification uefi
+  *-memory
+       description: Mémoire Système
+       identifiant matériel: 3a
+       emplacement: Carte mère
+       taille: 64GiB
+     *-bank:0
+          description: DIMM DDR4 Synchrone 2400 MHz (0,4 ns)
+          produit: KF3600C18D4/32GX
+          fabriquant: Kingston
+          identifiant matériel: 0
+          numéro de série: 22251709
+          emplacement: ChannelA-DIMM0
+          taille: 32GiB
+          bits: 64 bits
+          horloge: 2400MHz (0.4ns)
+
+[...]
+```
+
+```
+⛔🔜 root@srv-fr:/mnt/usbcrypt # uname -a
+Linux srv-fr 6.8.12-18-pve #1 SMP PREEMPT_DYNAMIC PMX 6.8.12-18 (2025-12-15T18:07Z) x86_64 GNU/Linux
+```
+
+```
+⛔🔜 root@srv-fr:/mnt/usbcrypt # cat /etc/os-release
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+VERSION_CODENAME=bookworm
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+```
+
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 2. Préparation du système hôte / [🇫🇷 2.2. Prérequis du système hôte](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter02/hostreqs.html)
+
+```
+⛔🔜 lfs@srv-fr:~ # tree -a /home/lfs/
+/home/lfs/
+|-- .bash_aliases
+|-- .bash_history
+|-- .bash_profile
+|-- .bashrc
+|-- .profile
+|-- .viminfo
+|-- .wget-hsts
+|-- md5sums
+|-- version-check.sh
+`-- wget-list-systemd
+```
 
 ```
 ⛔🔜 lfs@srv-fr:~ # bash version-check.sh
@@ -98,21 +180,6 @@ OK :     sh   est Bash
 Vérification du compilateur :
 OK :     g++ fonctionne
 OK : nproc rapporte 16 cœurs logiques disponibles
-```
-
-```
-⛔🔜 lfs@srv-fr:~ # tree -a /home/lfs/
-/home/lfs/
-|-- .bash_aliases
-|-- .bash_history
-|-- .bash_profile
-|-- .bashrc
-|-- .profile
-|-- .viminfo
-|-- .wget-hsts
-|-- md5sums
-|-- version-check.sh
-`-- wget-list-systemd
 ```
 
 ##### Linux From Scratch - Version 13.0-systemd / Informations préliminaires importantes / [🇫🇷 iii. Instructions générales de compilation](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/partintro/generalinstructions.html)
