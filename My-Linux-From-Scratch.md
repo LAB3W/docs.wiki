@@ -531,6 +531,28 @@ sys     0m11.666s
 
 The Bash package contains the Bourne-Again Shell.
 
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # tar xf bash-5.3.tar.gz
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # cd bash-5.3
+```
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/bash-5.3 # time { ./configure --prefix=/usr  --build=$(sh support/config.guess) --host=$LFS_TGT -without-bash-malloc && make && make DESTDIR=$LFS install ; }
+[...]
+make[1]: Leaving directory '/mnt/usbcrypt/sources/bash-5.3/examples/loadables'
+
+real    1m40.034s
+user    1m2.030s
+sys     0m9.552s
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/bash-5.3 #
+```
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/bash-5.3 # ln -sv bash $LFS/bin/sh
+'/mnt/usbcrypt/bin/sh' -> 'bash'
+```
+
 
 La Suite..
 
