@@ -490,6 +490,48 @@ sys     0m8.246s
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/m4-1.4.21 #
 ```
 
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [6.3. Ncurses-6.6](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/ncurses.html)
+
+The Ncurses package contains libraries to handle character-type screens independently of terminals.
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/ncurses-6.6 # mkdir build
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/ncurses-6.6 # pushd build
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/ncurses-6.6 # ../configure --prefix=$LFS/tools AWK=gawk
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/ncurses-6.6 # make -C include
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/ncurses-6.6 # make -C progs tic
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/ncurses-6.6 # install progs/tic $LFS/tools/bin
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/ncurses-6.6 # popd
+```
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/ncurses-6.6 # time { ./configure --prefix=/usr --host=$LFS_TGT --build=$(./config.guess) --mandir=/usr/share/man --with-manpage-format=normal --with-shared --without-normal --with-cxx-shared --without-debug --without-ada --disable-stripping AWK=gawk && make && make DESTDIR=$LFS install ; }
+[...]
+make[1]: Leaving directory '/mnt/usbcrypt/sources/ncurses-6.6/misc'
+
+real    0m50.344s
+user    1m0.256s
+sys     0m11.666s
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/ncurses-6.6 #
+```
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/ncurses-6.6 # ln -sv lib/libncursesw.so $LFS/usr/lib/libncurses.so
+'/mnt/usbcrypt/usr/lib/libncurses.so' -> 'lib/libncursesw.so'
+```
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/ncurses-6.6 # sed -e 's/^#if.*XOPEN.*$/#if 1/' -i $LFS/usr/include/curses.h
+```
+
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [6.4. Bash-5.3](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/bash.html)
+
+The Bash package contains the Bourne-Again Shell.
+
+
 La Suite..
 
 😉
