@@ -210,6 +210,7 @@ sys     0m21.558s
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0/build #
 ```
 
+
 ```
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0/build # time { ../configure --target=$LFS_TGT --prefix=$LFS/tools --with-glibc-version=2.43 --with-sysroot=$LFS --with-newlib --without-headers --enable-default-pie --enable-default-ssp --disable-nls --disable-shared --disable-multilib --disable-threads --disable-libatomic --disable-libgomp --disable-libquadmath --disable-libssp --disable-libvtv --disable-libstdcxx --enable-languages=c,c++ && make && make install; }
 
@@ -231,6 +232,8 @@ sys     2m57.214s
 ```
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [🇫🇷 5.4. Linux-6.18.10 API Headers](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/linux-headers.html)
+
+The Linux kernel API headers (in linux-6.18.10.tar.xz) expose the kernel APIs to Glibc.
 
 * [The Linux Kernel Archives](https://kernel.org/)
 
@@ -265,6 +268,8 @@ HDRINST usr/include/asm/fcntl.h
 ```
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [🇫🇷 5.5. Glibc-2.43](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/glibc.html)
+
+The Glibc package contains the core library of C. This library provides all the basic routines for allocating memory, searching for directories, opening and closing files, reading and writing them, managing strings, matching patterns, performing calculations, and so on.
 
 ```
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/glibc-2.43 # case $(uname -m) in i?86) ln -snfv ld-linux.so.2 $LFS/lib/ld-lsb.so.3; ;; x86_64) ln -snfv ../lib/ld-linux-x86-64.so.2 $LFS/lib64 ; ln -snfv ../lib/ld-linux-x86-64.so.2 $LFS/lib64/ld-lsb-x86-64.so.3 ; ;; esac
@@ -437,6 +442,8 @@ found ld-linux-x86-64.so.2 at /mnt/usbcrypt/usr/lib/ld-linux-x86-64.so.2
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [🇫🇷 5.6. Libstdc++ de GCC-15.2.0](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/gcc-libstdc++.html)
 
+Libstdc++ is the standard library of C++. It is required to compile C++ code (part of GCC is written in C++) but we had to delay its installation when building gcc-pass1, because it depends on Glibc, which was not yet available in the target directory.
+
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / 5.6. Libstdc++ de GCC-15.2.0  / [🇫🇷 5.6.1. Installation de Libstdc++ Cible](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/gcc-libstdc++.html)
 
 ```
@@ -464,6 +471,11 @@ La Suite..
 #### Linux From Scratch - Version 13.0-systemd / [🇫🇷 Partie III. Construction des outils croisés LFS et des outils temporaires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/chapter06.html)
 
 ##### Linux From Scratch - Version 13.0-systemd / Partie III. Construction des outils croisés LFS et des outils temporaires / [🇫🇷 6. Compilation croisée des outils temporaires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/introduction.html)
+
+##### Linux From Scratch - Version 13.0-systemd / Partie III. Construction des outils croisés LFS et des outils temporaires / 🇫🇷 6. Compilation croisée des outils temporaires / [6.2. M4-1.4.21](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/m4.html)
+
+The M4 package contains a macro processor.
+
 
 😉
 
