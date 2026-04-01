@@ -558,7 +558,7 @@ sys     0m9.552s
 
 The Coreutils package contains the basic utilities required in all operating systems.
 
-Prepare the Coreutils compilation: `./configure`; Compile the `make` package; Install the `make` package: `DESTDIR=$LFS install`
+Prepare the Coreutils compilation: (`./configure ...`) ; Compile the package (`make`) ; Install the package (`make DESTDIR=$LFS install`)
 
 ```
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/coreutils-9.10 # time { ./configure --prefix=/usr --host=$LFS_TGT --build=$(build-aux/config.guess) --enable-install-program=hostname --enable-no-install-program=kill,uptime && make && make DESTDIR=$LFS install ; }
