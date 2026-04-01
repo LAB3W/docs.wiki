@@ -435,9 +435,31 @@ found ld-linux-x86-64.so.2 at /mnt/usbcrypt/usr/lib/ld-linux-x86-64.so.2
 ⛔🔜 lfs@srv-fr:~ # rm a.out dummy.log
 ```
 
-La Suite..
-
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [🇫🇷 5.6. Libstdc++ de GCC-15.2.0](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/gcc-libstdc++.html)
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / 5.6. Libstdc++ de GCC-15.2.0  / [5.6.1. Installation de Libstdc++ Cible](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/gcc-libstdc++.html)
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0/build # time { ../libstdc++-v3/configure --host=$LFS_TGT --build=$(../config.guess) --prefix=/usr --disable-multilib --disable-nls --disable-libstdcxx-pch --with-gxx-include-dir=/tools/$LFS_TGT/include/c++/15.2.0 && make && make DESTDIR=$LFS install ; }
+
+[...]
+make[2]: Leaving directory '/mnt/usbcrypt/sources/gcc-15.2.0/build'
+make[1]: Leaving directory '/mnt/usbcrypt/sources/gcc-15.2.0/build'
+
+real    4m55.786s
+user    1m8.259s
+sys     0m11.887s
+```
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0/build # rm -v $LFS/usr/lib/lib{stdc++{,exp,fs},supc++}.la
+removed '/mnt/usbcrypt/usr/lib/libstdc++.la'
+removed '/mnt/usbcrypt/usr/lib/libstdc++exp.la'
+removed '/mnt/usbcrypt/usr/lib/libstdc++fs.la'
+removed '/mnt/usbcrypt/usr/lib/libsupc++.la'
+```
+
+La Suite..
 
 😉
 
