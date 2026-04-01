@@ -97,6 +97,7 @@ make[1]: Leaving directory '/mnt/usbcrypt/sources/gcc-15.2.0/build'
 real    27m2.494s
 user    44m51.924s
 sys     2m57.214s
+
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0/build #
 ``` 
 
