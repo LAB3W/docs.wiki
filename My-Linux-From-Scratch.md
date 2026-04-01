@@ -1,6 +1,6 @@
 Après avoir configuré mes clefs USB - [My-2026-Personnal-Security](https://github.com/LAB3W/docs/wiki/My-2026-Personnal-Security) ;
 
-Je me dis qu'installer un OS serait une bonne idée ; je choisis de me créer un LFS un Linux de Zero : [🇫🇷 Linux From Scratch - Version 13.0-systemd](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/index.html) (Publié le 05 mars 2026) sur [une de mes clef (de 32G)](https://www.amazon.fr/dp/B07FCBCT4C).
+Je me dis qu'installer un OS serait une bonne idée ; je choisis de me créer un LFS un Linux de Zero : [🇫🇷 Linux From Scratch - Version 13.0-systemd](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/index.html) (Publié le 05 mars 2026) sur une de mes clef (une [mini usb de 32G](https://www.amazon.fr/dp/B07FCBCT4C)).
 
 Ca me permettra d'avoir une clef USB bootable (et encrypté par LUKS).
 
