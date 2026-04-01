@@ -97,6 +97,89 @@ sys     2m57.214s
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0/build #
 ``` 
 
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0/build/ # time { ../configure --target=$LFS_TGT --prefix=$LFS/tools --with-glibc-version=2.43 --with-sysroot=$LFS --with-newlib --without-headers --enable-default-pie --enable-default-ssp --disable-nls --disable-shared --disable-multilib --disable-threads --disable-libatomic --disable-libgomp --disable-libquadmath --disable-libssp --disable-libvtv --disable-libstdcxx --enable-languages=c,c++ && make && make install; }
+```
+
+Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [5.4. Linux-6.18.10 API Headers](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/linux-headers.html)
+
+* [The Linux Kernel Archives](https://kernel.org/)
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # wget https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.20.tar.xz
+--2026-04-01 20:35:51--  https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.20.tar.xz
+Resolving cdn.kernel.org (cdn.kernel.org)... 2a04:4e42:54::432, 199.232.81.176
+Connecting to cdn.kernel.org (cdn.kernel.org)|2a04:4e42:54::432|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 154422472 (147M) [application/x-xz]
+Saving to: 'linux-6.18.20.tar.xz'
+
+linux-6.18.20.tar.xz                                                             100%[========================================================================================================================================================================================================>] 147.27M  53.8MB/s    in 2.7s
+
+2026-04-01 20:35:57 (53.8 MB/s) - 'linux-6.18.20.tar.xz' saved [154422472/154422472]
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # tar -xf linux-6.18.20.tar.xz
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # cd linux-6.18.20
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/linux-6.18.20 # make mrproper
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/linux-6.18.20 # make headers
+
+  HOSTCC  scripts/basic/fixdep
+  UPD     include/generated/uapi/linux/version.h
+
+[...]
+
+HDRINST usr/include/asm/fcntl.h
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/linux-6.18.20 #
+```
+
+Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [5.5. Glibc-2.43](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/glibc.html)
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/glibc-2.43 # case $(uname -m) in i?86) ln -snfv ld-linux.so.2 $LFS/lib/ld-lsb.so.3; ;; x86_64) ln -snfv ../lib/ld-linux-x86-64.so.2 $LFS/lib64 ; ln -snfv ../lib/ld-linux-x86-64.so.2 $LFS/lib64/ld-lsb-x86-64.so.3 ; ;; esac
+'/mnt/usbcrypt/lib64/ld-linux-x86-64.so.2' -> '../lib/ld-linux-x86-64.so.2'ase $(uname -m) in i?86) ln -snfv ld-linux.so.2 $LFS/lib/ld-lsb.so.3; ;; x86_64) ln -snfv ../lib/ld-linux-x86-64.so.2 $LFS/lib64 ; ln -snfv ../lib/ld-linux-x86-64.so.2 $LFS/lib64/ld-lsb-x86-64.
+'/mnt/usbcrypt/lib64/ld-lsb-x86-64.so.3' -> '../lib/ld-linux-x86-64.so.2'
+```
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/glibc-2.43 # patch -Np1 -i ../glibc-fhs-1.patch
+patching file Makeconfig
+Hunk #1 succeeded at 262 (offset 12 lines).
+patching file nscd/nscd.h
+Hunk #1 succeeded at 160 (offset 48 lines).
+patching file nss/db-Makefile
+Hunk #1 succeeded at 21 (offset -1 lines).
+patching file sysdeps/generic/paths.h
+patching file sysdeps/unix/sysv/linux/paths.h
+```
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/glibc-2.43 # mkdir -v build
+mkdir: created directory 'build'
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/glibc-2.43 # cd build/
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/glibc-2.43/build # echo "rootsbindir=/usr/sbin" > configparms
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/glibc-2.43/build #
+```
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/glibc-2.43/build # time { ../configure  --prefix=/usr --host=$LFS_TGT --build=$(../scripts/config.guess) --disable-nscd libc_cv_slibdir=/usr/lib --enable-kernel=5.4 && make && make DESTDIR=$LFS install ;}
+
+[...]
+
+make[1]: Leaving directory '/mnt/usbcrypt/sources/glibc-2.43'
+
+real    10m37.889s
+user    12m20.147s
+sys     2m53.057s
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/glibc-2.43/build #
+
+```
+
+
 😉
 
 La Suite..
