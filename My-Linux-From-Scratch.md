@@ -236,7 +236,48 @@ Configured with: ../configure --target=x86_64-lfs-linux-gnu --prefix=/mnt/usbcry
 Thread model: single
 Supported LTO compression algorithms: zlib zstd
 gcc version 15.2.0 (GCC)
+
 [...]
+
+==================================================
+/mnt/usbcrypt/tools/x86_64-lfs-linux-gnu/bin/ld: mode elf_x86_64
+attempt to open /mnt/usbcrypt/lib/../lib/Scrt1.o succeeded
+/mnt/usbcrypt/lib/../lib/Scrt1.o
+attempt to open /mnt/usbcrypt/lib/../lib/crti.o succeeded
+/mnt/usbcrypt/lib/../lib/crti.o
+attempt to open /mnt/usbcrypt/tools/lib/gcc/x86_64-lfs-linux-gnu/15.2.0/crtbeginS.o succeeded
+/mnt/usbcrypt/tools/lib/gcc/x86_64-lfs-linux-gnu/15.2.0/crtbeginS.o
+attempt to open /tmp/ccsudj7s.o succeeded
+/tmp/ccsudj7s.o
+attempt to open /mnt/usbcrypt/tools/lib/gcc/x86_64-lfs-linux-gnu/15.2.0/libgcc.so failed
+attempt to open /mnt/usbcrypt/tools/lib/gcc/x86_64-lfs-linux-gnu/15.2.0/libgcc.a succeeded
+/mnt/usbcrypt/tools/lib/gcc/x86_64-lfs-linux-gnu/15.2.0/libgcc.a
+attempt to open /mnt/usbcrypt/tools/lib/gcc/x86_64-lfs-linux-gnu/15.2.0/libc.so failed
+attempt to open /mnt/usbcrypt/tools/lib/gcc/x86_64-lfs-linux-gnu/15.2.0/libc.a failed
+attempt to open /mnt/usbcrypt/tools/lib/gcc/x86_64-lfs-linux-gnu/15.2.0/../../../../x86_64-lfs-linux-gnu/lib/../lib/libc.so failed
+attempt to open /mnt/usbcrypt/tools/lib/gcc/x86_64-lfs-linux-gnu/15.2.0/../../../../x86_64-lfs-linux-gnu/lib/../lib/libc.a failed
+attempt to open /mnt/usbcrypt/lib/../lib/libc.so succeeded
+opened script file /mnt/usbcrypt/lib/../lib/libc.so
+/mnt/usbcrypt/lib/../lib/libc.so
+opened script file /mnt/usbcrypt/lib/../lib/libc.so
+attempt to open /mnt/usbcrypt/usr/lib/libc.so.6 succeeded
+/mnt/usbcrypt/usr/lib/libc.so.6
+attempt to open /mnt/usbcrypt/usr/lib/libc_nonshared.a succeeded
+/mnt/usbcrypt/usr/lib/libc_nonshared.a
+attempt to open /mnt/usbcrypt/usr/lib/ld-linux-x86-64.so.2 succeeded
+/mnt/usbcrypt/usr/lib/ld-linux-x86-64.so.2
+/mnt/usbcrypt/usr/lib/libc_nonshared.a
+/mnt/usbcrypt/usr/lib/ld-linux-x86-64.so.2
+attempt to open /mnt/usbcrypt/tools/lib/gcc/x86_64-lfs-linux-gnu/15.2.0/libgcc.so failed
+attempt to open /mnt/usbcrypt/tools/lib/gcc/x86_64-lfs-linux-gnu/15.2.0/libgcc.a succeeded
+/mnt/usbcrypt/tools/lib/gcc/x86_64-lfs-linux-gnu/15.2.0/libgcc.a
+attempt to open /mnt/usbcrypt/tools/lib/gcc/x86_64-lfs-linux-gnu/15.2.0/crtendS.o succeeded
+/mnt/usbcrypt/tools/lib/gcc/x86_64-lfs-linux-gnu/15.2.0/crtendS.o
+attempt to open /mnt/usbcrypt/lib/../lib/crtn.o succeeded
+/mnt/usbcrypt/lib/../lib/crtn.o
+ld-linux-x86-64.so.2 needed by /mnt/usbcrypt/usr/lib/libc.so.6
+found ld-linux-x86-64.so.2 at /mnt/usbcrypt/usr/lib/ld-linux-x86-64.so.2
+COLLECT_GCC_OPTIONS='-v' '-mtune=generic' '-march=x86-64' '-dumpdir' 'a.'
 ```
 
 😉
