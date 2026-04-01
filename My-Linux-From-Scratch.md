@@ -491,7 +491,7 @@ sys     0m8.246s
 ```
 
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [6.3. Ncurses-6.6](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/ncurses.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.3. Ncurses-6.6](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/ncurses.html)
 
 The Ncurses package contains libraries to handle character-type screens independently of terminals.
 
@@ -527,7 +527,7 @@ sys     0m11.666s
 ```
 
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [6.4. Bash-5.3](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/bash.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.4. Bash-5.3](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/bash.html)
 
 The Bash package contains the Bourne-Again Shell.
 
@@ -554,7 +554,7 @@ sys     0m9.552s
 ```
 
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [6.5. Coreutils-9.10](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/coreutils.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.5. Coreutils-9.10](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/coreutils.html)
 
 The Coreutils package contains the basic utilities required in all operating systems.
 
