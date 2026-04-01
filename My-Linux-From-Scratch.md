@@ -188,6 +188,8 @@ OK : nproc rapporte 16 cœurs logiques disponibles
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [🇫🇷 5.2. Binutils-2.46.0 — Passe 1](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/binutils-pass1.html)
 
+The Binutils package contains a linker, assembler, and other tools for managing object files.
+
 ```
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0/build # time { ../configure --prefix=$LFS/tools --with-sysroot=$LFS --target=$LFS_TGT --disable-nls --enable-gprofng=no --disable-werror --enable-new-dtags --enable-default-hash-style=gnu  && make && make install; }
 
@@ -210,6 +212,9 @@ sys     0m21.558s
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0/build #
 ```
 
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [5.3. GCC-15.2.0 — Passe 1](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/gcc-pass1.html) 
+
+The GCC package contains the GNU compiler collection, which includes the C and C++ compilers.
 
 ```
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0/build # time { ../configure --target=$LFS_TGT --prefix=$LFS/tools --with-glibc-version=2.43 --with-sysroot=$LFS --with-newlib --without-headers --enable-default-pie --enable-default-ssp --disable-nls --disable-shared --disable-multilib --disable-threads --disable-libatomic --disable-libgomp --disable-libquadmath --disable-libssp --disable-libvtv --disable-libstdcxx --enable-languages=c,c++ && make && make install; }
@@ -466,8 +471,6 @@ removed '/mnt/usbcrypt/usr/lib/libstdc++fs.la'
 removed '/mnt/usbcrypt/usr/lib/libsupc++.la'
 ```
 
-La Suite..
-
 #### Linux From Scratch - Version 13.0-systemd / [🇫🇷 Partie III. Construction des outils croisés LFS et des outils temporaires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/chapter06.html)
 
 ##### Linux From Scratch - Version 13.0-systemd / Partie III. Construction des outils croisés LFS et des outils temporaires / [🇫🇷 6. Compilation croisée des outils temporaires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/introduction.html)
@@ -476,6 +479,18 @@ La Suite..
 
 The M4 package contains a macro processor.
 
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/m4-1.4.21 # time { ./configure --prefix=/usr --host=$LFS_TGT --build=$(build-aux/config.guess) && make && make DESTDIR=$LFS install ; }
+make[1]: Leaving directory '/mnt/usbcrypt/sources/m4-1.4.21'
+
+real    5m14.521s
+user    0m29.202s
+sys     0m8.246s
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/m4-1.4.21 #
+```
+
+La Suite..
 
 😉
 
