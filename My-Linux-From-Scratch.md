@@ -102,7 +102,7 @@ sys     2m57.214s
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0/build/ # time { ../configure --target=$LFS_TGT --prefix=$LFS/tools --with-glibc-version=2.43 --with-sysroot=$LFS --with-newlib --without-headers --enable-default-pie --enable-default-ssp --disable-nls --disable-shared --disable-multilib --disable-threads --disable-libatomic --disable-libgomp --disable-libquadmath --disable-libssp --disable-libvtv --disable-libstdcxx --enable-languages=c,c++ && make && make install; }
 ```
 
-Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [5.4. Linux-6.18.10 API Headers](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/linux-headers.html)
+Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [🇫🇷 5.4. Linux-6.18.10 API Headers](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/linux-headers.html)
 
 * [The Linux Kernel Archives](https://kernel.org/)
 
@@ -136,7 +136,7 @@ HDRINST usr/include/asm/fcntl.h
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/linux-6.18.20 #
 ```
 
-Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [5.5. Glibc-2.43](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/glibc.html)
+Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [🇫🇷 5.5. Glibc-2.43](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/glibc.html)
 
 ```
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/glibc-2.43 # case $(uname -m) in i?86) ln -snfv ld-linux.so.2 $LFS/lib/ld-lsb.so.3; ;; x86_64) ln -snfv ../lib/ld-linux-x86-64.so.2 $LFS/lib64 ; ln -snfv ../lib/ld-linux-x86-64.so.2 $LFS/lib64/ld-lsb-x86-64.so.3 ; ;; esac
