@@ -4,6 +4,57 @@ Je me dis qu'installer un OS serait une bonne idée ; je choisis de me créer un
 
 Ca me permettra d'avoir une clef USB bootable (et encrypté par LUKS).
 
+```
+⛔🔜 root@srv-fr:/mnt/usbcrypt/sources # blkid
+/dev/sdc2: UUID="5f6a2163-fb54-4332-a0e5-c978af578209" TYPE="swap" PARTUUID="924ff0d3-02"
+/dev/sdc5: UUID="11fb01e9-98ed-4607-bd44-67d29ba14bb9" BLOCK_SIZE="4096" TYPE="ext4" PARTUUID="924ff0d3-05"
+/dev/sdc3: UUID="0987ec53-536d-4fd0-baac-5fb5a18e315e" BLOCK_SIZE="4096" TYPE="ext4" PARTUUID="924ff0d3-03"
+/dev/sdc1: UUID="f41d883b-24b4-410d-977e-841fa6596a55" BLOCK_SIZE="4096" TYPE="ext4" PARTUUID="924ff0d3-01"
+/dev/sda5: UUID="f66d48ab-0d7f-413a-b491-13fbdf27c64a" TYPE="swap" PARTUUID="dd8b1a04-05"
+/dev/sda1: UUID="53ce022d-147f-4929-ab33-37d87a4aa251" BLOCK_SIZE="4096" TYPE="ext4" PARTUUID="dd8b1a04-01"
+/dev/sda6: UUID="7a96efeb-3049-4a4c-a321-a9a930e90075" BLOCK_SIZE="4096" TYPE="ext4" PARTUUID="dd8b1a04-06"
+/dev/mapper/webcrypt: UUID="9d99e696-eba7-42fe-a3ef-748201749f92" BLOCK_SIZE="4096" TYPE="ext4"
+/dev/sdd5: UUID="5be8bdac-0134-4720-9a20-ac363859f090" TYPE="crypto_LUKS" PARTUUID="0a3170bc-05"
+/dev/sdd1: UUID="C7ED-E92F" BLOCK_SIZE="512" TYPE="vfat" PARTUUID="0a3170bc-01"
+/dev/loop2: TYPE="squashfs"
+/dev/loop0: TYPE="squashfs"
+/dev/mapper/usbcrypt: UUID="74f34b34-9f60-4f15-94f6-ba4d4aa8a07d" BLOCK_SIZE="4096" TYPE="ext4"
+/dev/sde1: UUID="963db33a-3861-460f-ae66-a8ff27ba93c8" LABEL="mini_usb" TYPE="crypto_LUKS" PARTUUID="1ee51893-01"
+```
+```
+⛔🔜 root@srv-fr:/mnt/usbcrypt/sources # lsblk -f /dev/sde
+NAME         FSTYPE      FSVER LABEL    UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
+sde          crypto_LUKS 2     mini_usb 963db33a-3861-460f-ae66-a8ff27ba93c8
+└─sde1       crypto_LUKS 2     mini_usb 963db33a-3861-460f-ae66-a8ff27ba93c8
+  └─usbcrypt ext4        1.0            74f34b34-9f60-4f15-94f6-ba4d4aa8a07d   11,1G    56% /mnt/usbcrypt
+```
+```
+⛔🔜 root@srv-fr:/mnt/usbcrypt/sources # lsblk -f /dev/sdd
+NAME         FSTYPE      FSVER LABEL UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
+sdd
+├─sdd1       vfat        FAT32       C7ED-E92F                                 5G     0% /mnt/usb
+├─sdd2
+└─sdd5       crypto_LUKS 2           5be8bdac-0134-4720-9a20-ac363859f090
+  └─webcrypt ext4        1.0         9d99e696-eba7-42fe-a3ef-748201749f92    7,1G    88% /mnt/webcrypt
+```
+```
+⛔🔜 root@srv-fr:/mnt/usbcrypt/sources # df -h
+Sys. de fichiers     Taille Utilisé Dispo Uti% Monté sur
+udev                    32G       0   32G   0% /dev
+tmpfs                  6,3G    3,1M  6,3G   1% /run
+/dev/sda1               83G     24G   55G  30% /
+tmpfs                   32G     37M   32G   1% /dev/shm
+tmpfs                  5,0M     16K  5,0M   1% /run/lock
+/dev/sda6              366G    309G   39G  90% /var
+/dev/loop0             105M    105M     0 100% /snap/core/17272
+/dev/fuse              128M     20K  128M   1% /etc/pve
+tmpfs                  6,3G    4,0K  6,3G   1% /run/user/0
+/dev/mapper/usbcrypt    29G     15G   13G  54% /mnt/usbcrypt
+/dev/mapper/webcrypt   111G     98G  7,1G  94% /mnt/webcrypt
+/dev/loop2             106M    106M     0 100% /snap/core/17284
+/dev/sdd1              5,0G    4,0K  5,0G   1% /mnt/usb
+```
+
 ---
 
 Linux From Scratch - Version 13.0-systemd / Informations préliminaires importantes / [iii. Instructions générales de compilation](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/partintro/generalinstructions.html)
@@ -11,7 +62,9 @@ Linux From Scratch - Version 13.0-systemd / Informations préliminaires importan
 Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [5.2. Binutils-2.46.0 — Passe 1](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/binutils-pass1.html)
 
 ```
-Wed Apr 01 18:51:22 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0/build # time { ../configure --prefix=$LFS/tools --with-sysroot=$LFS --target=$LFS_TGT --disable-nls --enable-gprofng=no --disable-werror --enable-new-dtags --enable-default-hash-style=gnu  && make && make install; }
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0/build # time { ../configure --prefix=$LFS/tools --with-sysroot=$LFS --target=$LFS_TGT --disable-nls --enable-gprofng=no --disable-werror --enable-new-dtags --enable-default-hash-style=gnu  && make && make install; }
+
+[...]
 
 make[5]: Leaving directory '/mnt/usbcrypt/sources/binutils-2.46.0/build/ld'
 make[4]: Leaving directory '/mnt/usbcrypt/sources/binutils-2.46.0/build/ld'
@@ -27,13 +80,23 @@ real    10m51.739s
 user    2m9.431s
 sys     0m21.558s
 
-Wed Apr 01 19:03:22 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0/build #
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0/build #
 ```
 
 ```
-Wed Apr 01 19:20:37 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0/build # time { ../configure --target=$LFS_TGT --prefix=$LFS/tools --with-glibc-version=2.43 --with-sysroot=$LFS --with-newlib --without-headers --enable-default-pie --enable-default-ssp --disable-nls --disable-shared --disable-multilib --disable-threads --disable-libatomic --disable-libgomp --disable-libquadmath --disable-libssp --disable-libvtv --disable-libstdcxx --enable-languages=c,c++ && make && make install; }
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0/build # time { ../configure --target=$LFS_TGT --prefix=$LFS/tools --with-glibc-version=2.43 --with-sysroot=$LFS --with-newlib --without-headers --enable-default-pie --enable-default-ssp --disable-nls --disable-shared --disable-multilib --disable-threads --disable-libatomic --disable-libgomp --disable-libquadmath --disable-libssp --disable-libvtv --disable-libstdcxx --enable-languages=c,c++ && make && make install; }
 
 [...]
+
+make[2]: Leaving directory '/mnt/usbcrypt/sources/gcc-15.2.0/build/gcc'
+make[1]: Leaving directory '/mnt/usbcrypt/sources/gcc-15.2.0/build'
+
+real    27m2.494s
+user    44m51.924s
+sys     2m57.214s
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0/build #
 ``` 
 
 😉
+
+La Suite..
