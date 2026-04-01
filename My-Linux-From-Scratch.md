@@ -2,8 +2,7 @@ Après avoir configuré mes clefs USB - [My-2026-Personnal-Security](https://git
 
 Je me dis qu'installer un OS serait une bonne idée ; je choisis de me créer un LFS un Linux de Zero : [🇫🇷 Linux From Scratch - Version 13.0-systemd](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/index.html) (Publié le 05 mars 2026) sur une de mes clef (une [mini usb de 32G](https://www.amazon.fr/dp/B07FCBCT4C)).
 
-Ca me permettra d'avoir une clef USB bootable (et encrypté par LUKS).
-
+Ca me permettra d'avoir une clef USB bootable (et encryptée par LUKS).
 
 ```
 ⛔🔜 root@srv-fr:/mnt/usbcrypt/sources # blkid
@@ -58,7 +57,48 @@ tmpfs                  6,3G    4,0K  6,3G   1% /run/user/0
 
 ---
 
-##### [🇫🇷 Linux From Scratch](http://fr.linuxfromscratch.org) - Version 13.0-systemd / Chapitre 2. Préparation du système hôte / [🇫🇷 2.2. Prérequis du système hôte](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter02/hostreqs.html)
+## [🇫🇷 Linux From Scratch](http://fr.linuxfromscratch.org) 
+
+[Linux From Scratch](http://linuxfromscratch.org) (LFS) is a project that provides you with step-by-step instructions for building your own custom Linux system, entirely from source code.
+
+### Linux From Scratch - [🇫🇷 Version 13.0-systemd](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/)
+
+#### Linux From Scratch - Version 13.0-systemd / [Chapitre 2. Préparation du système hôte](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter02/chapter02.html)
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 2. Préparation du système hôte / [🇫🇷 2.2. Prérequis du système hôte](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter02/hostreqs.html)
+
+```
+⛔🔜 lfs@srv-fr:~ # bash version-check.sh
+OK :     Coreutils 9.1    >= 8.1
+OK :     Bash      5.2.15 >= 3.2
+OK :     Binutils  2.40   >= 2.13.1
+OK :     Bison     3.8.2  >= 2.7
+OK :     Diffutils 3.8    >= 2.8.1
+OK :     Findutils 4.9.0  >= 4.2.31
+OK :     Gawk      5.2.1  >= 4.0.1
+OK :     GCC       12.2.0 >= 5.4
+OK :     GCC (C++) 12.2.0 >= 5.4
+OK :     Grep      3.8    >= 2.5.1a
+OK :     Gzip      1.12   >= 1.3.12
+OK :     M4        1.4.19 >= 1.4.10
+OK :     Make      4.3    >= 4.0
+OK :     Patch     2.7.6  >= 2.5.4
+OK :     Perl      5.36.0 >= 5.8.8
+OK :     Python    3.11.2 >= 3.4
+OK :     Sed       4.9    >= 4.1.5
+OK :     Tar       1.34   >= 1.22
+OK :     Texinfo          >= 5.0
+OK :     Xz        5.4.1  >= 5.0.0
+OK :     noyau Linux 6.8.12 >= 5.4
+OK :     le noyau Linux prend en charge les PTY UNIX 98
+Alias :
+OK :     awk  est GNU
+OK :     yacc est Bison
+OK :     sh   est Bash
+Vérification du compilateur :
+OK :     g++ fonctionne
+OK : nproc rapporte 16 cœurs logiques disponibles
+```
 
 ```
 ⛔🔜 lfs@srv-fr:~ # tree -a /home/lfs/
@@ -75,9 +115,9 @@ tmpfs                  6,3G    4,0K  6,3G   1% /run/user/0
 `-- wget-list-systemd
 ```
 
-##### [🇫🇷 Linux From Scratch](http://fr.linuxfromscratch.org) - Version 13.0-systemd / Informations préliminaires importantes / [🇫🇷 iii. Instructions générales de compilation](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/partintro/generalinstructions.html)
+##### Linux From Scratch - Version 13.0-systemd / Informations préliminaires importantes / [🇫🇷 iii. Instructions générales de compilation](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/partintro/generalinstructions.html)
 
-##### [Linux From Scratch](http://linuxfromscratch.org) - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [🇫🇷 5.2. Binutils-2.46.0 — Passe 1](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/binutils-pass1.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [🇫🇷 5.2. Binutils-2.46.0 — Passe 1](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/binutils-pass1.html)
 
 ```
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0/build # time { ../configure --prefix=$LFS/tools --with-sysroot=$LFS --target=$LFS_TGT --disable-nls --enable-gprofng=no --disable-werror --enable-new-dtags --enable-default-hash-style=gnu  && make && make install; }
