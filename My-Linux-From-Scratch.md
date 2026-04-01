@@ -280,6 +280,11 @@ found ld-linux-x86-64.so.2 at /mnt/usbcrypt/usr/lib/ld-linux-x86-64.so.2
 COLLECT_GCC_OPTIONS='-v' '-mtune=generic' '-march=x86-64' '-dumpdir' 'a.'
 ```
 
+```
+⛔🔜 lfs@srv-fr:~ # readelf -l a.out | grep ': /lib'
+      [Requesting program interpreter: /lib64/ld-linux-x86-64.so.2]
+```
+
 😉
 
 La Suite..
