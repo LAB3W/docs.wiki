@@ -135,18 +135,20 @@ BUG_REPORT_URL="https://bugs.debian.org/"
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 2. Préparation du système hôte / [🇫🇷 2.2. Prérequis du système hôte](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter02/hostreqs.html)
 
 ```
-⛔🔜 lfs@srv-fr:~ # tree -a /home/lfs/
-/home/lfs/
-|-- .bash_aliases
-|-- .bash_history
-|-- .bash_profile
-|-- .bashrc
-|-- .profile
-|-- .viminfo
-|-- .wget-hsts
-|-- md5sums
-|-- version-check.sh
-`-- wget-list-systemd
+⛔🔜 lfs@srv-fr:~ # tree -a -ug --si ~/
+[lfs      lfs      4.1k]  /home/lfs/
+|-- [lfs      lfs      2.9k]  .bash_aliases
+|-- [lfs      lfs      5.0k]  .bash_history
+|-- [lfs      lfs        59]  .bash_profile
+|-- [lfs      lfs       334]  .bashrc
+|-- [lfs      lfs       972]  .profile
+|-- [lfs      lfs      8.6k]  .viminfo
+|-- [lfs      lfs       169]  .wget-hsts
+|-- [root     root     5.1k]  md5sums
+|-- [lfs      lfs      3.0k]  version-check.sh
+`-- [root     root     6.0k]  wget-list-systemd
+
+1 directory, 10 files
 ```
 
 ```
