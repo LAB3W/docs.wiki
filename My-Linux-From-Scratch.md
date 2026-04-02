@@ -1,4 +1,4 @@
-After configuring my USB drives - [My-2026-Personal-Security](https://github.com/LAB3W/docs/wiki/My-2026-Personal-Security);
+After configuring my USB drives - [My-2026-Personal-Security](https://github.com/LAB3W/docs/wiki/My-2026-Personal-Security) ;
 
 I thought installing an OS would be a good idea; I chose to create a LFS [🇫🇷 Linux From Scratch - Version 13.0-systemd](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/index.html) (Published on March 5, 2026) on one of my keys (a [mini 32G USB](https://www.amazon.fr/dp/B07FCBCT4C)) or something more suitable like [ICY BOX IB-1817MC-C31](https://www.ldlc.com/fiche/PB00475601.html) for a 2TB max M.2 NVMe SSD.
 
