@@ -987,9 +987,119 @@ As a finishing touch, create a utility symbolic link. Many programs and scripts 
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # cd ..
 ```
 
-#### Linux From Scratch - Version 13.0-systemd / [Partie III. Construction des outils croisés LFS et des outils temporaires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/chapter07.html)
+#### Linux From Scratch - Version 13.0-systemd / [🇫🇷 Partie III. Construction des outils croisés LFS et des outils temporaires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/chapter07.html)
 
-#####  Linux From Scratch - Version 13.0-systemd / Partie III. Construction des outils croisés LFS et des outils temporaires / [7. Entrée dans le chroot et construction des outils temporaires supplémentaires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/introduction.html)
+#####  Linux From Scratch - Version 13.0-systemd / Partie III. Construction des outils croisés LFS et des outils temporaires / [🇫🇷 7. Entrée dans le chroot et construction des outils temporaires supplémentaires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/introduction.html)
+
+#####  Linux From Scratch - Version 13.0-systemd / Partie III. Construction des outils croisés LFS et des outils temporaires / [🇫🇷 7.2. Changement du propriétaire ](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/changingowner.html)
+
+```
+⛔🔜 root@srv-fr:/mnt/usbcrypt # env
+SHELL=/bin/bash
+SSH_AUTH_SOCK=/tmp/ssh-04ZtVNzBv3pb/agent.3282
+SSH_AGENT_PID=3284
+PWD=/mnt/usbcrypt
+LOGNAME=root
+XDG_SESSION_TYPE=tty
+LS_OPTIONS=--color=auto
+MOTD_SHOWN=pam
+HOME=/root
+LANG=fr_FR.UTF-8
+LS_COLORS=rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*.html=38;5;171:*.js=38;5;153:*.php=38;1;153:*.pl=38;1;153:*.pm=00;36:*.rrd=38;5;172:*.txt=38;5;153:*.conf=38;5;71:*.sh=32;2;81:*.private=33;2;81:*.key=33;1;81:*.pem=33;1;81:*.crt=33;1;81
+SSH_CONNECTION=fc01::172:16:0:142 53463 fc01::10:106:0:252 22
+XDG_SESSION_CLASS=user
+TERM=xterm
+USER=root
+SHLVL=1
+XDG_SESSION_ID=22999
+XDG_RUNTIME_DIR=/run/user/0
+PS1=\[\e]0;\u@\h: \w\a\]\e[38;5;153m\d \t \033[38;0;32m⛔\033[00m🔜 \[\e[32;1m\]\u\e[0m@\[\e[31;1m\]\h\e[38;5;153m:\[\e[34;1m\]\w\[\e[37;1m\] \e[38;5;172m# \[\e[0m\]
+SSH_CLIENT=fc01::172:16:0:142 53463 22
+LFS=/mnt/usbcrypt/
+XDG_DATA_DIRS=/usr/local/share:/usr/share:/var/lib/snapd/desktop
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/bin/X11:/usr/local/openldap/bin
+DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/0/bus
+SSH_TTY=/dev/pts/1
+OLDPWD=/bin
+_=/usr/bin/env
+```
+
+
+```
+⛔🔜 root@srv-fr:/mnt/usbcrypt # chown --from lfs -R root:root $LFS/{usr,var,etc,tools}
+```
+
+```
+⛔🔜 root@srv-fr:/mnt/usbcrypt # case $(uname -m) in x86_64) chown --from lfs -R root:root $LFS/lib64 ;; esac
+```
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.3. Préparer les systèmes de fichiers virtuels du noyau](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/kernfs.html)
+
+Applications running in user space use various filesystems created by the kernel to communicate with the kernel itself. These filesystems are virtual because they don't use any disk space. Their contents reside in memory. These filesystems must be mounted in the $LFS directory tree so that applications can find them in the chroot environment.
+
+Start by creating the directories where the filesystems will be mounted :
+```
+⛔🔜 root@srv-fr:/mnt/usbcrypt # mkdir -pv $LFS/{dev,proc,sys,run}
+```
+
+###### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / 7.3.1. Mount and power `/dev`
+
+```
+⛔🔜 root@srv-fr:/mnt/usbcrypt # mount -v --bind /dev $LFS/dev
+```
+
+###### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / 7.3.2. Mounting the kernel virtual file systems
+```
+⛔🔜 root@srv-fr:/mnt/usbcrypt # mount -vt devpts devpts -o gid=5,mode=0620 $LFS/dev/pts
+⛔🔜 root@srv-fr:/mnt/usbcrypt # mount -vt proc proc $LFS/proc
+⛔🔜 root@srv-fr:/mnt/usbcrypt # mount -vt sysfs sysfs $LFS/sys
+⛔🔜 root@srv-fr:/mnt/usbcrypt # mount -vt tmpfs tmpfs $LFS/run
+```
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.4. Entrer dans l'environnement chroot](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/chroot.html)
+
+Now that all the packages required to build the remaining tools are on the system, it's time to enter the chroot environment to finish installing the temporary tools. We will also use this environment for the final system installation.
+
+```
+⛔🔜 root@srv-fr:/mnt/usbcrypt # chroot "$LFS" /usr/bin/env -i HOME=/root TERM="$TERM" PS1='(lfs chroot) \u:\w\$ ' PATH=/usr/bin:/usr/sbin MAKEFLAGS="-j$(nproc)" TESTSUITEFLAGS="-j$(nproc)" /bin/bash --login
+```
+
+```
+⛔🔜 root@srv-fr:/mnt/usbcrypt # chroot "$LFS" /usr/bin/env -i HOME=/root TERM="$TERMchroot "$LFS" /usr/bin/env -i HOME=/root TERM="$TERM" PS1='(lfs chroot) \u:\w\$ ' PATH=/usr/bin:/usr/sbin MAKEFLAGS="-j$(nproc)" TESTSUITEFLAGS="-j$(nproc)" /bin/bash --login
+dircolors: no SHELL environment variable, and no shell type option given
+Initialising new SSH agent...
+bash: /usr/bin/ssh-agent: No such file or directory
+bash: /root/.ssh/environement: No such file or directory
+succeeded
+chmod: cannot access '/root/.ssh/environement': No such file or directory
+bash: /dev/null: No such file or directory
+bash: /usr/bin/ssh-add: No such file or directory
+bash: /dev/null: No such file or directory
+```
+
+```
+⛔🔜 I have no name!@srv-fr:/ # pwd
+/
+```
+
+```
+⛔🔜 I have no name!@srv-fr:/ # ls -l
+total 56
+-rw-r--r--  1 0 0  1846 Mar  5 21:03 README.md
+lrwxrwxrwx  1 0 0     7 Apr  1 14:32 bin -> usr/bin
+drwxr-xr-x  3 0 0  4096 Apr  1 16:38 boot
+drwxr-xr-x  2 0 0  4096 Apr  1 19:36 etc
+drwxr-xr-x  3 0 0  4096 Mar 31 14:11 home
+lrwxrwxrwx  1 0 0     7 Apr  1 14:32 lib -> usr/lib
+drwxr-xr-x  2 0 0  4096 Apr  1 18:45 lib64
+drwx------  2 0 0 16384 Feb 17 15:05 lost+found
+drwxr-xr-x  2 0 0  4096 Mar 31 15:40 root
+lrwxrwxrwx  1 0 0     8 Apr  1 14:32 sbin -> usr/sbin
+drwxrwxrwt 21 0 0  4096 Apr  2 01:18 sources
+drwxr-xr-x  8 0 0  4096 Apr  1 17:54 tools
+drwxr-xr-x  9 0 0  4096 Apr  2 01:48 usr
+drwxr-xr-x  4 0 0  4096 Apr  1 19:36 var
+```
 
 La Suite..
 
