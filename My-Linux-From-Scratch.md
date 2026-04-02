@@ -1367,6 +1367,29 @@ The chroot name should be changed from "srv-fr" to "lfs_srv-fr".
 ⛔🔜 root@lfs_srv-fr:/ #
 ```
 
+I had "already prepared" a "personal user" directory with data.
+
+```
+⛔🔜 root@lfs_srv-fr:/ # cd /home/
+⛔🔜 root@lfs_srv-fr:/home #
+⛔🔜 root@lfs_srv-fr:/home # du -sh orj/
+9.1G    orj/
+```
+
+```
+⛔🔜 root@lfs_srv-fr:/home # ls -la orj/
+total 24
+drwxrwxr-x  6   33 1000 4096 Mar 31 14:17 .
+drwxr-xr-x  3 root root 4096 Mar 31 14:11 ..
+drwx------ 10 1000 1000 4096 Mar 31 14:11 .prv
+drwx------  2 1000 1000 4096 Mar 31 14:28 .ssh
+drwxr-x---  3 1000 1000 4096 Jul  2  2016 backup_db
+drwxr-x---  2  997  998 4096 Mar 31 15:26 backup_mails
+[...]
+```
+
+Romain.
+
 ---
 
 La Suite..
