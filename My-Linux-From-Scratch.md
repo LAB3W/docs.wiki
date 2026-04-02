@@ -220,6 +220,28 @@ OK :     g++ fonctionne
 OK : nproc rapporte 16 cœurs logiques disponibles
 ```
 
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 3. Paquets et correctifs / [🇫🇷 3.1. Introduction](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter03/introduction.html)
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt # mkdir -v $LFS/sources
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt # chmod -v a+wt $LFS/sources
+```
+
+To download all packages and patches using [wget-list](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/wget-list-systemd) as input for the wget command, use :
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt # wget --input-file=wget-list-systemd --continue --directory-prefix=$LFS/sources
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt # ~~wget -4 --input-file=http://fr.linuxfromscratch.org/view/lfs-systemd-stable/md5sums --continue --directory-prefix=$LFS/sources~~
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt # pushd $LFS/sources
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt # pushd md5sum -c md5sums
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt # popd
+```
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt # chown root:root $LFS/sources/*
+
+```
+
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 4. Dernières préparations / [🇫🇷 4.4. Configurer l'environnement](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter04/settingenvironment.html) 
 
 ...
