@@ -1104,7 +1104,7 @@ tmpfs                  6,3G    4,0K  6,3G   1% /run/user/0
 </details>
 
 ```
-⛔🔜 root@srv-fr:/mnt/usbcrypt # chroot "$LFS" /usr/bin/env -i HOME=/root TERM="$TERMchroot "$LFS" /usr/bin/env -i HOME=/root TERM="$TERM" PS1='(lfs chroot) \u:\w\$ ' PATH=/usr/bin:/usr/sbin MAKEFLAGS="-j$(nproc)" TESTSUITEFLAGS="-j$(nproc)" /bin/bash --login
+⛔🔜 root@srv-fr:/mnt/usbcrypt # chroot "$LFS" /usr/bin/env -i HOME=/root TERM="$TERM" PS1='(lfs chroot) \u:\w\$ ' PATH=/usr/bin:/usr/sbin MAKEFLAGS="-j$(nproc)" TESTSUITEFLAGS="-j$(nproc)" /bin/bash --login
 Initialising new SSH agent...
 bash: /usr/bin/ssh-agent: No such file or directory
 bash: /root/.ssh/environement: No such file or directory
@@ -1470,6 +1470,27 @@ The Bison package contains an analyzer generator.
 
 
 ```
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.9. Perl-5.42.0](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/perl.html)
+
+The Perl package contains the Practical Extraction and Report Language.
+
+Prepare the Perl compilation :
+
+```
+⛔🔜 root@lfs_srv-fr:/sources # cd perl
+sh Configure -des                                         \
+             -D prefix=/usr                               \
+             -D vendorprefix=/usr                         \
+             -D useshrplib                                \
+             -D privlib=/usr/lib/perl5/5.42/core_perl     \
+             -D archlib=/usr/lib/perl5/5.42/core_perl     \
+             -D sitelib=/usr/lib/perl5/5.42/site_perl     \
+             -D sitearch=/usr/lib/perl5/5.42/site_perl    \
+             -D vendorlib=/usr/lib/perl5/5.42/vendor_perl \
+             -D vendorarch=/usr/lib/perl5/5.42/vendor_perl
+```
+
 
 ---
 
