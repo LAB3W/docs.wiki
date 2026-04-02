@@ -1351,7 +1351,7 @@ nogroup:x:65534:
 EOF
 ```
 
-Some tests in Chapter 8 require a regular user account. We add this user account here and delete it at the end of this chapter.
+Some tests in [Chapter 8](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter08/chapter08.html) require a regular user account. We add this user account here and delete it at the end of this chapter.
 ```
 ⛔🔜 I have no name!@srv-fr:/ # echo "tester:x:101:101::/home/tester:/bin/bash" >> /etc/passwd
 ⛔🔜 I have no name!@srv-fr:/ # echo "tester:x:101:" >> /etc/group
@@ -1488,8 +1488,16 @@ Prepare the Perl compilation :
 ⛔🔜 root@lfs_srv-fr:/sources/perl-5.42.0 # time { sh Configure -des -D prefix=/usr -D vendorprefix=/usr -D useshrplib -D privlib=/usr/lib/perl5/5.42/core_perl -D archlib=/usr/lib/perl5/5.42/core_perl -D sitelib=/usr/lib/perl5/5.42/site_perl -D sitearch=/usr/lib/perl5/5.42/site_perl -D vendorlib=/usr/lib/perl5/5.42/vendor_perl -D vendorarch=/usr/lib/perl5/5.42/vendor_perl && make && make install ; }
 [...]
 
+LD_LIBRARY_PATH=/sources/perl-5.42.0  ./perl -Ilib -I. installman --destdir=
+Manual page installation was disabled by Configure
+
+real    11m47.544s
+user    4m6.827s
+sys     0m22.205s
+
 ⛔🔜 root@lfs_srv-fr:/sources/perl-5.42.0 # cd ..     
 ```
+
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.10. Python-3.14.3](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/Python.html)
 
