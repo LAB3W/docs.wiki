@@ -383,6 +383,14 @@ md5sum: WARNING: 1 listed file could not be read
 The Binutils package contains a linker, assembler, and other tools for managing object files.
 
 ```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # tar -xf binutils-2.46.0.tar.xz
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # cd binutils-2.46.0
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0 #
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0 # mkdir build
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0 # cd build
+```
+
+```
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0/build # time { ../configure --prefix=$LFS/tools --with-sysroot=$LFS --target=$LFS_TGT --disable-nls --enable-gprofng=no --disable-werror --enable-new-dtags --enable-default-hash-style=gnu  && make && make install; }
 
 [...]
