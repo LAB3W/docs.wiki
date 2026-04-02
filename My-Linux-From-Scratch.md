@@ -333,13 +333,13 @@ md5sum: WARNING: 1 listed file could not be read
 
 ```
 ⛔🔜 root@srv-fr:/mnt/usbcrypt # chown root:root $LFS/sources/*
-
 ```
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 4. Dernières préparations / [🇫🇷 4.3. Add the LFS user](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter04/addinguser.html) 
 
 ...
 
+Example : 
 ```
 ⛔🔜 root@srv-fr:/mnt/usbcrypt # su - lfs
 ⛔🔜 lfs@srv-fr:~ # tree -a -ug --si ~/
@@ -359,6 +359,15 @@ md5sum: WARNING: 1 listed file could not be read
 ```
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapter 4. Final Preparations / [🇫🇷 4.4. Configure the environment](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter04/settingenvironment.html) 
+
+Set up a good working environment by creating two new startup files for the bash shell. As the lfs user, run the following command to create a new `.bash_profile` :
+
+```
+⛔🔜 lfs@srv-fr:~ # cat > ~/.bash_profile << "EOF"
+exec env -i HOME=$HOME TERM=$TERM PS1='\u:\w\$ ' /bin/bash
+EOF
+```
+
 
 ...
 
