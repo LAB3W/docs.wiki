@@ -1699,6 +1699,7 @@ tmpfs                  32G     0   32G   0% /run
 
 #### Linux From Scratch - Version 13.0-systemd / IV. Construction du système LFS / [🇫🇷 Chapitre 8. Installer les logiciels du système de base ](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter08/introduction.html) 
 
+See you tomorrow !
 
 ---
 
