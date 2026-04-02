@@ -177,24 +177,7 @@ BUG_REPORT_URL="https://bugs.debian.org/"
 ##### Linux From Scratch - Version 13.0-systemd / Chapter 2. Host System Preparation / [🇫🇷 2.2. Host system prerequisites](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter02/hostreqs.html)
 
 ```
-⛔🔜 lfs@srv-fr:/mnt/usbcrypt # tree -a -ug --si ~/
-[lfs      lfs      4.1k]  /home/lfs/
-|-- [lfs      lfs      2.9k]  .bash_aliases
-|-- [lfs      lfs      5.0k]  .bash_history
-|-- [lfs      lfs        59]  .bash_profile
-|-- [lfs      lfs       334]  .bashrc
-|-- [lfs      lfs       972]  .profile
-|-- [lfs      lfs      8.6k]  .viminfo
-|-- [lfs      lfs       169]  .wget-hsts
-|-- [root     root     5.1k]  md5sums
-|-- [lfs      lfs      3.0k]  version-check.sh
-`-- [root     root     6.0k]  wget-list-systemd
-
-1 directory, 10 files
-```
-
-```
-⛔🔜 lfs@srv-fr:/mnt/usbcrypt # bash ~/version-check.sh
+⛔🔜 root@srv-fr:/mnt/usbcrypt # bash /home/lfs/version-check.sh
 OK :     Coreutils 9.1    >= 8.1
 OK :     Bash      5.2.15 >= 3.2
 OK :     Binutils  2.40   >= 2.13.1
@@ -226,9 +209,32 @@ OK :     g++ fonctionne
 OK : nproc rapporte 16 cœurs logiques disponibles
 ```
 
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 4. Dernières préparations / [🇫🇷 4.3. Ajouter l'utilisateur LFS](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter04/addinguser.html) 
+
+...
+
+```
+⛔🔜 root@srv-fr:/mnt/usbcrypt # su - lfs
+⛔🔜 lfs@srv-fr:~ # tree -a -ug --si ~/
+[lfs      lfs      4.1k]  /home/lfs/
+|-- [lfs      lfs      2.9k]  .bash_aliases
+|-- [lfs      lfs      5.0k]  .bash_history
+|-- [lfs      lfs        59]  .bash_profile
+|-- [lfs      lfs       334]  .bashrc
+|-- [lfs      lfs       972]  .profile
+|-- [lfs      lfs      8.6k]  .viminfo
+|-- [lfs      lfs       169]  .wget-hsts
+|-- [root     root     5.1k]  md5sums
+|-- [lfs      lfs      3.0k]  version-check.sh
+`-- [root     root     6.0k]  wget-list-systemd
+
+1 directory, 10 files
+```
+
 ##### Linux From Scratch - Version 13.0-systemd / Chapter 3. Packages and Patches / [🇫🇷 3.1. Introduction](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter03/introduction.html)
 
 ```
+⛔🔜 lfs@srv-fr:~ # cd /mnt/usbcrypt
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt # mkdir -v $LFS/sources
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt # chmod -v a+wt $LFS/sources
 le mode de '/mnt/usbcrypt/sources' a été conservé à 1777 (rwxrwxrwt)
