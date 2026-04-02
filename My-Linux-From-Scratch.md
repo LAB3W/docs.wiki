@@ -592,9 +592,23 @@ renamed '/mnt/usbcrypt/usr/share/man/man1/chroot.1' -> '/mnt/usbcrypt/usr/share/
 
 The Diffutils package contains programs that display the differences between files or directories.
 
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # tar xf diffutils-3.12.tar.xz
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # cd diffutils-3.12
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/diffutils-3.12 # time { ./configure --prefix=/usr --host=$LFS_TGT gl_cv_func_strcasecmp_works=y --build=$(./build-aux/config.guess) && make && make DESTDIR=$LFS install ; }
+[...]
+
+make[1]: Leaving directory '/mnt/usbcrypt/sources/diffutils-3.12'
+
+real    1m47.101s
+user    0m26.474s
+sys     0m7.197s
+```
 
 
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [6.7. File-5.46](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/file.html) 
 
+The File package contains a tool to determine the type of one or more given files.
 
 La Suite..
 
