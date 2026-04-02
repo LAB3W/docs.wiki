@@ -1061,8 +1061,34 @@ Start by creating the directories where the filesystems will be mounted :
 Now that all the packages required to build the remaining tools are on the system, it's time to enter the chroot environment to finish installing the temporary tools. We will also use this environment for the final system installation.
 
 ```
-⛔🔜 root@srv-fr:/mnt/usbcrypt # chroot "$LFS" /usr/bin/env -i HOME=/root TERM="$TERM" PS1='(lfs chroot) \u:\w\$ ' PATH=/usr/bin:/usr/sbin MAKEFLAGS="-j$(nproc)" TESTSUITEFLAGS="-j$(nproc)" /bin/bash --login
+⛔🔜 root@srv-fr:/mnt/usbcrypt # df -h
+Sys. de fichiers     Taille Utilisé Dispo Uti% Monté sur
+udev                    32G       0   32G   0% /dev
+tmpfs                  6,3G    3,1M  6,3G   1% /run
+/dev/sda1               83G     24G   55G  30% /
+tmpfs                   32G     37M   32G   1% /dev/shm
+tmpfs                  5,0M     16K  5,0M   1% /run/lock
+/dev/sda6              366G    309G   39G  90% /var
+/dev/loop0             105M    105M     0 100% /snap/core/17272
+/dev/fuse              128M     20K  128M   1% /etc/pve
+tmpfs                  6,3G    4,0K  6,3G   1% /run/user/0
+/dev/mapper/usbcrypt    29G     22G  6,0G  78% /mnt/usbcrypt
+/dev/mapper/webcrypt   111G     98G  7,1G  94% /mnt/webcrypt
+/dev/loop2             106M    106M     0 100% /snap/core/17284
+/dev/sdd1              5,0G    4,0K  5,0G   1% /mnt/usb
 ```
+
+<details>
+
+
+```
+# Before install
+/dev/mapper/usbcrypt    29G     15G   13G  54% /mnt/usbcrypt
+# Now
+/dev/mapper/usbcrypt    29G     22G  6,0G  78% /mnt/usbcrypt
+```
+
+</details>
 
 ```
 ⛔🔜 root@srv-fr:/mnt/usbcrypt # chroot "$LFS" /usr/bin/env -i HOME=/root TERM="$TERMchroot "$LFS" /usr/bin/env -i HOME=/root TERM="$TERM" PS1='(lfs chroot) \u:\w\$ ' PATH=/usr/bin:/usr/sbin MAKEFLAGS="-j$(nproc)" TESTSUITEFLAGS="-j$(nproc)" /bin/bash --login
