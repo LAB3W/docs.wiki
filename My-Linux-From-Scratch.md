@@ -1422,14 +1422,21 @@ drwxr-x---  2  997  998 4096 Mar 31 15:26 backup_mails
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.7. Gettext-1.0](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/gettext.html)
 
+Configure and Compile the package :
+
 ```
 ⛔🔜 root@lfs_srv-fr:/ # cd sources/gettext-1.0
-⛔🔜 root@lfs_srv-fr:/sources/gettext-1.0 # time { ./configure --disable-shared ; }
+⛔🔜 root@lfs_srv-fr:/sources/gettext-1.0 # time { ./configure --disable-shared && make ; }
 ```
 
-Here's what the configuration option `--disable-shared` means:
+Here's what the configuration option `--disable-shared` means :
 > We don't need to install the GetText shared libraries right now, so there's no need to build them.
 
+
+Install the programs `msgfmt`, `msgmerge` and `xgettext` :
+```
+⛔🔜 root@lfs_srv-fr:/sources/gettext-1.0 # cp -v gettext-tools/src/{msgfmt,msgmerge,xgettext} /usr/bin
+```
 
 ---
 
