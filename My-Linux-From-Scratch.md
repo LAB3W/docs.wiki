@@ -234,7 +234,7 @@ To download all packages and patches using [wget-list](http://fr.linuxfromscratc
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt # wget --input-file=wget-list-systemd --continue --directory-prefix=$LFS/sources
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt # ~~wget -4 --input-file=http://fr.linuxfromscratch.org/view/lfs-systemd-stable/md5sums --continue --directory-prefix=$LFS/sources~~
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt # pushd $LFS/sources
-⛔🔜 lfs@srv-fr:/mnt/usbcrypt # pushd md5sum -c md5sums
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt # md5sum -c md5sums
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt # popd
 ```
 
