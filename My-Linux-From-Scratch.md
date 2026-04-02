@@ -93,6 +93,24 @@ We mount the encrypted partition and open it in a folder :
 
 ---
 
+```
+⛔🔜 root@srv-fr:/mnt/usbcrypt # uname -a
+Linux srv-fr 6.8.12-18-pve #1 SMP PREEMPT_DYNAMIC PMX 6.8.12-18 (2025-12-15T18:07Z) x86_64 GNU/Linux
+```
+
+```
+⛔🔜 root@srv-fr:/mnt/usbcrypt # cat /etc/os-release
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+VERSION_CODENAME=bookworm
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+```
+
 ## [🇫🇷 Linux From Scratch](http://fr.linuxfromscratch.org) 
 
 [Linux From Scratch](http://linuxfromscratch.org) (LFS) is a project that provides you with step-by-step instructions for building your own custom Linux system, entirely from source code.
@@ -148,24 +166,6 @@ We mount the encrypted partition and open it in a folder :
           horloge: 2400MHz (0.4ns)
 
 [...]
-```
-
-```
-⛔🔜 root@srv-fr:/mnt/usbcrypt # uname -a
-Linux srv-fr 6.8.12-18-pve #1 SMP PREEMPT_DYNAMIC PMX 6.8.12-18 (2025-12-15T18:07Z) x86_64 GNU/Linux
-```
-
-```
-⛔🔜 root@srv-fr:/mnt/usbcrypt # cat /etc/os-release
-PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
-NAME="Debian GNU/Linux"
-VERSION_ID="12"
-VERSION="12 (bookworm)"
-VERSION_CODENAME=bookworm
-ID=debian
-HOME_URL="https://www.debian.org/"
-SUPPORT_URL="https://www.debian.org/support"
-BUG_REPORT_URL="https://bugs.debian.org/"
 ```
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 2. Préparation du système hôte / [🇫🇷 2.2. Prérequis du système hôte](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter02/hostreqs.html)
