@@ -223,8 +223,8 @@ OK : nproc rapporte 16 cœurs logiques disponibles
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 3. Paquets et correctifs / [🇫🇷 3.1. Introduction](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter03/introduction.html)
 
 ```
-⛔🔜 root@srv-fr:/mnt/usbcrypt # mkdir -v $LFS/sources
-⛔🔜 root@srv-fr:/mnt/usbcrypt # chmod -v a+wt $LFS/sources
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt # mkdir -v $LFS/sources
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt # chmod -v a+wt $LFS/sources
 le mode de '/mnt/usbcrypt/sources' a été conservé à 1777 (rwxrwxrwt)
 ```
 
