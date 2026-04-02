@@ -2010,9 +2010,9 @@ The Man-pages package contains approximately 2,400 pages of manual.
 
 ---
 
-In [Chapter 8](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter08/chapter08.html), the complete LFS system is built. Another advantage of the chroot environment is that it allows you to continue using the host system while LFS is being built. You can continue using your computer normally while waiting for a package to finish building.
+In [🇫🇷 Chapter 8](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter08/chapter08.html), the complete LFS system is built. Another advantage of the chroot environment is that it allows you to continue using the host system while LFS is being built. You can continue using your computer normally while waiting for a package to finish building.
 
-To complete the installation, the basic system configuration is added in [Chapter 9](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter09/chapter09.html), and the kernel and bootloader are configured in [Chapter 10](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter10/chapter10.html). [Chapter 11](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter11/chapter11.html) contains information about continuing your LFS experience after this book. After following the steps in this book, your computer will be ready to boot into the new LFS system.
+To complete the installation, the basic system configuration is added in [🇫🇷 Chapter 9](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter09/chapter09.html), and the kernel and bootloader are configured in [🇫🇷 Chapter 10](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter10/chapter10.html). [🇫🇷 Chapter 11](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter11/chapter11.html) contains information about continuing your LFS experience after this book. After following the steps in this book, your computer will be ready to boot into the new LFS system.
 
 This is a quick overview of the process. Detailed information on each step is covered in subsequent chapters. Any elements that might seem complicated will be clarified, and everything will make sense as you embark on your LFS journey.
 
