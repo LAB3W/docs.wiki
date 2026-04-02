@@ -1663,6 +1663,12 @@ sys     0m16.945s
 
 ....
 
+
+#### Linux From Scratch - Version 13.0-systemd / [🇫🇷 IV. Construction du système LFS](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/part4.html) 
+
+#### Linux From Scratch - Version 13.0-systemd / IV. Construction du système LFS / [🇫🇷 Chapitre 8. Installer les logiciels du système de base ](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter08/introduction.html) 
+
+
 ---
 
 The Sequel..
