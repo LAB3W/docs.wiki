@@ -624,10 +624,10 @@ The `file` command on the build host must be the same version as the one we are 
 
 ```
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46 # mkdir build
-⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46 # pushd build
-⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46 # ../configure --disable-bzlib --disable-libseccomp --disable-xzlib  --disable-zlib
-⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46 # make
-⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46 # popd
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46/build # pushd build
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46/build # ../configure --disable-bzlib --disable-libseccomp --disable-xzlib  --disable-zlib
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46/build # make
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46/build # popd
 ```
 
 Prepare the File compilation : (`./configure ...`) ; Compile the package (`make FILE_COMPILE=$(pwd)/build/src/file`) ; Install the package (`make DESTDIR=$LFS install`)
@@ -635,78 +635,25 @@ Prepare the File compilation : (`./configure ...`) ; Compile the package (`make 
 ```
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46 # time { ./configure --prefix=/usr --host=$LFS_TGT --build=$(./config.guess) && make FILE_COMPILE=$(pwd)/build/src/file && make DESTDIR=$LFS install ; }
 [...]
-configure: creating ./config.status
-config.status: creating Makefile
-config.status: creating src/Makefile
-config.status: creating magic/Makefile
-config.status: creating tests/Makefile
-config.status: creating doc/Makefile
-config.status: creating python/Makefile
-config.status: creating libmagic.pc
-config.status: creating config.h
-config.status: executing depfiles commands
-config.status: executing libtool commands
-make  all-recursive
-make[1]: Entering directory '/mnt/usbcrypt/sources/file-5.46'
-Making all in src
-make[2]: Entering directory '/mnt/usbcrypt/sources/file-5.46/src'
-sed -e "s/X.YY/$(echo 5.46 | tr -d .)/" < ../src/magic.h.in > magic.h
-make  all-am
-make[3]: Entering directory '/mnt/usbcrypt/sources/file-5.46/src'
-  CC       file.o
-  CC       seccomp.o
-  CC       buffer.lo
-  CC       magic.lo
-  CC       apprentice.lo
-  CC       softmagic.lo
-  CC       ascmagic.lo
-  CC       encoding.lo
-  CC       compress.lo
-  CC       is_csv.lo
-  CC       is_json.lo
-  CC       is_simh.lo
-  CC       is_tar.lo
-  CC       readelf.lo
-  CC       print.lo
-  CC       fsmagic.lo
-  CC       funcs.lo
-  CC       apptype.lo
-  CC       der.lo
-  CC       cdf.lo
-  CC       cdf_time.lo
-  CC       readcdf.lo
-  CC       fmtcheck.lo
-  CCLD     libmagic.la
-  CCLD     file
-make[3]: Leaving directory '/mnt/usbcrypt/sources/file-5.46/src'
-make[2]: Leaving directory '/mnt/usbcrypt/sources/file-5.46/src'
-Making all in magic
-make[2]: Entering directory '/mnt/usbcrypt/sources/file-5.46/magic'
-/mnt/usbcrypt/sources/file-5.46/build/src/file -C -m magic
-make[2]: /mnt/usbcrypt/sources/file-5.46/build/src/file: No such file or directory
-make[2]: *** [Makefile:871: magic.mgc] Error 127
-make[2]: Leaving directory '/mnt/usbcrypt/sources/file-5.46/magic'
-make[1]: *** [Makefile:465: all-recursive] Error 1
-make[1]: Leaving directory '/mnt/usbcrypt/sources/file-5.46'
-make: *** [Makefile:374: all] Error 2
 
-real    0m25.175s
-user    0m9.244s
-sys     0m2.225s
+real    0m30.400s
+user    0m9.402s
+sys     0m2.406s
 
 ```
-
-Error ....
 
 Delete the libtool archive file as it is dangerous for cross-compilation :
 
 ```
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46 # rm -v $LFS/usr/lib/libmagic.la
+removed '/mnt/usbcrypt/usr/lib/libmagic.la'
 ```
 
 ```
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46 # cd ..
 ```
+
+
 La Suite..
 
 😉
