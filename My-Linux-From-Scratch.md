@@ -1596,7 +1596,7 @@ Some tests in [Chapter 8](http://fr.linuxfromscratch.org/view/lfs-systemd-stable
 ⛔🔜 I have no name!@srv-fr:/ # install -o tester -d /home/tester
 ```
 
-To remove the "I have no name!" prompt, start a new command prompt. Since the /etc/passwd and /etc/group files have been created, username and groupname resolution will now work:
+To remove the "I have no name!" prompt, start a new command prompt. Since the `/etc/passwd` and `/etc/group` files have been created, username and groupname resolution will now work :
 
 ```
 ⛔🔜 I have no name!@srv-fr:/ # exec /usr/bin/bash --login
