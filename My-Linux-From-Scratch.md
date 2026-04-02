@@ -668,6 +668,12 @@ Prepare the Findutils compilation (`./configure`) ; Compile the package (`make`)
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/findutils-4.10.0 # time { ./configure --prefix=/usr --localstatedir=/var/lib/locate --host=$LFS_TGT  --build=$(build-aux/config.guess) && make && make DESTDIR=$LFS install ; }
 [...]
 
+make[1]: Leaving directory '/mnt/usbcrypt/sources/findutils-4.10.0'
+
+real    2m46.657s
+user    0m31.230s
+sys     0m9.019s
+
 ```
 
 
