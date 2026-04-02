@@ -1435,7 +1435,7 @@ Here's what the configuration option `--disable-shared` means :
 > We don't need to install the GetText shared libraries right now, so there's no need to build them.
 
 
-https://www.youtube.com/watch?v=n5edSOONGFg
+Youtube / [LEIIA live at Bibliotheque | Minimal Deep House Music Set ‪@OMADARECORDS](https://www.youtube.com/watch?v=n5edSOONGFg)
 
 
 Install the programs `msgfmt`, `msgmerge` and `xgettext` :
