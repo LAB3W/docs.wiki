@@ -1656,13 +1656,44 @@ real    12m18.788s
 user    1m38.470s
 sys     0m16.945s
 
-⛔🔜 root@lfs_srv-fr:/sources/util-linux-2.41.3 # cd ..
+⛔🔜 root@lfs_srv-fr:/sources/util-linux-2.41.3 # cd /
 ```
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.13. Nettoyage et Sauvegarde du système temporaire](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/cleanup.html)
 
+```
+⛔🔜 root@lfs_srv-fr:/ # df -h
+Filesystem            Size  Used Avail Use% Mounted on
+/dev/mapper/usbcrypt   29G   23G  4.3G  85% /
+udev                   32G     0   32G   0% /dev
+tmpfs                  32G     0   32G   0% /run
+```
+
+###### 7.13.1. Nettoyage
+
+```
+⛔🔜 root@lfs_srv-fr:/ # rm -rf /usr/share/{info,man,doc}/*
+⛔🔜 root@lfs_srv-fr:/ # find /usr/{lib,libexec} -name \*.la -delete
+⛔🔜 root@lfs_srv-fr:/ # rm -rf /tools/
+bin/                  include/              lib/                  libexec/              share/                x86_64-lfs-linux-gnu/
+⛔🔜 root@lfs_srv-fr:/ # rm -rf /tools
+```
+
+```
+⛔🔜 root@lfs_srv-fr:/ # df -h
+Filesystem            Size  Used Avail Use% Mounted on
+/dev/mapper/usbcrypt   29G   22G  5.9G  79% /
+udev                   32G     0   32G   0% /dev
+tmpfs                  32G     0   32G   0% /run
+```
+
+###### 7.13.2. Sauvegarde 
+
 ....
 
+###### 7.13.3. Restauration du système 
+
+....
 
 #### Linux From Scratch - Version 13.0-systemd / [🇫🇷 IV. Construction du système LFS](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/part4.html) 
 
