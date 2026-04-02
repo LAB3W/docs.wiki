@@ -1639,20 +1639,28 @@ The FHS recommends using the /var/lib/hwclock directory instead of the usual /et
 ```
 ⛔🔜 root@lfs_srv-fr:/sources # tar -xf util-linux-2.41.3.tar.xz
 ⛔🔜 root@lfs_srv-fr:/sources # cd util-linux-2.41.3
-⛔🔜 root@lfs_srv-fr:/sources/util-linux-2.41.3 # ....
+⛔🔜 root@lfs_srv-fr:/sources/util-linux-2.41.3 # mkdir -pv /var/lib/hwclock
+mkdir: created directory '/var/lib/hwclock'
 
+⛔🔜 root@lfs_srv-fr:/sources/util-linux-2.41.3 # time { ./configure --libdir=/usr/lib --runstatedir=/run --disable-chfn-chsh --disable-login --disable-nologin --disable-su --disable-setpriv --disable-runuser --disable-pylibmount --disable-static --disable-liblastlog2 --without-python ADJTIME_PATH=/var/lib/hwclock/adjtime --docdir=/usr/share/doc/util-linux-2.41.3 && make && make install ; }
+[...]
+
+⛔🔜 root@lfs_srv-fr:/sources/util-linux-2.41.3 # cd ..
 ```
 
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.13. Nettoyage et Sauvegarde du système temporaire](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/cleanup.html)
+
+....
+
 ---
+
+The Sequel..
 
 For infos CPU Load Average : 
 
 [<img width="473" height="329" alt="Screenshot 2026-04-02 at 10-28-36 Charge CPU Router @ST ◕‿◕ 🇫🇷 SRV" src="https://github.com/user-attachments/assets/727dc3b1-6973-4777-ba36-e8815cff1529" />](https://srv.xn--j77hya.xn--hwgz2tba.st/infos/mrtg/cpu.html)
 
 ---
-
-The Sequel..
-
 😉
 
 Romain.
