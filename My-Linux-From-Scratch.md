@@ -1493,7 +1493,16 @@ Prepare the Perl compilation :
              -D vendorarch=/usr/lib/perl5/5.42/vendor_perl
 ```
 
-....
+Compile the package :
+
+```
+⛔🔜 root@lfs_srv-fr:/sources/perl-5.42.0 # make
+```
+
+Install the package :
+```
+⛔🔜 root@lfs_srv-fr:/sources/perl-5.42.0 # make install
+```
 
 ---
 
