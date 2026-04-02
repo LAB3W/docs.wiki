@@ -1430,6 +1430,12 @@ Configure and Compile the package :
 ```
 ⛔🔜 root@lfs_srv-fr:/ # cd sources/gettext-1.0
 ⛔🔜 root@lfs_srv-fr:/sources/gettext-1.0 # time { ./configure --disable-shared && make ; }
+[...]
+make[1]: Leaving directory '/sources/gettext-1.0'
+
+real    138m8.180s ---
+user    3m1.862s
+sys     0m26.743s
 ```
 
 Here's what the configuration option `--disable-shared` means :
@@ -1446,6 +1452,23 @@ Here's what the configuration option `--disable-shared` means :
 Install the programs `msgfmt`, `msgmerge` and `xgettext` :
 ```
 ⛔🔜 root@lfs_srv-fr:/sources/gettext-1.0 # cp -v gettext-tools/src/{msgfmt,msgmerge,xgettext} /usr/bin
+'gettext-tools/src/msgfmt' -> '/usr/bin/msgfmt'
+'gettext-tools/src/msgmerge' -> '/usr/bin/msgmerge'
+'gettext-tools/src/xgettext' -> '/usr/bin/xgettext'
+
+⛔🔜 root@lfs_srv-fr:/sources/gettext-1.0 # cd ..
+```
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.8. Bison-3.8.2](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/bison.html)
+
+The Bison package contains an analyzer generator.
+
+```
+⛔🔜 root@lfs_srv-fr:/sources # cd bison-3.8.2
+⛔🔜 root@lfs_srv-fr:/sources/bison-3.8.2 # time { ./configure --prefix=/usr --docdir=/usr/share/doc/bison-3.8.2 && make && make install ; }
+[...]
+
+
 ```
 
 ---
