@@ -1686,6 +1686,31 @@ Filesystem            Size  Used Avail Use% Mounted on
 udev                   32G     0   32G   0% /dev
 tmpfs                  32G     0   32G   0% /run
 ```
+```
+⛔🔜 root@lfs_srv-fr:/ # du -sh *
+4.0K    README.md
+0       bin
+8.0K    boot
+0       dev
+28K     etc
+9.1G    home
+0       lib
+4.0K    lib64
+16K     lost+found
+12K     media
+4.0K    mnt
+4.0K    opt
+0       proc
+28K     root
+0       run
+0       sbin
+11G     sources
+4.0K    srv
+0       sys
+4.0K    tmp
+2.3G    usr
+68K     var
+```
 
 ###### 7.13.2. Sauvegarde 
 
@@ -1712,11 +1737,12 @@ tmpfs                  32G     0   32G   0% /run
 
 ###### 7.13.3. Restauration du système 
 
-> In case you made mistakes and need to start over, you can use this backup to reset the system and save time. Since the source code is located in $LFS, it's included in the backup archive, so you won't need to download it again. After verifying that $LFS is set correctly, you can restore the backup by running the following commands :
->
+> In case you made mistakes and need to start over, you can use this backup to reset the system and save time. Since the source code is located in $LFS, it's included in the backup archive, so you won't need to download it again. After verifying that $LFS is set correctly, you can restore the backup by running the following commands : 
+ 
+> 
 > ```
 > ⛔🔜 root@srv-fr:~ # cd $LFS
-> ⛔🔜 root@srv-fr:~ # rm --exclude-dir=/home/orj/ -rf  ./*
+> ⛔🔜 root@srv-fr:~ # rm --exclude-dir=$LFS/home/orj/ -rf  ./*
 > ⛔🔜 root@srv-fr:~ # tar -xpf $HOME/lfs-temp-tools-13.0-systemd.tar.xz
 > ```
 
