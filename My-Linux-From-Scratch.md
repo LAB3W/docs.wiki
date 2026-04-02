@@ -1793,6 +1793,14 @@ bash: /usr/bin/ssh-add: No such file or directory
 ⛔🔜 root@lfs_srv-fr:/ #
 ```
 
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 8. Installer les logiciels du système de base / [🇫🇷 8.2. Gestion des paquets](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter08/pkgmgt.html) 
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 8. Installer les logiciels du système de base / [🇫🇷 8.3. Man-pages-6.17 ](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter08/man-pages.html) 
+
+The Man-pages package contains approximately 2,400 pages of manual.
+
+
+
 The Sequel..
 
 ---
