@@ -212,7 +212,7 @@ sys     0m21.558s
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0/build #
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [5.3. GCC-15.2.0 — Passe 1](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/gcc-pass1.html) 
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [🇫🇷 5.3. GCC-15.2.0 — Passe 1](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/gcc-pass1.html) 
 
 The GCC package contains the GNU compiler collection, which includes the C and C++ compilers.
 
@@ -477,7 +477,7 @@ removed '/mnt/usbcrypt/usr/lib/libsupc++.la'
 
 ##### Linux From Scratch - Version 13.0-systemd / Partie III. Construction des outils croisés LFS et des outils temporaires / [🇫🇷 6. Compilation croisée des outils temporaires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/introduction.html)
 
-##### Linux From Scratch - Version 13.0-systemd / Partie III. Construction des outils croisés LFS et des outils temporaires / 🇫🇷 6. Compilation croisée des outils temporaires / [6.2. M4-1.4.21](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/m4.html)
+##### Linux From Scratch - Version 13.0-systemd / Partie III. Construction des outils croisés LFS et des outils temporaires / 6. Compilation croisée des outils temporaires / [🇫🇷 6.2. M4-1.4.21](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/m4.html)
 
 The M4 package contains a macro processor.
 
@@ -1054,6 +1054,7 @@ mount : /dev lié sur /mnt/usbcrypt/dev.
 ```
 
 ###### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / 7.3.2. Mounting the kernel virtual file systems
+
 ```
 ⛔🔜 root@srv-fr:/mnt/usbcrypt # mount -vt devpts devpts -o gid=5,mode=0620 $LFS/dev/pts
 mount : devpts monté sur /mnt/usbcrypt/dev/pts.
