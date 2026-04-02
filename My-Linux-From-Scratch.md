@@ -1424,7 +1424,7 @@ drwxr-x---  2  997  998 4096 Mar 31 15:26 backup_mails
 
 ```
 ⛔🔜 root@lfs_srv-fr:/ # cd sources/gettext-1.0
-⛔🔜 root@lfs_srv-fr:/sources/gettext-1.0 # ./configure --disable-shared
+⛔🔜 root@lfs_srv-fr:/sources/gettext-1.0 # time { ./configure --disable-shared ; }
 ```
 
 Here's what the configuration option `--disable-shared` means:
