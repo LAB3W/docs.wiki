@@ -1634,14 +1634,19 @@ sys     0m9.525s
 
 The Util-linux package contains various utility programs.
 
-The FHS recommends using the /var/lib/hwclock directory instead of the usual /etc directory as the location for the adjtime file. Create this directory with :
-
 ```
 ⛔🔜 root@lfs_srv-fr:/sources # tar -xf util-linux-2.41.3.tar.xz
 ⛔🔜 root@lfs_srv-fr:/sources # cd util-linux-2.41.3
+```
+
+The FHS recommends using the `/var/lib/hwclock` directory instead of the usual `/etc` directory as the location for the `adjtime` file. Create this directory with :
+
+```
 ⛔🔜 root@lfs_srv-fr:/sources/util-linux-2.41.3 # mkdir -pv /var/lib/hwclock
 mkdir: created directory '/var/lib/hwclock'
+```
 
+```
 ⛔🔜 root@lfs_srv-fr:/sources/util-linux-2.41.3 # time { ./configure --libdir=/usr/lib --runstatedir=/run --disable-chfn-chsh --disable-login --disable-nologin --disable-su --disable-setpriv --disable-runuser --disable-pylibmount --disable-static --disable-liblastlog2 --without-python ADJTIME_PATH=/var/lib/hwclock/adjtime --docdir=/usr/share/doc/util-linux-2.41.3 && make && make install ; }
 [...]
 
