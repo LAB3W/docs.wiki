@@ -1437,6 +1437,7 @@ Here's what the configuration option `--disable-shared` means :
 
 Youtube / [LEIIA live at Bibliotheque | Minimal Deep House Music Set ‪@OMADARECORDS](https://www.youtube.com/watch?v=n5edSOONGFg)
 > Be a part of the the OMADA community @OMADARECORDS Meet LEIIA, a Lebanese DJ and producer based in Toronto.
+> My ZW3BTV : https://zw3b.tv/music/deep-house/UC2FAkNXcaUW9UoOxYmjNl0A#n5edSOONGFg
 
 Install the programs `msgfmt`, `msgmerge` and `xgettext` :
 ```
