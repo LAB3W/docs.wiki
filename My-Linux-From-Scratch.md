@@ -971,13 +971,20 @@ mkdir: created directory 'build'
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # time { ../configure --build=$(../config.guess) --host=$LFS_TGT --target=$LFS_TGT --prefix=/usr --with-build-sysroot=$LFS --enable-default-pie --enable-default-ssp --disable-nls --disable-multilib --disable-libatomic --disable-libgomp --disable-libquadmath --disable-libsanitizer --disable-libssp --disable-libvtv --enable-languages=c,c++ LDFLAGS_FOR_TARGET=-L$PWD/$LFS_TGT/libgcc && make && make DESTDIR=$LFS install ; }
 [...]
 
+make[1]: Leaving directory '/mnt/usbcrypt/sources/gcc-15.2.0/build'
 
+real    47m36.900s
+user    54m30.761s
+sys     3m42.621s
 ```
 
 As a finishing touch, create a utility symbolic link. Many programs and scripts launch `cc` instead of `gcc`, so that the programs remain generic and therefore usable on any type of UNIX system where the GNU C compiler is not always installed. Launching `cc` leaves the system administrator free to decide which C compiler to install.
 
 ```
-⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # ln -sv gcc $LFS/usr/bin/cc
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0/build # ln -sv gcc $LFS/usr/bin/cc
+'/mnt/usbcrypt/usr/bin/cc' -> 'gcc'
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # cd ..
 ```
 
 #### Linux From Scratch - Version 13.0-systemd / [Partie III. Construction des outils croisés LFS et des outils temporaires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/chapter07.html)
