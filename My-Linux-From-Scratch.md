@@ -1519,7 +1519,42 @@ Filesystem            Size  Used Avail Use% Mounted on
 /dev/mapper/usbcrypt   29G   23G  5.0G  82% /
 udev                   32G     0   32G   0% /dev
 tmpfs                  32G     0   32G   0% /run
+
+⛔🔜 root@lfs_srv-fr:/sources # cd ..
 ```
+
+```
+⛔🔜 root@lfs_srv-fr:/ # ls -la
+total 84
+drwxr-xr-x  21 root root  4096 Apr  2 08:11 .
+drwxr-xr-x  21 root root  4096 Apr  2 08:11 ..
+-rw-r--r--   1 root root  1846 Mar  5 21:03 README.md
+lrwxrwxrwx   1 root root     7 Apr  1 14:32 bin -> usr/bin
+drwxr-xr-x   3 root root  4096 Apr  1 16:38 boot
+drwxr-xr-x  20 root root  4880 Apr  1 21:06 dev
+drwxr-xr-x   4 root root  4096 Apr  2 03:58 etc
+drwxr-xr-x   3 root root  4096 Mar 31 14:11 home
+lrwxrwxrwx   1 root root     7 Apr  1 14:32 lib -> usr/lib
+drwxr-xr-x   2 root root  4096 Apr  1 18:45 lib64
+drwx------   2 root root 16384 Feb 17 15:05 lost+found
+drwxr-xr-x   4 root root  4096 Apr  2 03:39 media
+drwxr-xr-x   2 root root  4096 Apr  2 03:39 mnt
+drwxr-xr-x   2 root root  4096 Apr  2 03:39 opt
+dr-xr-xr-x 419 root root     0 Apr  2 05:05 proc
+drwxr-x---   2 root root  4096 Apr  2 04:28 root
+drwxrwxrwt   2 root root    40 Apr  2 05:05 run
+lrwxrwxrwx   1 root root     8 Apr  1 14:32 sbin -> usr/sbin
+drwxrwxrwt  25 root root  4096 Apr  2 07:11 sources
+drwxr-xr-x   2 root root  4096 Apr  2 03:39 srv
+dr-xr-xr-x  13 root root     0 Apr  2 08:04 sys
+drwxrwxrwt   3 root root  4096 Apr  2 08:09 tmp
+drwxr-xr-x   8 root root  4096 Apr  1 17:54 tools
+drwxr-xr-x  11 root root  4096 Apr  2 03:39 usr
+drwxr-xr-x  11 root root  4096 Apr  2 03:40 var
+
+⛔🔜 root@lfs_srv-fr:/ # gawk '{print $0}' README.md
+```
+
 ---
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.10. Python-3.14.3](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/Python.html)
@@ -1535,9 +1570,39 @@ The Python 3 package contains the Python development environment. It is useful f
 ⛔🔜 root@lfs_srv-fr:/sources/Python-3.14.3 # time { ./configure --prefix=/usr --enable-shared --without-ensurepip --without-static-libpython && make && make install ; }
 [...]
 
+real    27m36.778s
+user    3m43.683s
+sys     0m18.413s
+
 ⛔🔜 root@lfs_srv-fr:/sources/Python-3.14.3 # cd ..
 ```
 
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.11. Texinfo-7.2](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/texinfo.html)
+
+The Texinfo package contains programs for reading, writing and converting Info pages.
+
+```
+⛔🔜 root@lfs_srv-fr:/sources # tar -xf texinfo-7.2.tar.xz
+⛔🔜 root@lfs_srv-fr:/sources # cd texinfo-7.2
+⛔🔜 root@lfs_srv-fr:/sources/texinfo-7.2 # time { ./configure --prefix=/usr && make && make install ; }
+[...]
+
+⛔🔜 root@lfs_srv-fr:/sources/texinfo-7.2 # cd ..
+```
+
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.12. Util-linux-2.41.3](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/util-linux.html)
+
+The Util-linux package contains various utility programs.
+
+The FHS recommends using the /var/lib/hwclock directory instead of the usual /etc directory as the location for the adjtime file. Create this directory with :
+
+```
+⛔🔜 root@lfs_srv-fr:/sources # tar -xf util-linux-2.41.3.tar.xz
+⛔🔜 root@lfs_srv-fr:/sources # cd util-linux-2.41.3
+⛔🔜 root@lfs_srv-fr:/sources/util-linux-2.41.3 #
+
+```
 
 ---
 
