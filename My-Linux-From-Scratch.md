@@ -1467,7 +1467,11 @@ The Bison package contains an analyzer generator.
 ⛔🔜 root@lfs_srv-fr:/sources # cd bison-3.8.2
 ⛔🔜 root@lfs_srv-fr:/sources/bison-3.8.2 # time { ./configure --prefix=/usr --docdir=/usr/share/doc/bison-3.8.2 && make && make install ; }
 [...]
+make[1]: Leaving directory '/sources/bison-3.8.2'
 
+real    14m55.614s
+user    0m31.016s
+sys     0m6.686s
 
 ⛔🔜 root@lfs_srv-fr:/sources/bison-3.8.2 # cd ..
 ```
@@ -1481,27 +1485,10 @@ Prepare the Perl compilation :
 ```
 ⛔🔜 root@lfs_srv-fr:/sources # tar -xf perl-5.42.0.tar.xz
 ⛔🔜 root@lfs_srv-fr:/sources # cd perl-5.42.0
-⛔🔜 root@lfs_srv-fr:/sources/perl-5.42.0 # sh Configure -des                                         \
-             -D prefix=/usr                               \
-             -D vendorprefix=/usr                         \
-             -D useshrplib                                \
-             -D privlib=/usr/lib/perl5/5.42/core_perl     \
-             -D archlib=/usr/lib/perl5/5.42/core_perl     \
-             -D sitelib=/usr/lib/perl5/5.42/site_perl     \
-             -D sitearch=/usr/lib/perl5/5.42/site_perl    \
-             -D vendorlib=/usr/lib/perl5/5.42/vendor_perl \
-             -D vendorarch=/usr/lib/perl5/5.42/vendor_perl
-```
+⛔🔜 root@lfs_srv-fr:/sources/perl-5.42.0 # time { sh Configure -des -D prefix=/usr -D vendorprefix=/usr -D useshrplib -D privlib=/usr/lib/perl5/5.42/core_perl -D archlib=/usr/lib/perl5/5.42/core_perl -D sitelib=/usr/lib/perl5/5.42/site_perl -D sitearch=/usr/lib/perl5/5.42/site_perl -D vendorlib=/usr/lib/perl5/5.42/vendor_perl -D vendorarch=/usr/lib/perl5/5.42/vendor_perl && make && make install ; }
+[...]
 
-Compile the package :
-
-```
-⛔🔜 root@lfs_srv-fr:/sources/perl-5.42.0 # make
-```
-
-Install the package :
-```
-⛔🔜 root@lfs_srv-fr:/sources/perl-5.42.0 # make install
+⛔🔜 root@lfs_srv-fr:/sources/perl-5.42.0 # cd ..     
 ```
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.10. Python-3.14.3](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/Python.html)
