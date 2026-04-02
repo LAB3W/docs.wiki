@@ -1604,6 +1604,7 @@ The FHS recommends using the /var/lib/hwclock directory instead of the usual /et
 
 ```
 
+
 ---
 
 The Sequel..
@@ -1611,3 +1612,9 @@ The Sequel..
 😉
 
 Romain.
+
+---
+
+For infos : 
+
+<img width="631" height="438" width="50%" height="50%" alt="Screenshot 2026-04-02 at 10-28-36 Charge CPU Router @ST ◕‿◕ 🇫🇷 SRV" src="https://github.com/user-attachments/assets/b5e30cc0-5f70-4795-9341-3ec80fb46d9b" />
