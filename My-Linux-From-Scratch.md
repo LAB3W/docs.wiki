@@ -1689,6 +1689,8 @@ tmpfs                  32G     0   32G   0% /run
 
 ###### 7.13.2. Sauvegarde 
 
+> Now, the essential programs and libraries have been created, and your current LFS system is in good condition. Your system can now be backed up for later use. If you encounter a fatal error in the following chapters, deleting everything and starting over (more carefully) is often the best option. Unfortunately, all temporary files will also be deleted. To avoid spending extra time redoing something you've already successfully completed, preparing a backup can be very helpful.
+> 
 > ```
 > ⛔🔜 root@lfs_srv-fr:/ # exit
 > ```
@@ -1710,6 +1712,8 @@ tmpfs                  32G     0   32G   0% /run
 
 ###### 7.13.3. Restauration du système 
 
+> In case you made mistakes and need to start over, you can use this backup to reset the system and save time. Since the source code is located in $LFS, it's included in the backup archive, so you won't need to download it again. After verifying that $LFS is set correctly, you can restore the backup by running the following commands :
+>
 > ```
 > ⛔🔜 root@srv-fr:~ # cd $LFS
 > ⛔🔜 root@srv-fr:~ # rm --exclude-dir=/home/orj/ -rf  ./*
