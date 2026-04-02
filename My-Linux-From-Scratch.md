@@ -1040,20 +1040,32 @@ Applications running in user space use various filesystems created by the kernel
 Start by creating the directories where the filesystems will be mounted :
 ```
 ⛔🔜 root@srv-fr:/mnt/usbcrypt # mkdir -pv $LFS/{dev,proc,sys,run}
+mkdir: création du répertoire '/mnt/usbcrypt//dev'
+mkdir: création du répertoire '/mnt/usbcrypt//proc'
+mkdir: création du répertoire '/mnt/usbcrypt//sys'
+mkdir: création du répertoire '/mnt/usbcrypt//run'
 ```
 
 ###### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / 7.3.1. Mount and power `/dev`
 
 ```
 ⛔🔜 root@srv-fr:/mnt/usbcrypt # mount -v --bind /dev $LFS/dev
+mount : /dev lié sur /mnt/usbcrypt/dev.
 ```
 
 ###### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / 7.3.2. Mounting the kernel virtual file systems
 ```
 ⛔🔜 root@srv-fr:/mnt/usbcrypt # mount -vt devpts devpts -o gid=5,mode=0620 $LFS/dev/pts
+mount : devpts monté sur /mnt/usbcrypt/dev/pts.
+
 ⛔🔜 root@srv-fr:/mnt/usbcrypt # mount -vt proc proc $LFS/proc
+mount : proc monté sur /mnt/usbcrypt/proc.
+
 ⛔🔜 root@srv-fr:/mnt/usbcrypt # mount -vt sysfs sysfs $LFS/sys
-⛔🔜 root@srv-fr:/mnt/usbcrypt # mount -vt tmpfs tmpfs $LFS/run
+mount : sysfs monté sur /mnt/usbcrypt/sys.
+
+⛔🔜 root@srv-fr:/mnt/usbcrypt # ⛔🔜 root@srv-fr:/mnt/usbcrypt # mount -vt tmpfs tmpfs $LFS/run
+mount : tmpfs monté sur /mnt/usbcrypt/run.
 ```
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.4. Entrer dans l'environnement chroot](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/chroot.html)
