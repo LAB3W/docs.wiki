@@ -9,7 +9,7 @@ This will allow me to have a bootable USB key (encrypted by LUKS) and to have a 
 The disks on the host : 
 
 ```
-⛔🔜 root@srv-fr:/mnt/usbcrypt # blkid
+⛔🔜 root@srv-fr:~ # blkid
 /dev/sdc2: UUID="5f6a2163-fb54-4332-a0e5-c978af578209" TYPE="swap" PARTUUID="924ff0d3-02"
 /dev/sdc5: UUID="11fb01e9-98ed-4607-bd44-67d29ba14bb9" BLOCK_SIZE="4096" TYPE="ext4" PARTUUID="924ff0d3-05"
 /dev/sdc3: UUID="0987ec53-536d-4fd0-baac-5fb5a18e315e" BLOCK_SIZE="4096" TYPE="ext4" PARTUUID="924ff0d3-03"
@@ -26,14 +26,14 @@ The disks on the host :
 /dev/sde1: UUID="963db33a-3861-460f-ae66-a8ff27ba93c8" LABEL="mini_usb" TYPE="crypto_LUKS" PARTUUID="1ee51893-01"
 ```
 ```
-⛔🔜 root@srv-fr:/mnt/usbcrypt # lsblk -f /dev/sde
+⛔🔜 root@srv-fr:~ # lsblk -f /dev/sde
 NAME         FSTYPE      FSVER LABEL    UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
 sde          crypto_LUKS 2     mini_usb 963db33a-3861-460f-ae66-a8ff27ba93c8
 └─sde1       crypto_LUKS 2     mini_usb 963db33a-3861-460f-ae66-a8ff27ba93c8
   └─usbcrypt ext4        1.0            74f34b34-9f60-4f15-94f6-ba4d4aa8a07d   11,1G    56% /mnt/usbcrypt
 ```
 ```
-⛔🔜 root@srv-fr:/mnt/usbcrypt # lsblk -f /dev/sdd
+⛔🔜 root@srv-fr:~ # lsblk -f /dev/sdd
 NAME         FSTYPE      FSVER LABEL UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
 sdd
 ├─sdd1       vfat        FAT32       C7ED-E92F                                 5G     0% /mnt/usb
@@ -42,7 +42,7 @@ sdd
   └─webcrypt ext4        1.0         9d99e696-eba7-42fe-a3ef-748201749f92    7,1G    88% /mnt/webcrypt
 ```
 ```
-⛔🔜 root@srv-fr:/mnt/usbcrypt # df -h
+⛔🔜 root@srv-fr:~ # df -h
 Sys. de fichiers     Taille Utilisé Dispo Uti% Monté sur
 udev                    32G       0   32G   0% /dev
 tmpfs                  6,3G    3,1M  6,3G   1% /run
@@ -87,6 +87,8 @@ We mount the encrypted partition and open it in a folder :
 
 ```
 ⛔🔜 root@srv-fr:~ # mount /dev/mapper/usbcrypt /mnt/usbcrypt/
+
+⛔🔜 root@srv-fr:~ # cd /mnt/usbcrypt
 ```
 
 ---
@@ -169,7 +171,7 @@ BUG_REPORT_URL="https://bugs.debian.org/"
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 2. Préparation du système hôte / [🇫🇷 2.2. Prérequis du système hôte](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter02/hostreqs.html)
 
 ```
-⛔🔜 lfs@srv-fr:~ # tree -a -ug --si ~/
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt # tree -a -ug --si ~/
 [lfs      lfs      4.1k]  /home/lfs/
 |-- [lfs      lfs      2.9k]  .bash_aliases
 |-- [lfs      lfs      5.0k]  .bash_history
@@ -186,7 +188,7 @@ BUG_REPORT_URL="https://bugs.debian.org/"
 ```
 
 ```
-⛔🔜 lfs@srv-fr:~ # bash version-check.sh
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt # bash ~/version-check.sh
 OK :     Coreutils 9.1    >= 8.1
 OK :     Bash      5.2.15 >= 3.2
 OK :     Binutils  2.40   >= 2.13.1
@@ -219,6 +221,11 @@ OK : nproc rapporte 16 cœurs logiques disponibles
 ```
 
 ##### Linux From Scratch - Version 13.0-systemd / Informations préliminaires importantes / [🇫🇷 iii. Instructions générales de compilation](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/partintro/generalinstructions.html)
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt # cd sources/
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # 
+```
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [🇫🇷 5.2. Binutils-2.46.0 — Passe 1](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/binutils-pass1.html)
 
