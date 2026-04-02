@@ -980,6 +980,10 @@ As a finishing touch, create a utility symbolic link. Many programs and scripts 
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # ln -sv gcc $LFS/usr/bin/cc
 ```
 
+#### Linux From Scratch - Version 13.0-systemd / [Partie III. Construction des outils croisés LFS et des outils temporaires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/chapter07.html)
+
+#####  Linux From Scratch - Version 13.0-systemd / Partie III. Construction des outils croisés LFS et des outils temporaires / [7. Entrée dans le chroot et construction des outils temporaires supplémentaires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/introduction.html)
+
 La Suite..
 
 😉
