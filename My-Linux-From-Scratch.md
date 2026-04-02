@@ -1164,10 +1164,11 @@ removed '/mnt/usbcrypt/usr/lib/libsframe.la'
 
 The GCC package contains the GNU compiler collection, which includes the C and C++ compilers.
 
-6.18.1. Installing GCC
+###### 6.18.1. Installing GCC
 
+```
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 #
-
+```
 As with the initial GCC build, the GMP, MPFR, and MPC packages are required. Unpack the archives and move them to the directories with the required names:
 
 ```
