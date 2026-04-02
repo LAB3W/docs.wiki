@@ -1398,27 +1398,26 @@ mode of '/var/log/lastlog' changed from 0644 (rw-r--r--) to 0664 (rw-rw-r--)
 mode of '/var/log/btmp' changed from 0644 (rw-r--r--) to 0600 (rw-------)
 ```
 
-I had "already prepared" a "personal user" directory with data.
-
-```
-⛔🔜 root@lfs_srv-fr:/ # cd /home/
-⛔🔜 root@lfs_srv-fr:/home #
-⛔🔜 root@lfs_srv-fr:/home # du -sh orj/
-9.1G    orj/
-```
-
-```
-⛔🔜 root@lfs_srv-fr:/home # ls -la orj/
-total 24
-drwxrwxr-x  6   33 1000 4096 Mar 31 14:17 .
-drwxr-xr-x  3 root root 4096 Mar 31 14:11 ..
-drwx------ 10 1000 1000 4096 Mar 31 14:11 .prv
-drwx------  2 1000 1000 4096 Mar 31 14:28 .ssh
-drwxr-x---  3 1000 1000 4096 Jul  2  2016 backup_db
-drwxr-x---  2  997  998 4096 Mar 31 15:26 backup_mails
-[...]
-```
-
+> I had "already prepared" a "personal user" directory with data.
+> 
+> ```
+> ⛔🔜 root@lfs_srv-fr:/ # cd /home/
+> ⛔🔜 root@lfs_srv-fr:/home #
+> ⛔🔜 root@lfs_srv-fr:/home # du -sh orj/
+> 9.1G    orj/
+> ```
+> 
+> ```
+> ⛔🔜 root@lfs_srv-fr:/home # ls -la orj/
+> total 24
+> drwxrwxr-x  6   33 1000 4096 Mar 31 14:17 .
+> drwxr-xr-x  3 root root 4096 Mar 31 14:11 ..
+> drwx------ 10 1000 1000 4096 Mar 31 14:11 .prv
+> drwx------  2 1000 1000 4096 Mar 31 14:28 .ssh
+> drwxr-x---  3 1000 1000 4096 Jul  2  2016 backup_db
+> drwxr-x---  2  997  998 4096 Mar 31 15:26 backup_mails
+> [...]
+> ```
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.7. Gettext-1.0](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/gettext.html)
 
