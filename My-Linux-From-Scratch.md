@@ -1364,7 +1364,7 @@ The chroot name should be changed from "srv-fr" to "lfs_srv-fr".
 
 ```
 ⛔🔜 root@srv-fr:/ # export PS1="\e[38;5;153m\d \t \033[38;0;32m⛔\033[00m🔜 \[\e[32;1m\]\u\e[0m@\[\e[33;1m\]lfs_\[\e[31;1m\]\h\e[38;5;153m:\[\e[34;1m\]\w\[\e[37;1m\] \e[38;5;172m# \[\e[0m\]"
-⛔🔜 root@lfs_srv-fr/ #
+⛔🔜 root@lfs_srv-fr:/ #
 ```
 
 ---
