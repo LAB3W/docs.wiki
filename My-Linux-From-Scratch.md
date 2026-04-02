@@ -240,6 +240,8 @@ sys     2m57.214s
 
 The Linux kernel API headers (in linux-6.18.10.tar.xz) expose the kernel APIs to Glibc.
 
+You could try other kernels.
+
 * [The Linux Kernel Archives](https://kernel.org/)
 
 ```
@@ -624,7 +626,7 @@ The `file` command on the build host must be the same version as the one we are 
 
 ```
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46 # mkdir build
-⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46/build # pushd build
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46 # pushd build
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46/build # ../configure --disable-bzlib --disable-libseccomp --disable-xzlib  --disable-zlib
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46/build # make
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46/build # popd
@@ -658,7 +660,7 @@ removed '/mnt/usbcrypt/usr/lib/libmagic.la'
 The Findutils package contains file search programs. These programs are provided for traversing all files in a directory hierarchy and for creating, maintaining, and browsing a database (often faster than recursive searching but less reliable if the database has not been recently updated). Findutils also provides the `xargs` program, which can be used to execute a specific command on each file selected by the search.
 
 ```
-⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # tar xf findutils-4.10.0.tar.xz
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # tar -xf findutils-4.10.0.tar.xz
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # cd findutils-4.10.0
 ```
 
@@ -682,7 +684,7 @@ sys     0m9.019s
 The Gawk package contains programs for manipulating text files.
 
 ```
-⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # tar xf gawk-5.3.2.tar.xz
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # tar -xf gawk-5.3.2.tar.xz
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # cd gawk-5.3.2
 ```
 
@@ -709,9 +711,274 @@ sys     0m5.204s
 
 The Grep package contains programs for searching the contents of files.
 
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # tar -xf grep-3.12.tar.xz
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # cd grep-3.12
+```
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/grep-3.12 # time { ./configure --prefix=/usr --host=$LFS_TGT --build=$(./build-aux/config.guess) && make && make DESTDIR=$LFS install ; }
+[...]
+
+make[1]: Leaving directory '/mnt/usbcrypt/sources/grep-3.12'
+
+real    2m12.545s
+user    0m23.213s
+sys     0m6.542s
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/grep-3.12 # cd ..
+```
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.11. Gzip-1.14](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/gzip.html)
+
+The Gzip package contains programs for compressing and decompressing files.
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # tar -xf gzip-1.14.tar.xz
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # cd gzip-1.14
+```
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gzip-1.14 # time { ./configure --prefix=/usr --host=$LFS_TGT && make && make DESTDIR=$LFS install; }
+[...]
+
+make[1]: Leaving directory '/mnt/usbcrypt/sources/gzip-1.14'
+
+real    1m44.803s
+user    0m12.777s
+sys     0m4.407s
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gzip-1.14 # cd ..
+```
 
 
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.12. Make-4.4.1](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/make.html)
 
+The Make package contains a program to control the generation of executables and other non-source files of a package from the source files.
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # tar -xf make-4.4.1.tar.gz
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # cd make-4.4.1
+```
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/make-4.4.1 # time { ./configure --prefix=/usr --host=$LFS_TGT --build=$(build-aux/config.guess) && make && make DESTDIR=$LFS install; }
+[...]
+
+make[1]: Leaving directory '/mnt/usbcrypt/sources/make-4.4.1'
+
+real    0m14.145s
+user    0m9.391s
+sys     0m2.203s
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/make-4.4.1 # cd ..
+```
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.13. Patch-2.8](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/patch.html) 
+
+The Patch package contains a program that allows you to modify and create files by applying a patch file (usually called a "patch") generally created by the `diff` program.
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # tar -xf patch-2.8.tar.xz
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # cd patch-2.8
+```
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/patch-2.8 # time { ./configure --prefix=/usr --host=$LFS_TGT --build=$(build-aux/config.guess) && make && make DESTDIR=$LFS install; 
+[...]
+
+make[1]: Leaving directory '/mnt/usbcrypt/sources/patch-2.8'
+
+real    2m0.810s
+user    0m12.339s
+sys     0m3.964s
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/patch-2.8 # cd ..
+```
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.14. Sed-4.9](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/sed.html) 
+
+The Sed package contains a stream editor.
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # tar -xf sed-4.9.tar.xz
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # cd sed-4.9
+```
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/sed-4.9 # time { ./configure --prefix=/usr --host=$LFS_TGT --build=$(build-aux/config.guess) && make && make DESTDIR=$LFS install; }
+[...]
+
+make[1]: Leaving directory '/mnt/usbcrypt/sources/sed-4.9'
+
+real    1m32.470s
+user    0m15.206s
+sys     0m4.628s
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/sed-4.9 # cd ..
+```
+
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.15. Tar-1.35](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/tar.html)
+
+The Tar package provides the ability to create tar archives and perform various archive manipulations. Tar can be used on previously created archives to extract files, add additional files, update, or list the files that were already stored.
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # tar -xf tar-1.35.tar.xz
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # cd tar-1.35
+```
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/tar-1.35 # time { ./configure --prefix=/usr --host=$LFS_TGT --build=$(build-aux/config.guess) && make && make DESTDIR=$LFS install; }
+[...]
+
+make[1]: Leaving directory '/mnt/usbcrypt/sources/tar-1.35'
+
+real    3m41.716s
+user    0m32.862s
+sys     0m7.693s
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/tar-1.35 # cd ..
+```
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.16. Xz-5.8.2](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/xz.html)
+
+The Xz package contains file compression and decompression programs. It offers support for LZMA and other recent compression formats. Compressing text files with `xz` provides a better compression ratio than with traditional `gzip` or `bzip2` commands.
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # tar -xf xz-5.8.2.tar.xz
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # cd xz-5.8.2
+```
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/xz-5.8.2 # time { ./configure --prefix=/usr --host=$LFS_TGT --build=$(build-aux/config.guess) --disable-static --docdir=/usr/share/doc/xz-5.8.2 && make && make DESTDIR=$LFS install ; }
+[...]
+
+make[1]: Leaving directory '/mnt/usbcrypt/sources/xz-5.8.2'
+
+real    0m9.646s
+user    0m26.917s
+sys     0m6.090s
+
+```
+
+Delete the libtool archive file as it is dangerous for cross-compilation:
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/xz-5.8.2 # rm -v $LFS/usr/lib/liblzma.la
+removed '/mnt/usbcrypt/usr/lib/liblzma.la'
+```
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/xz-5.8.2 # cd ..
+```
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.17. Binutils-2.46.0 — Passe 2](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/binutils-pass2.html)
+
+The Binutils package contains a linker, assembler, and other tools for managing object files.
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # cd binutils-2.46.0
+```
+
+Binutils' build system relies on a copy of libtool to link to internal static libraries, but the copies of libiberty and zlib provided in the package do not use libtool. This inconsistency can cause the generated binaries to be linked to the host's libraries by mistake. Work around this issue :
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0 # sed '6031s/$add_dir//' -i ltmain.sh
+```
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0 # mkdir -v build
+mkdir: created directory 'build'
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0 # cd build/
+```
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0/build # time { ../configure --prefix=/usr --build=$(../config.guess) --host=$LFS_TGT --disable-nls --enable-shared --enable-gprofng=no --disable-werror --enable-64-bit-bfd --enable-new-dtags --enable-default-hash-style=gnu && make && make DESTDIR=$LFS install; }
+[...]
+
+make[1]: Leaving directory '/mnt/usbcrypt/sources/binutils-2.46.0/build'
+
+real    12m31.798s
+user    3m24.314s
+sys     0m27.902s
+
+```
+
+Remove the libtool archive files as they are dangerous for cross-compilation and remove unnecessary static libraries:
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0/build # lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0/build # rm -v $LFS/usr/lib/lib{bfd,ctf,ctf-nobfd,opcodes,sframe}.{a,la}
+removed '/mnt/usbcrypt/usr/lib/libbfd.a'
+removed '/mnt/usbcrypt/usr/lib/libbfd.la'
+removed '/mnt/usbcrypt/usr/lib/libctf.a'
+removed '/mnt/usbcrypt/usr/lib/libctf.la'
+removed '/mnt/usbcrypt/usr/lib/libctf-nobfd.a'
+removed '/mnt/usbcrypt/usr/lib/libctf-nobfd.la'
+removed '/mnt/usbcrypt/usr/lib/libopcodes.a'
+removed '/mnt/usbcrypt/usr/lib/libopcodes.la'
+removed '/mnt/usbcrypt/usr/lib/libsframe.a'
+removed '/mnt/usbcrypt/usr/lib/libsframe.la'
+```
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0/build # cd ..
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0 # cd ..
+```
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.18. GCC-15.2.0 — Passe 2](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/gcc-pass2.html)
+
+The GCC package contains the GNU compiler collection, which includes the C and C++ compilers.
+
+6.18.1. Installing GCC
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 #
+
+As with the initial GCC build, the GMP, MPFR, and MPC packages are required. Unpack the archives and move them to the directories with the required names:
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # tar -xf ../mpfr-4.2.2.tar.xz
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # mv -v mpfr-4.2.2 mpfr
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # tar -xf ../gmp-6.3.0.tar.xz
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # mv -v gmp-6.3.0 gmp
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # tar -xf ../mpc-1.3.1.tar.gz
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # mv -v mpc-1.3.1 mpc
+```
+
+If you are building on x86_64, change the name of the default 64-bit library directory to "lib" :
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # case $(uname -m) in x86_64) sed -e '/m64=/s/lib64/lib/' -i.orig gcc/config/i386/t-linux64; ;; esac
+```
+
+Replace the build rules for the libgcc and libstdc++ headers to allow these libraries to be built with POSIX thread support:
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # sed '/thread_header =/s/@.*@/gthr-posix.h/' -i libgcc/Makefile.in libstdc++-v3/include/Makefile.in
+```
+
+Create a separate build directory again :
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # mkdir -v build
+mkdir: cannot create directory 'build': File exists
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # rm -rf build
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # mkdir -v build
+mkdir: created directory 'build'
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # cd build/
+```
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # time { ../configure --build=$(../config.guess) --host=$LFS_TGT --target=$LFS_TGT --prefix=/usr --with-build-sysroot=$LFS --enable-default-pie --enable-default-ssp --disable-nls --disable-multilib --disable-libatomic --disable-libgomp --disable-libquadmath --disable-libsanitizer --disable-libssp --disable-libvtv --enable-languages=c,c++ LDFLAGS_FOR_TARGET=-L$PWD/$LFS_TGT/libgcc && make && make DESTDIR=$LFS install ; }
+[...]
+
+
+```
+
+As a finishing touch, create a utility symbolic link. Many programs and scripts launch `cc` instead of `gcc`, so that the programs remain generic and therefore usable on any type of UNIX system where the GNU C compiler is not always installed. Launching `cc` leaves the system administrator free to decide which C compiler to install.
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # ln -sv gcc $LFS/usr/bin/cc
+```
 
 La Suite..
 
