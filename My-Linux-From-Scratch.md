@@ -262,8 +262,10 @@ To download all packages and patches using [wget-list](http://fr.linuxfromscratc
 ##### Linux From Scratch - Version 13.0-systemd / Important preliminary information / [🇫🇷 iii. General compilation instructions](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/partintro/generalinstructions.html)
 
 ```
-⛔🔜 lfs@srv-fr:/mnt/usbcrypt #  echo $LFS
+⛔🔜 lfs@srv-fr:~ #  echo $LFS
 /mnt/usbcrypt/
+
+⛔🔜 root@srv-fr:~ # cd $LFS
 ```
 
 ```
