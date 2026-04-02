@@ -397,14 +397,13 @@ Finally, to have an environment fully prepared for building temporary tools, for
 ```
 ⛔🔜 lfs@srv-fr:~ #source ~/.bash_profile
 ```
-
 ...
 
 ##### Linux From Scratch - Version 13.0-systemd / Important preliminary information / [🇫🇷 iii. General compilation instructions](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/partintro/generalinstructions.html)
 
 ```
 ⛔🔜 lfs@srv-fr:~ #  echo $LFS
-/mnt/usbcrypt/
+/mnt/usbcrypt
 
 ⛔🔜 root@srv-fr:~ # cd $LFS
 ```
@@ -413,7 +412,6 @@ Finally, to have an environment fully prepared for building temporary tools, for
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt # cd sources/
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # 
 ```
-
 ...
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapter 5. Compiling a Cross Toolchain / [🇫🇷 5.2. Binutils-2.46.0 — Passe 1](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/binutils-pass1.html)
