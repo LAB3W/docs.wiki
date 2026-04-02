@@ -117,7 +117,11 @@ BUG_REPORT_URL="https://bugs.debian.org/"
 
 ### Linux From Scratch - [🇫🇷 Version 13.0-systemd](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/)
 
-#### Linux From Scratch - Version 13.0-systemd / [Chapitre 2. Préparation du système hôte](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter02/chapter02.html)
+#### Linux From Scratch - Version 13.0-systemd / Chapter 1. Introduction / [🇫🇷 1.1. How to build an LFS system](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter01/how.html) 
+
+See https://www.linuxfromscratch.org/hints/downloads/files/partitioning-for-lfs.txt for configuration suggestions.
+
+#### Linux From Scratch - Version 13.0-systemd / [🇫🇷 Chapter 2. Host System Preparation](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter02/chapter02.html)
 
 ```
 ⛔🔜 root@srv-fr:/mnt/usbcrypt # lshw -C cpu
@@ -168,7 +172,7 @@ BUG_REPORT_URL="https://bugs.debian.org/"
 [...]
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 2. Préparation du système hôte / [🇫🇷 2.2. Prérequis du système hôte](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter02/hostreqs.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 2. Host System Preparation / [🇫🇷 2.2. Host system prerequisites](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter02/hostreqs.html)
 
 ```
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt # tree -a -ug --si ~/
@@ -220,7 +224,7 @@ OK :     g++ fonctionne
 OK : nproc rapporte 16 cœurs logiques disponibles
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 3. Paquets et correctifs / [🇫🇷 3.1. Introduction](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter03/introduction.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 3. Packages and Patches / [🇫🇷 3.1. Introduction](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter03/introduction.html)
 
 ```
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt # mkdir -v $LFS/sources
@@ -243,11 +247,11 @@ To download all packages and patches using [wget-list](http://fr.linuxfromscratc
 
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 4. Dernières préparations / [🇫🇷 4.4. Configurer l'environnement](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter04/settingenvironment.html) 
+##### Linux From Scratch - Version 13.0-systemd / Chapter 4. Final Preparations / [🇫🇷 4.4. Configure the environment](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter04/settingenvironment.html) 
 
 ...
 
-##### Linux From Scratch - Version 13.0-systemd / Informations préliminaires importantes / [🇫🇷 iii. Instructions générales de compilation](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/partintro/generalinstructions.html)
+##### Linux From Scratch - Version 13.0-systemd / Important preliminary information / [🇫🇷 iii. General compilation instructions](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/partintro/generalinstructions.html)
 
 ```
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt #  echo $LFS
@@ -261,7 +265,7 @@ To download all packages and patches using [wget-list](http://fr.linuxfromscratc
 
 ...
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [🇫🇷 5.2. Binutils-2.46.0 — Passe 1](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/binutils-pass1.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 5. Compiling a Cross Toolchain / [🇫🇷 5.2. Binutils-2.46.0 — Passe 1](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/binutils-pass1.html)
 
 The Binutils package contains a linker, assembler, and other tools for managing object files.
 
@@ -287,7 +291,7 @@ sys     0m21.558s
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0/build #
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [🇫🇷 5.3. GCC-15.2.0 — Passe 1](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/gcc-pass1.html) 
+##### Linux From Scratch - Version 13.0-systemd / Chapter 5. Compiling a Cross Toolchain / [🇫🇷 5.3. GCC-15.2.0 — Passe 1](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/gcc-pass1.html) 
 
 The GCC package contains the GNU compiler collection, which includes the C and C++ compilers.
 
@@ -311,7 +315,7 @@ sys     2m57.214s
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0/build/ # time { ../configure --target=$LFS_TGT --prefix=$LFS/tools --with-glibc-version=2.43 --with-sysroot=$LFS --with-newlib --without-headers --enable-default-pie --enable-default-ssp --disable-nls --disable-shared --disable-multilib --disable-threads --disable-libatomic --disable-libgomp --disable-libquadmath --disable-libssp --disable-libvtv --disable-libstdcxx --enable-languages=c,c++ && make && make install; }
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [🇫🇷 5.4. Linux-6.18.10 API Headers](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/linux-headers.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 5. Compiling a Cross Toolchain / [🇫🇷 5.4. Linux-6.18.10 API Headers](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/linux-headers.html)
 
 The Linux kernel API headers (in linux-6.18.10.tar.xz) expose the kernel APIs to Glibc.
 
@@ -349,7 +353,7 @@ HDRINST usr/include/asm/fcntl.h
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/linux-6.18.20 #
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [🇫🇷 5.5. Glibc-2.43](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/glibc.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 5. Compiling a Cross Toolchain / [🇫🇷 5.5. Glibc-2.43](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/glibc.html)
 
 The Glibc package contains the core library of C. This library provides all the basic routines for allocating memory, searching for directories, opening and closing files, reading and writing them, managing strings, matching patterns, performing calculations, and so on.
 
@@ -522,11 +526,11 @@ found ld-linux-x86-64.so.2 at /mnt/usbcrypt/usr/lib/ld-linux-x86-64.so.2
 ⛔🔜 lfs@srv-fr:~ # rm a.out dummy.log
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [🇫🇷 5.6. Libstdc++ de GCC-15.2.0](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/gcc-libstdc++.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 5. Compiling a Cross Toolchain / [🇫🇷 5.6. Libstdc++ de GCC-15.2.0](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/gcc-libstdc++.html)
 
 Libstdc++ is the standard library of C++. It is required to compile C++ code (part of GCC is written in C++) but we had to delay its installation when building gcc-pass1, because it depends on Glibc, which was not yet available in the target directory.
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / 5.6. Libstdc++ de GCC-15.2.0  / [🇫🇷 5.6.1. Installation de Libstdc++ Cible](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/gcc-libstdc++.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 5. Compiling a Cross Toolchain / 5.6. Libstdc++ de GCC-15.2.0  / [🇫🇷 5.6.1. Installation de Libstdc++ Cible](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/gcc-libstdc++.html)
 
 ```
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0/build # time { ../libstdc++-v3/configure --host=$LFS_TGT --build=$(../config.guess) --prefix=/usr --disable-multilib --disable-nls --disable-libstdcxx-pch --with-gxx-include-dir=/tools/$LFS_TGT/include/c++/15.2.0 && make && make DESTDIR=$LFS install ; }
@@ -548,11 +552,11 @@ removed '/mnt/usbcrypt/usr/lib/libstdc++fs.la'
 removed '/mnt/usbcrypt/usr/lib/libsupc++.la'
 ```
 
-#### Linux From Scratch - Version 13.0-systemd / [🇫🇷 Partie III. Construction des outils croisés LFS et des outils temporaires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/chapter06.html)
+#### Linux From Scratch - Version 13.0-systemd / [🇫🇷 Partie III. Construction of LFS cross-tools and temporary tools](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/chapter06.html)
 
-##### Linux From Scratch - Version 13.0-systemd / Partie III. Construction des outils croisés LFS et des outils temporaires / [🇫🇷 6. Compilation croisée des outils temporaires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/introduction.html)
+##### Linux From Scratch - Version 13.0-systemd / Partie III. Construction of LFS cross-tools and temporary tools / [🇫🇷 6. Cross-compilation of temporary tools](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/introduction.html)
 
-##### Linux From Scratch - Version 13.0-systemd / Partie III. Construction des outils croisés LFS et des outils temporaires / 6. Compilation croisée des outils temporaires / [🇫🇷 6.2. M4-1.4.21](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/m4.html)
+##### Linux From Scratch - Version 13.0-systemd / Partie III. Construction of LFS cross-tools and temporary tools / 6. Cross-compilation of temporary tools / [🇫🇷 6.2. M4-1.4.21](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/m4.html)
 
 The M4 package contains a macro processor.
 
@@ -568,7 +572,7 @@ sys     0m8.246s
 ```
 
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.3. Ncurses-6.6](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/ncurses.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 6. Cross-compilation of temporary tools / [🇫🇷 6.3. Ncurses-6.6](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/ncurses.html)
 
 The Ncurses package contains libraries to handle character-type screens independently of terminals.
 
@@ -604,7 +608,7 @@ sys     0m11.666s
 ```
 
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.4. Bash-5.3](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/bash.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 6. Cross-compilation of temporary tools / [🇫🇷 6.4. Bash-5.3](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/bash.html)
 
 The Bash package contains the Bourne-Again Shell.
 
@@ -633,7 +637,7 @@ sys     0m9.552s
 ```
 
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.5. Coreutils-9.10](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/coreutils.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 6. Cross-compilation of temporary tools / [🇫🇷 6.5. Coreutils-9.10](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/coreutils.html)
 
 The Coreutils package contains the basic utilities required in all operating systems.
 
@@ -667,7 +671,7 @@ renamed '/mnt/usbcrypt/usr/share/man/man1/chroot.1' -> '/mnt/usbcrypt/usr/share/
 ```
 
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.6. Diffutils-3.12](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/diffutils.html) 
+##### Linux From Scratch - Version 13.0-systemd / Chapter 6. Cross-compilation of temporary tools / [🇫🇷 6.6. Diffutils-3.12](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/diffutils.html) 
 
 The Diffutils package contains programs that display the differences between files or directories.
 
@@ -686,7 +690,7 @@ sys     0m7.197s
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/diffutils-3.12 # cd ..
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.7. File-5.46](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/file.html) 
+##### Linux From Scratch - Version 13.0-systemd / Chapter 6. Cross-compilation of temporary tools / [🇫🇷 6.7. File-5.46](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/file.html) 
 
 The File package contains a tool to determine the type of one or more given files.
 
@@ -730,7 +734,7 @@ removed '/mnt/usbcrypt/usr/lib/libmagic.la'
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46 # cd ..
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.8. Findutils-4.10.0](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/findutils.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 6. Cross-compilation of temporary tools / [🇫🇷 6.8. Findutils-4.10.0](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/findutils.html)
 
 The Findutils package contains file search programs. These programs are provided for traversing all files in a directory hierarchy and for creating, maintaining, and browsing a database (often faster than recursive searching but less reliable if the database has not been recently updated). Findutils also provides the `xargs` program, which can be used to execute a specific command on each file selected by the search.
 
@@ -754,7 +758,7 @@ sys     0m9.019s
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/findutils-4.10.0 # cd ..
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.9. Gawk-5.3.2](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/gawk.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 6. Cross-compilation of temporary tools / [🇫🇷 6.9. Gawk-5.3.2](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/gawk.html)
 
 The Gawk package contains programs for manipulating text files.
 
@@ -782,7 +786,7 @@ sys     0m5.204s
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gawk-5.3.2 # cd ..
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.10. Grep-3.12](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/grep.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 6. Cross-compilation of temporary tools / [🇫🇷 6.10. Grep-3.12](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/grep.html)
 
 The Grep package contains programs for searching the contents of files.
 
@@ -803,7 +807,7 @@ sys     0m6.542s
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/grep-3.12 # cd ..
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.11. Gzip-1.14](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/gzip.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 6. Cross-compilation of temporary tools / [🇫🇷 6.11. Gzip-1.14](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/gzip.html)
 
 The Gzip package contains programs for compressing and decompressing files.
 
@@ -825,7 +829,7 @@ sys     0m4.407s
 ```
 
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.12. Make-4.4.1](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/make.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 6. Cross-compilation of temporary tools / [🇫🇷 6.12. Make-4.4.1](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/make.html)
 
 The Make package contains a program to control the generation of executables and other non-source files of a package from the source files.
 
@@ -846,7 +850,7 @@ sys     0m2.203s
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/make-4.4.1 # cd ..
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.13. Patch-2.8](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/patch.html) 
+##### Linux From Scratch - Version 13.0-systemd / Chapter 6. Cross-compilation of temporary tools / [🇫🇷 6.13. Patch-2.8](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/patch.html) 
 
 The Patch package contains a program that allows you to modify and create files by applying a patch file (usually called a "patch") generally created by the `diff` program.
 
@@ -868,7 +872,7 @@ sys     0m3.964s
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/patch-2.8 # cd ..
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.14. Sed-4.9](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/sed.html) 
+##### Linux From Scratch - Version 13.0-systemd / Chapter 6. Cross-compilation of temporary tools / [🇫🇷 6.14. Sed-4.9](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/sed.html) 
 
 The Sed package contains a stream editor.
 
@@ -891,7 +895,7 @@ sys     0m4.628s
 ```
 
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.15. Tar-1.35](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/tar.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 6. Cross-compilation of temporary tools / [🇫🇷 6.15. Tar-1.35](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/tar.html)
 
 The Tar package provides the ability to create tar archives and perform various archive manipulations. Tar can be used on previously created archives to extract files, add additional files, update, or list the files that were already stored.
 
@@ -913,7 +917,7 @@ sys     0m7.693s
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/tar-1.35 # cd ..
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.16. Xz-5.8.2](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/xz.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 6. Cross-compilation of temporary tools / [🇫🇷 6.16. Xz-5.8.2](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/xz.html)
 
 The Xz package contains file compression and decompression programs. It offers support for LZMA and other recent compression formats. Compressing text files with `xz` provides a better compression ratio than with traditional `gzip` or `bzip2` commands.
 
@@ -945,7 +949,7 @@ removed '/mnt/usbcrypt/usr/lib/liblzma.la'
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/xz-5.8.2 # cd ..
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.17. Binutils-2.46.0 — Passe 2](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/binutils-pass2.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 6. Cross-compilation of temporary tools / [🇫🇷 6.17. Binutils-2.46.0 — Passe 2](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/binutils-pass2.html)
 
 The Binutils package contains a linker, assembler, and other tools for managing object files.
 
@@ -998,7 +1002,7 @@ removed '/mnt/usbcrypt/usr/lib/libsframe.la'
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0 # cd ..
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.18. GCC-15.2.0 — Passe 2](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/gcc-pass2.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 6. Cross-compilation of temporary tools / [🇫🇷 6.18. GCC-15.2.0 — Passe 2](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/gcc-pass2.html)
 
 The GCC package contains the GNU compiler collection, which includes the C and C++ compilers.
 
@@ -1062,11 +1066,11 @@ As a finishing touch, create a utility symbolic link. Many programs and scripts 
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # cd ..
 ```
 
-#### Linux From Scratch - Version 13.0-systemd / [🇫🇷 Partie III. Construction des outils croisés LFS et des outils temporaires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/chapter07.html)
+#### Linux From Scratch - Version 13.0-systemd / [🇫🇷 Part III. Construction of LFS cross-tools and temporary tools](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/chapter07.html)
 
-#####  Linux From Scratch - Version 13.0-systemd / Partie III. Construction des outils croisés LFS et des outils temporaires / [🇫🇷 7. Entrée dans le chroot et construction des outils temporaires supplémentaires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/introduction.html)
+#####  Linux From Scratch - Version 13.0-systemd / Part III. Construction of LFS cross-tools and temporary tools / [🇫🇷 7. Entering the chroot and building additional temporary tools](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/introduction.html)
 
-#####  Linux From Scratch - Version 13.0-systemd / Partie III. Construction des outils croisés LFS et des outils temporaires / [🇫🇷 7.2. Changement du propriétaire ](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/changingowner.html)
+#####  Linux From Scratch - Version 13.0-systemd / Part III. Construction of LFS cross-tools and temporary tools / [🇫🇷 7.2. Change of ownership](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/changingowner.html)
 
 ```
 ⛔🔜 root@srv-fr:/mnt/usbcrypt # env
@@ -1108,7 +1112,7 @@ _=/usr/bin/env
 ⛔🔜 root@srv-fr:/mnt/usbcrypt # case $(uname -m) in x86_64) chown --from lfs -R root:root $LFS/lib64 ;; esac
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.3. Préparer les systèmes de fichiers virtuels du noyau](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/kernfs.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 7. Entering the chroot and building additional temporary tools / [🇫🇷 7.3. Prepare the kernel virtual file systems](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/kernfs.html)
 
 Applications running in user space use various filesystems created by the kernel to communicate with the kernel itself. These filesystems are virtual because they don't use any disk space. Their contents reside in memory. These filesystems must be mounted in the $LFS directory tree so that applications can find them in the chroot environment.
 
@@ -1121,14 +1125,14 @@ mkdir: création du répertoire '/mnt/usbcrypt//sys'
 mkdir: création du répertoire '/mnt/usbcrypt//run'
 ```
 
-###### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / 7.3.1. Mount and power `/dev`
+###### Linux From Scratch - Version 13.0-systemd / Chapter 7. Entering the chroot and building additional temporary tools / 7.3.1. Mount and power `/dev`
 
 ```
 ⛔🔜 root@srv-fr:/mnt/usbcrypt # mount -v --bind /dev $LFS/dev
 mount : /dev lié sur /mnt/usbcrypt/dev.
 ```
 
-###### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / 7.3.2. Mounting the kernel virtual file systems
+###### Linux From Scratch - Version 13.0-systemd / Chapter 7. Entering the chroot and building additional temporary tools / 7.3.2. Mounting the kernel virtual file systems
 
 ```
 ⛔🔜 root@srv-fr:/mnt/usbcrypt # mount -vt devpts devpts -o gid=5,mode=0620 $LFS/dev/pts
@@ -1144,7 +1148,7 @@ mount : sysfs monté sur /mnt/usbcrypt/sys.
 mount : tmpfs monté sur /mnt/usbcrypt/run.
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.4. Entrer dans l'environnement chroot](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/chroot.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 7. Entering the chroot and building additional temporary tools / [🇫🇷 7.4. Enter the chroot environment](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/chroot.html)
 
 Now that all the packages required to build the remaining tools are on the system, it's time to enter the chroot environment to finish installing the temporary tools. We will also use this environment for the final system installation.
 
@@ -1225,7 +1229,7 @@ drwxr-xr-x 12 0 0 4096 Apr  1 16:38 ..
 -rw-r--r--  1 0 0  972 Mar 31 15:40 .profile
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.5. Création des répertoires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/creatingdirs.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 7. Entering the chroot and building additional temporary tools / [🇫🇷 7.5. Creation of directories](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/creatingdirs.html)
 
 It is time to create the complete structure of the LFS file system.
 
@@ -1343,7 +1347,7 @@ install: creating directory '/var/tmp'
 ```
 
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.6. Création des fichiers et des liens symboliques essentiels](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/createfiles.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 7. Entering the chroot and building additional temporary tools / [🇫🇷 7.6. Creating essential files and symbolic links](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/createfiles.html)
 
 Historically, Linux maintained a list of mounted filesystems in the /etc/mtab file. Modern kernels manage this list internally and present it to the user via the `/proc` filesystem. To satisfy tools that expect the presence of /etc/mtab, create the following symbolic link:
 
@@ -1498,7 +1502,7 @@ mode of '/var/log/btmp' changed from 0644 (rw-r--r--) to 0600 (rw-------)
 > ⛔🔜 root@lfs_srv-fr:/home # cd ..
 > ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.7. Gettext-1.0](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/gettext.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 7. Entering the chroot and building additional temporary tools / [🇫🇷 7.7. Gettext-1.0](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/gettext.html)
 
 Configure and Compile the package :
 
@@ -1534,7 +1538,7 @@ Install the programs `msgfmt`, `msgmerge` and `xgettext` :
 ⛔🔜 root@lfs_srv-fr:/sources/gettext-1.0 # cd ..
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.8. Bison-3.8.2](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/bison.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 7. Entering the chroot and building additional temporary tools / [🇫🇷 7.8. Bison-3.8.2](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/bison.html)
 
 The Bison package contains an analyzer generator.
 
@@ -1551,7 +1555,7 @@ sys     0m6.686s
 ⛔🔜 root@lfs_srv-fr:/sources/bison-3.8.2 # cd ..
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.9. Perl-5.42.0](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/perl.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 7. Entering the chroot and building additional temporary tools / [🇫🇷 7.9. Perl-5.42.0](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/perl.html)
 
 The Perl package contains the Practical Extraction and Report Language.
 
@@ -1632,7 +1636,7 @@ drwxr-xr-x  11 root root  4096 Apr  2 03:40 var
 
 ---
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.10. Python-3.14.3](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/Python.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 7. Entering the chroot and building additional temporary tools / [🇫🇷 7.10. Python-3.14.3](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/Python.html)
 
 The Python 3 package contains the Python development environment. It is useful for object-oriented programming, writing scripts, prototyping larger programs, or developing complete applications.
 
@@ -1652,7 +1656,7 @@ sys     0m18.413s
 ⛔🔜 root@lfs_srv-fr:/sources/Python-3.14.3 # cd ..
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.11. Texinfo-7.2](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/texinfo.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 7. Entering the chroot and building additional temporary tools / [🇫🇷 7.11. Texinfo-7.2](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/texinfo.html)
 
 The Texinfo package contains programs for reading, writing and converting Info pages.
 
@@ -1671,7 +1675,7 @@ sys     0m9.525s
 ⛔🔜 root@lfs_srv-fr:/sources/texinfo-7.2 # cd ..
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.12. Util-linux-2.41.3](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/util-linux.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 7. Entering the chroot and building additional temporary tools / [🇫🇷 7.12. Util-linux-2.41.3](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/util-linux.html)
 
 The Util-linux package contains various utility programs.
 
@@ -1700,7 +1704,7 @@ sys     0m16.945s
 ⛔🔜 root@lfs_srv-fr:/sources/util-linux-2.41.3 # cd /
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.13. Nettoyage et Sauvegarde du système temporaire](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/cleanup.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapter 7. Entering the chroot and building additional temporary tools / [🇫🇷 7.13. Temporary System Cleanup and Backup](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/cleanup.html)
 
 ```
 ⛔🔜 root@lfs_srv-fr:/ # df -h
@@ -1710,7 +1714,7 @@ udev                   32G     0   32G   0% /dev
 tmpfs                  32G     0   32G   0% /run
 ```
 
-###### 7.13.1. Nettoyage
+###### 7.13.1. Cleaning
 
 ```
 ⛔🔜 root@lfs_srv-fr:/ # rm -rf /usr/share/{info,man,doc}/*
@@ -1753,7 +1757,7 @@ tmpfs                  32G     0   32G   0% /run
 68K     var
 ```
 
-###### 7.13.2. Sauvegarde 
+###### 7.13.2. Backup 
 
 > Now, the essential programs and libraries have been created, and your current LFS system is in good condition. Your system can now be backed up for later use. If you encounter a fatal error in the following chapters, deleting everything and starting over (more carefully) is often the best option. Unfortunately, all temporary files will also be deleted. To avoid spending extra time redoing something you've already successfully completed, preparing a backup can be very helpful.
 > 
@@ -1776,7 +1780,7 @@ tmpfs                  32G     0   32G   0% /run
 > ⛔🔜 root@srv-fr:/mnt/usbcrypt # tar --exclude=$LFS/home/orj/ -cJpf $HOME/lfs-temp-tools-13.0-systemd.tar.xz .
 > ```
 
-###### 7.13.3. Restauration du système 
+###### 7.13.3. System restoration
 
 > In case you made mistakes and need to start over, you can use this backup to reset the system and save time. Since the source code is located in $LFS, it's included in the backup archive, so you won't need to download it again. After verifying that $LFS is set correctly, you can restore the backup by running the following commands : 
  
@@ -1787,9 +1791,9 @@ tmpfs                  32G     0   32G   0% /run
 > ⛔🔜 root@srv-fr:~ # tar -xpf $HOME/lfs-temp-tools-13.0-systemd.tar.xz
 > ```
 
-#### Linux From Scratch - Version 13.0-systemd / [🇫🇷 IV. Construction du système LFS](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/part4.html) 
+#### Linux From Scratch - Version 13.0-systemd / [🇫🇷 IV. Construction of the LFS system](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/part4.html) 
 
-#### Linux From Scratch - Version 13.0-systemd / IV. Construction du système LFS / [🇫🇷 Chapitre 8. Installer les logiciels du système de base ](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter08/introduction.html) 
+#### Linux From Scratch - Version 13.0-systemd / IV. Construction of the LFS system / [🇫🇷 Chapter 8. Installing the basic system software](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter08/introduction.html) 
 
 Verify that the virtual file systems are still mounted : 
 
@@ -1834,11 +1838,11 @@ bash: /usr/bin/ssh-add: No such file or directory
 ⛔🔜 root@lfs_srv-fr:/ #
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 8. Installer les logiciels du système de base / [🇫🇷 8.2. Gestion des paquets](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter08/pkgmgt.html) 
+##### Linux From Scratch - Version 13.0-systemd / Chapter 8. Installing the basic system software / [🇫🇷 8.2. Package management](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter08/pkgmgt.html) 
 
 ...
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 8. Installer les logiciels du système de base / [🇫🇷 8.3. Man-pages-6.17 ](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter08/man-pages.html) 
+##### Linux From Scratch - Version 13.0-systemd / Chapter 8. Installing the basic system software / [🇫🇷 8.3. Man-pages-6.17 ](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter08/man-pages.html) 
 
 The Man-pages package contains approximately 2,400 pages of manual.
 
