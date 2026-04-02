@@ -91,6 +91,18 @@ We mount the encrypted partition and open it in a folder :
 ⛔🔜 root@srv-fr:~ # cd /mnt/usbcrypt
 ```
 
+## [🇫🇷 Linux From Scratch](http://fr.linuxfromscratch.org) 
+
+[Linux From Scratch](http://linuxfromscratch.org) (LFS) is a project that provides you with step-by-step instructions for building your own custom Linux system, entirely from source code.
+
+### Linux From Scratch - [🇫🇷 Version 13.0-systemd](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/)
+
+#### Linux From Scratch - Version 13.0-systemd / Chapter 1. Introduction / [🇫🇷 1.1. How to build an LFS system](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter01/how.html) 
+
+See [PARTITIONING FOR LFS](https://www.linuxfromscratch.org/hints/downloads/files/partitioning-for-lfs.txt) for configuration suggestions.
+
+The LFS system will be built using an existing Linux distribution (such as Debian, OpenMandriva, Fedora, or openSUSE). This existing Linux system (the host) will be used as a starting point to provide the necessary programs, including a compiler, linker, and shell, to build the new system.
+
 ---
 
 ```
@@ -110,18 +122,6 @@ HOME_URL="https://www.debian.org/"
 SUPPORT_URL="https://www.debian.org/support"
 BUG_REPORT_URL="https://bugs.debian.org/"
 ```
-
-## [🇫🇷 Linux From Scratch](http://fr.linuxfromscratch.org) 
-
-[Linux From Scratch](http://linuxfromscratch.org) (LFS) is a project that provides you with step-by-step instructions for building your own custom Linux system, entirely from source code.
-
-### Linux From Scratch - [🇫🇷 Version 13.0-systemd](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/)
-
-#### Linux From Scratch - Version 13.0-systemd / Chapter 1. Introduction / [🇫🇷 1.1. How to build an LFS system](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter01/how.html) 
-
-See [PARTITIONING FOR LFS](https://www.linuxfromscratch.org/hints/downloads/files/partitioning-for-lfs.txt) for configuration suggestions.
-
-The LFS system will be built using an existing Linux distribution (such as Debian, OpenMandriva, Fedora, or openSUSE). This existing Linux system (the host) will be used as a starting point to provide the necessary programs, including a compiler, linker, and shell, to build the new system.
 
 #### Linux From Scratch - Version 13.0-systemd / [🇫🇷 Chapter 2. Host System Preparation](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter02/chapter02.html)
 
