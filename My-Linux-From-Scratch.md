@@ -386,8 +386,9 @@ The Binutils package contains a linker, assembler, and other tools for managing 
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # tar -xf binutils-2.46.0.tar.xz
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # cd binutils-2.46.0
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0 #
-⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0 # mkdir build
-⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0 # cd build
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0 # mkdir -v build
+mkdir: created directory 'build'
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0 # cd build/
 ```
 
 ```
