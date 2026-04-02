@@ -233,7 +233,7 @@ To download all packages and patches using [wget-list](http://fr.linuxfromscratc
 
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 4. Dernières préparations / [🇫🇷 4.3. Ajouter l'utilisateur LFS](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter04/addinguser.html) 
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 4. Dernières préparations / [🇫🇷 4.3. Add the LFS user](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter04/addinguser.html) 
 
 ...
 
