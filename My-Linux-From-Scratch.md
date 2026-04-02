@@ -1066,7 +1066,6 @@ Now that all the packages required to build the remaining tools are on the syste
 
 ```
 ⛔🔜 root@srv-fr:/mnt/usbcrypt # chroot "$LFS" /usr/bin/env -i HOME=/root TERM="$TERMchroot "$LFS" /usr/bin/env -i HOME=/root TERM="$TERM" PS1='(lfs chroot) \u:\w\$ ' PATH=/usr/bin:/usr/sbin MAKEFLAGS="-j$(nproc)" TESTSUITEFLAGS="-j$(nproc)" /bin/bash --login
-dircolors: no SHELL environment variable, and no shell type option given
 Initialising new SSH agent...
 bash: /usr/bin/ssh-agent: No such file or directory
 bash: /root/.ssh/environement: No such file or directory
@@ -1100,6 +1099,23 @@ drwxr-xr-x  8 0 0  4096 Apr  1 17:54 tools
 drwxr-xr-x  9 0 0  4096 Apr  2 01:48 usr
 drwxr-xr-x  4 0 0  4096 Apr  1 19:36 var
 ```
+
+```
+⛔🔜 I have no name!@srv-fr:/ # ls -la ~/
+total 28
+drwxr-xr-x  2 0 0 4096 Apr  2 03:34 .
+drwxr-xr-x 12 0 0 4096 Apr  1 16:38 ..
+-rw-r--r--  1 0 0 5380 Mar 31 15:40 .bash_aliases
+-rw-------  1 0 0   56 Apr  2 03:34 .bash_history
+-rw-r--r--  1 0 0 3042 Apr  2 03:34 .bashrc
+-rw-r--r--  1 0 0  972 Mar 31 15:40 .profile
+```
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.5. Création des répertoires](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/creatingdirs.html)
+
+It is time to create the complete structure of the LFS file system.
+
+---
 
 La Suite..
 
