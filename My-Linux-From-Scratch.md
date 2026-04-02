@@ -1937,6 +1937,9 @@ tmpfs                  32G     0   32G   0% /run
 > ```
 > ⛔🔜 root@srv-fr:~ # cd $LFS
 > ⛔🔜 root@srv-fr:/mnt/usbcrypt # tar --exclude=$LFS/home/orj/ -cJpf $HOME/lfs-temp-tools-13.0-systemd.tar.xz .
+>
+>  [...]
+>
 > ```
 
 ###### 7.13.3. System restoration
