@@ -1367,6 +1367,25 @@ The chroot name should be changed from "srv-fr" to "lfs_srv-fr".
 ⛔🔜 root@lfs_srv-fr:/ #
 ```
 
+```
+⛔🔜 root@lfs_srv-fr:/home # touch /var/log/{btmp,lastlog,faillog,wtmp}
+```
+
+```
+⛔🔜 root@lfs_srv-fr:/home # chgrp -v utmp /var/log/lastlog
+changed group of '/var/log/lastlog' from root to utmp
+```
+
+```
+⛔🔜 root@lfs_srv-fr:/home # chmod -v 664  /var/log/lastlog
+mode of '/var/log/lastlog' changed from 0644 (rw-r--r--) to 0664 (rw-rw-r--)
+```
+
+```
+⛔🔜 root@lfs_srv-fr:/home # chmod -v 600  /var/log/btmp
+mode of '/var/log/btmp' changed from 0644 (rw-r--r--) to 0600 (rw-------)
+```
+
 I had "already prepared" a "personal user" directory with data.
 
 ```
