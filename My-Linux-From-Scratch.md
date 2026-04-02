@@ -1,8 +1,12 @@
-Après avoir configuré mes clefs USB - [My-2026-Personnal-Security](https://github.com/LAB3W/docs/wiki/My-2026-Personnal-Security) ;
+After configuring my USB drives - [My-2026-Personal-Security](https://github.com/LAB3W/docs/wiki/My-2026-Personal-Security);
 
-Je me dis qu'installer un OS serait une bonne idée ; je choisis de me créer un LFS un Linux de Zero : [🇫🇷 Linux From Scratch - Version 13.0-systemd](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/index.html) (Publié le 05 mars 2026) sur une de mes clef (une [mini usb de 32G](https://www.amazon.fr/dp/B07FCBCT4C)) ou quelque chose de plus adapté comme [ICY BOX IB-1817MC-C31](https://www.ldlc.com/fiche/PB00475601.html) pour une SSD M.2 NVMe 2 To max.
+I thought installing an OS would be a good idea; I chose to create a LFS [🇫🇷 Linux From Scratch - Version 13.0-systemd](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/index.html) (Published on March 5, 2026) on one of my keys (a [mini 32G USB](https://www.amazon.fr/dp/B07FCBCT4C)) or something more suitable like [ICY BOX IB-1817MC-C31](https://www.ldlc.com/fiche/PB00475601.html) for a 2TB max M.2 NVMe SSD.
 
-Çà me permettra d'avoir une clef USB (encryptée par LUKS) bootable et d'avoir un environnement cloisonné après l'avoir chrooter depuis un hôte.
+This will allow me to have a bootable USB key (encrypted by LUKS) and to have a partitioned environment after chrooting it from a host.
+
+---
+
+The disks on the host : 
 
 ```
 ⛔🔜 root@srv-fr:/mnt/usbcrypt # blkid
@@ -53,6 +57,36 @@ tmpfs                  6,3G    4,0K  6,3G   1% /run/user/0
 /dev/mapper/webcrypt   111G     98G  7,1G  94% /mnt/webcrypt
 /dev/loop2             106M    106M     0 100% /snap/core/17284
 /dev/sdd1              5,0G    4,0K  5,0G   1% /mnt/usb
+```
+
+Example for mounting the encrypted partition and protecting it with FiDO [Command "systemd-cryptenroll"](https://github.com/LAB3W/docs/wiki/My-2026-Personal-Security#command-systemd-cryptenroll)
+
+Then I add my "sk" (secure key) for USB disk authentication.
+
+```
+⛔🔜 root@srv-fr:~ # systemd-cryptenroll /dev/sde1 --fido2-device=auto --fido2-with-client-pin=no --fido2-with-user-presence=yes --fido2-with-user-verification=no
+🔐 Please enter current passphrase for disk /dev/sde1:
+Initializing FIDO2 credential on security token.
+👆 (Hint: This might require confirmation of user presence on security token.)
+Generating secret key on FIDO2 security token.
+👆 In order to allow secret key generation, please confirm presence on security token.
+New FIDO2 token enrolled as key slot 1.
+```
+
+#MFA #2FA
+
+We launch the command to "open" the encrypted partition protected by Biometrics.
+
+```
+⛔🔜 root@srv-fr:~ # cryptsetup luksOpen /dev/sde1 usbcrypt
+Asking FIDO2 token for authentication.
+👆 Please confirm presence on security token to unlock.
+```
+
+We mount the encrypted partition and open it in a folder :
+
+```
+⛔🔜 root@srv-fr:~ # mount /dev/mapper/usbcrypt /mnt/usbcrypt/
 ```
 
 ---
@@ -1587,9 +1621,14 @@ The Texinfo package contains programs for reading, writing and converting Info p
 ⛔🔜 root@lfs_srv-fr:/sources/texinfo-7.2 # time { ./configure --prefix=/usr && make && make install ; }
 [...]
 
+make[1]: Leaving directory '/sources/texinfo-7.2'
+
+real    31m3.270s
+user    0m33.226s
+sys     0m9.525s
+
 ⛔🔜 root@lfs_srv-fr:/sources/texinfo-7.2 # cd ..
 ```
-
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.12. Util-linux-2.41.3](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/util-linux.html)
 
