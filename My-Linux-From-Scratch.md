@@ -1772,8 +1772,6 @@ Remount them now as described in Section 7.3, “Preparing the Kernel Virtual Fi
 mount : /dev lié sur /mnt/usbcrypt/dev.
 ⛔🔜 root@srv-fr:~ # mount -vt devpts devpts -o gid=5,mode=0620 $LFS/dev/pts
 mount : devpts monté sur /mnt/usbcrypt/dev/pts.
-⛔🔜 root@srv-fr:~ # mount -vt devpts devpts -o gid=5,mode=0620 $LFS/dev/pts
-mount : devpts monté sur /mnt/usbcrypt/dev/pts.
 ⛔🔜 root@srv-fr:~ # mount -vt proc proc $LFS/proc
 mount : proc monté sur /mnt/usbcrypt/proc.
 ⛔🔜 root@srv-fr:~ # mount -vt sysfs sysfs $LFS/sys
