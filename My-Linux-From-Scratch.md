@@ -1099,7 +1099,7 @@ mount : proc monté sur /mnt/usbcrypt/proc.
 ⛔🔜 root@srv-fr:/mnt/usbcrypt # mount -vt sysfs sysfs $LFS/sys
 mount : sysfs monté sur /mnt/usbcrypt/sys.
 
-⛔🔜 root@srv-fr:/mnt/usbcrypt # ⛔🔜 root@srv-fr:/mnt/usbcrypt # mount -vt tmpfs tmpfs $LFS/run
+⛔🔜 root@srv-fr:/mnt/usbcrypt # mount -vt tmpfs tmpfs $LFS/run
 mount : tmpfs monté sur /mnt/usbcrypt/run.
 ```
 
@@ -1723,6 +1723,51 @@ tmpfs                  32G     0   32G   0% /run
 #### Linux From Scratch - Version 13.0-systemd / [🇫🇷 IV. Construction du système LFS](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/part4.html) 
 
 #### Linux From Scratch - Version 13.0-systemd / IV. Construction du système LFS / [🇫🇷 Chapitre 8. Installer les logiciels du système de base ](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter08/introduction.html) 
+
+Verify that the virtual file systems are still mounted : 
+
+```
+⛔🔜 root@srv-fr:~ # findmnt | grep $LFS
+│ ├─/mnt/usbcrypt/dev                                   udev                 devtmpfs    rw,nosuid,relatime,size=32815412k,nr_inodes=8203853,mode=755,inode64
+│ │ └─/mnt/usbcrypt/dev/pts                             devpts               devpts      rw,relatime,gid=5,mode=620,ptmxmode=000
+│ │   └─/mnt/usbcrypt/dev/pts                           devpts               devpts      rw,relatime,gid=5,mode=620,ptmxmode=000
+│ ├─/mnt/usbcrypt/proc                                  proc                 proc        rw,relatime
+│ ├─/mnt/usbcrypt/sys                                   sysfs                sysfs       rw,relatime
+│ └─/mnt/usbcrypt/run                                   tmpfs                tmpfs       rw,relatime,inode64
+```
+
+
+If you exit the chroot environment to create a backup or if you restart building from a backup ; 
+
+Remount them now as described in Section 7.3, “Preparing the Kernel Virtual File Systems,” and re-enter the chroot environment (see Section 7.4, “Entering the Chroot Environment”) before continuing.
+
+```
+⛔🔜 root@srv-fr:~ # mount -v --bind /dev $LFS/dev
+mount : /dev lié sur /mnt/usbcrypt/dev.
+⛔🔜 root@srv-fr:~ # mount -vt devpts devpts -o gid=5,mode=0620 $LFS/dev/pts
+mount : devpts monté sur /mnt/usbcrypt/dev/pts.
+⛔🔜 root@srv-fr:~ # mount -vt devpts devpts -o gid=5,mode=0620 $LFS/dev/pts
+mount : devpts monté sur /mnt/usbcrypt/dev/pts.
+⛔🔜 root@srv-fr:~ # mount -vt proc proc $LFS/proc
+mount : proc monté sur /mnt/usbcrypt/proc.
+⛔🔜 root@srv-fr:~ # mount -vt sysfs sysfs $LFS/sys
+mount : sysfs monté sur /mnt/usbcrypt/sys.
+⛔🔜 root@srv-fr:~ # mount -vt tmpfs tmpfs $LFS/run
+mount : tmpfs monté sur /mnt/usbcrypt/run.
+```
+
+```
+⛔🔜 root@srv-fr:~ # chroot "$LFS" /usr/bin/env -i HOME=/root TERM="$TERM" PS1='(lfs chroot) \u:\w\$ ' PATH=/usr/bin:/usr/sbin MAKEFLAGS="-j$(nproc)" TESTSUITEFLAGS="-j$(nproc)" /bin/bash --login
+Initialising new SSH agent...
+bash: /usr/bin/ssh-agent: No such file or directory
+bash: /root/.ssh/environement: No such file or directory
+succeeded
+chmod: cannot access '/root/.ssh/environement': No such file or directory
+bash: /root/.ssh/environement: No such file or directory
+bash: /usr/bin/ssh-add: No such file or directory
+
+⛔🔜 root@lfs_srv-fr:/ #
+```
 
 The Sequel..
 
