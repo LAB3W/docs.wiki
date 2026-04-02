@@ -1115,6 +1115,227 @@ drwxr-xr-x 12 0 0 4096 Apr  1 16:38 ..
 
 It is time to create the complete structure of the LFS file system.
 
+```
+⛔🔜 I have no name!@srv-fr:/ # mkdir -pv /{boot,home,mnt,opt,srv}
+mkdir: created directory '/mnt'
+mkdir: created directory '/opt'
+mkdir: created directory '/srv'
+```
+
+```
+⛔🔜 I have no name!@srv-fr:/ # mkdir -pv /etc/{opt,sysconfig}
+mkdir: created directory '/etc/opt'
+mkdir: created directory '/etc/sysconfig'
+```
+
+```
+⛔🔜 I have no name!@srv-fr:/ # mkdir -pv /lib/firmware
+mkdir: created directory '/lib/firmware'
+```
+
+```
+⛔🔜 I have no name!@srv-fr:/ # mkdir -pv /media/{floppy,cdrom}
+mkdir: created directory '/media'
+mkdir: created directory '/media/floppy'
+mkdir: created directory '/media/cdrom'
+```
+
+```
+⛔🔜 I have no name!@srv-fr:/ # mkdir -pv /usr/{,local/}{include,src}
+mkdir: created directory '/usr/src'
+mkdir: created directory '/usr/local'
+mkdir: created directory '/usr/local/include'
+mkdir: created directory '/usr/local/src'
+```
+
+```
+⛔🔜 I have no name!@srv-fr:/ # mkdir -pv /usr/lib/locale
+mkdir: created directory '/usr/lib/locale'
+```
+
+```
+⛔🔜 I have no name!@srv-fr:/ # mkdir -pv /usr/local/{bin,lib,sbin}
+mkdir: created directory '/usr/local/bin'
+mkdir: created directory '/usr/local/lib'
+mkdir: created directory '/usr/local/sbin'
+```
+
+```
+⛔🔜 I have no name!@srv-fr:/ # mkdir -pv /usr/{,local/}share/{color,dict,doc,info,locale,man}
+mkdir: created directory '/usr/share/color'
+mkdir: created directory '/usr/share/dict'
+mkdir: created directory '/usr/local/share'
+mkdir: created directory '/usr/local/share/color'
+mkdir: created directory '/usr/local/share/dict'
+mkdir: created directory '/usr/local/share/doc'
+mkdir: created directory '/usr/local/share/info'
+mkdir: created directory '/usr/local/share/locale'
+mkdir: created directory '/usr/local/share/man'
+```
+
+```
+⛔🔜 I have no name!@srv-fr:/ # mkdir -pv /usr/{,local/}share/{misc,terminfo,zoneinfo}
+mkdir: created directory '/usr/share/zoneinfo'
+mkdir: created directory '/usr/local/share/misc'
+mkdir: created directory '/usr/local/share/terminfo'
+mkdir: created directory '/usr/local/share/zoneinfo'
+```
+
+```
+⛔🔜 I have no name!@srv-fr:/ # mkdir -pv /usr/{,local/}share/man/man{1..8}
+mkdir: created directory '/usr/share/man/man2'
+mkdir: created directory '/usr/share/man/man6'
+mkdir: created directory '/usr/local/share/man/man1'
+mkdir: created directory '/usr/local/share/man/man2'
+mkdir: created directory '/usr/local/share/man/man3'
+mkdir: created directory '/usr/local/share/man/man4'
+mkdir: created directory '/usr/local/share/man/man5'
+mkdir: created directory '/usr/local/share/man/man6'
+mkdir: created directory '/usr/local/share/man/man7'
+mkdir: created directory '/usr/local/share/man/man8'
+```
+
+```
+⛔🔜 I have no name!@srv-fr:/ # mkdir -pv /var/{cache,local,log,mail,opt,spool}
+mkdir: created directory '/var/cache'
+mkdir: created directory '/var/local'
+mkdir: created directory '/var/log'
+mkdir: created directory '/var/mail'
+mkdir: created directory '/var/opt'
+mkdir: created directory '/var/spool'
+```
+
+```
+⛔🔜 I have no name!@srv-fr:/ # mkdir -pv /var/lib/{color,misc,locate}
+mkdir: created directory '/var/lib/color'
+mkdir: created directory '/var/lib/misc'
+```
+```
+⛔🔜 I have no name!@srv-fr:/ # ln -sfv /run /var/run
+'/var/run' -> '/run'
+```
+```
+⛔🔜 I have no name!@srv-fr:/ # ln -sfv /run/lock /var/lock
+'/var/lock' -> '/run/lock'
+```
+```
+⛔🔜 I have no name!@srv-fr:/ # install -dv -m 0750 /root
+```
+
+```
+⛔🔜 I have no name!@srv-fr:/ # install -dv -m 1777 /tmp /var/tmp
+install: creating directory '/tmp'
+install: creating directory '/var/tmp'
+```
+
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.6. Création des fichiers et des liens symboliques essentiels](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/createfiles.html)
+
+Historically, Linux maintained a list of mounted filesystems in the /etc/mtab file. Modern kernels manage this list internally and present it to the user via the `/proc` filesystem. To satisfy tools that expect the presence of /etc/mtab, create the following symbolic link:
+
+```
+⛔🔜 I have no name!@srv-fr:/ # ln -sv /proc/self/mounts /etc/mtab
+'/etc/mtab' -> '/proc/self/mounts'
+```
+
+Create a basic `/etc/hosts` file that will be referenced in some test suites, and by one of Perl's configuration files :
+
+```
+⛔🔜 I have no name!@srv-fr:/ # cat > /etc/hosts << EOF
+127.0.0.1  localhost $(hostname)
+::1        localhost
+EOF
+```
+
+For the root user to be able to authenticate and for the name "root" to be recognized, there must be consistent entries in the `/etc/passwd` and `/etc/group` files.
+
+Create the `/etc/passwd` file by running the following command :
+```
+⛔🔜 I have no name!@srv-fr:/ # cat > /etc/passwd << "EOF"
+root:x:0:0:root:/root:/bin/bash
+bin:x:1:1:bin:/dev/null:/usr/bin/false
+daemon:x:6:6:Daemon User:/dev/null:/usr/bin/false
+messagebus:x:18:18:D-Bus Message Daemon User:/run/dbus:/usr/bin/false
+systemd-journal-gateway:x:73:73:systemd Journal Gateway:/:/usr/bin/false
+systemd-journal-remote:x:74:74:systemd Journal Remote:/:/usr/bin/false
+systemd-journal-upload:x:75:75:systemd Journal Upload:/:/usr/bin/false
+systemd-network:x:76:76:systemd Network Management:/:/usr/bin/false
+systemd-resolve:x:77:77:systemd Resolver:/:/usr/bin/false
+systemd-timesync:x:78:78:systemd Time Synchronization:/:/usr/bin/false
+systemd-coredump:x:79:79:systemd Core Dumper:/:/usr/bin/false
+uuidd:x:80:80:UUID Generation Daemon User:/dev/null:/usr/bin/false
+systemd-oom:x:81:81:systemd Out Of Memory Daemon:/:/usr/bin/false
+nobody:x:65534:65534:Unprivileged User:/dev/null:/usr/bin/false
+EOF
+```
+
+The actual root password will be set later.
+
+Create the `/etc/group` file by running the following command :
+
+```
+⛔🔜 I have no name!@srv-fr:/ # cat > /etc/group << "EOF"
+root:x:0:
+bin:x:1:daemon
+sys:x:2:
+kmem:x:3:
+tape:x:4:
+tty:x:5:
+daemon:x:6:
+floppy:x:7:
+disk:x:8:
+lp:x:9:
+dialout:x:10:
+audio:x:11:
+video:x:12:
+utmp:x:13:
+clock:x:14:
+cdrom:x:15:
+adm:x:16:
+messagebus:x:18:
+systemd-journal:x:23:
+input:x:24:
+mail:x:34:
+kvm:x:61:
+systemd-journal-gateway:x:73:
+systemd-journal-remote:x:74:
+systemd-journal-upload:x:75:
+systemd-network:x:76:
+systemd-resolve:x:77:
+systemd-timesync:x:78:
+systemd-coredump:x:79:
+uuidd:x:80:
+systemd-oom:x:81:
+wheel:x:97:
+users:x:999:
+nogroup:x:65534:
+EOF
+```
+
+Some tests in Chapter 8 require a regular user account. We add this user account here and delete it at the end of this chapter.
+```
+⛔🔜 I have no name!@srv-fr:/ # echo "tester:x:101:101::/home/tester:/bin/bash" >> /etc/passwd
+⛔🔜 I have no name!@srv-fr:/ # echo "tester:x:101:" >> /etc/group
+⛔🔜 I have no name!@srv-fr:/ # install -o tester -d /home/tester
+```
+
+To remove the "I have no name!" prompt, start a new command prompt. Since the /etc/passwd and /etc/group files have been created, username and groupname resolution will now work:
+
+```
+⛔🔜 I have no name!@srv-fr:/ # exec /usr/bin/bash --login
+Initialising new SSH agent...
+bash: /usr/bin/ssh-agent: No such file or directory
+bash: /root/.ssh/environement: No such file or directory
+succeeded
+chmod: cannot access '/root/.ssh/environement': No such file or directory
+bash: /dev/null: No such file or directory
+bash: /usr/bin/ssh-add: No such file or directory
+bash: /dev/null: No such file or directory
+⛔🔜 root@srv-fr:/ #
+```
+
+The chroot name should be changed from "srv-fr" to "lfs_srv-fr".
+
 ---
 
 La Suite..
