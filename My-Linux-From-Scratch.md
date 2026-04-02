@@ -1434,10 +1434,13 @@ Configure and Compile the package :
 Here's what the configuration option `--disable-shared` means :
 > We don't need to install the GetText shared libraries right now, so there's no need to build them.
 
-
 Youtube / [LEIIA live at Bibliotheque | Minimal Deep House Music Set ‪@OMADARECORDS](https://www.youtube.com/watch?v=n5edSOONGFg)
 > Be a part of the the OMADA community @OMADARECORDS Meet LEIIA, a Lebanese DJ and producer based in Toronto.
 > My ZW3BTV : https://zw3b.tv/music/deep-house/UC2FAkNXcaUW9UoOxYmjNl0A#n5edSOONGFg
+
+Youtube / [MOJIE - Live DJ Set, At Home | Deep Tech, Funky, Minimal, , Upbeat, Groovy | Maybe Next Time](https://www.youtube.com/watch?v=z8OOHxVNHoU)
+> Mojie is a Toronto-based DJ and producer, blending house, indie dance, minimal grooves, and funky rhythms.
+> My ZW3BTV : https://zw3b.tv/music/deep-house/UCBWKZdLY1Eu2jPcbOKXlkgg#z8OOHxVNHoU
 
 Install the programs `msgfmt`, `msgmerge` and `xgettext` :
 ```
