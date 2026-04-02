@@ -590,7 +590,7 @@ renamed '/mnt/usbcrypt/usr/share/man/man1/chroot.1' -> '/mnt/usbcrypt/usr/share/
 ```
 
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [6.6. Diffutils-3.12](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/diffutils.html) 
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.6. Diffutils-3.12](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/diffutils.html) 
 
 The Diffutils package contains programs that display the differences between files or directories.
 
@@ -609,7 +609,7 @@ sys     0m7.197s
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/diffutils-3.12 # cd ..
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [6.7. File-5.46](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/file.html) 
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.7. File-5.46](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/file.html) 
 
 The File package contains a tool to determine the type of one or more given files.
 
@@ -653,7 +653,7 @@ removed '/mnt/usbcrypt/usr/lib/libmagic.la'
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46 # cd ..
 ```
 
-##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [6.8. Findutils-4.10.0](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/findutils.html)
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.8. Findutils-4.10.0](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/findutils.html)
 
 The Findutils package contains file search programs. These programs are provided for traversing all files in a directory hierarchy and for creating, maintaining, and browsing a database (often faster than recursive searching but less reliable if the database has not been recently updated). Findutils also provides the `xargs` program, which can be used to execute a specific command on each file selected by the search.
 
@@ -674,7 +674,43 @@ real    2m46.657s
 user    0m31.230s
 sys     0m9.019s
 
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/findutils-4.10.0 # cd ..
 ```
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.9. Gawk-5.3.2](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/gawk.html)
+
+The Gawk package contains programs for manipulating text files.
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # tar xf gawk-5.3.2.tar.xz
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # cd gawk-5.3.2
+```
+
+First, make sure that no unnecessary files are installed:
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gawk-5.3.2 # sed -i 's/extras//' Makefile.in
+```
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gawk-5.3.2 # time { ./configure --prefix=/usr --host=$LFS_TGT -build=$(build-aux/config.guess) && make && make DESTDIR=$LFS install; }
+[...]
+
+make[1]: Leaving directory '/mnt/usbcrypt/sources/gawk-5.3.2'
+
+real    0m46.977s
+user    0m30.187s
+sys     0m5.204s
+
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gawk-5.3.2 # cd ..
+```
+
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [🇫🇷 6.10. Grep-3.12](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/grep.html)
+
+The Grep package contains programs for searching the contents of files.
+
+
+
 
 
 La Suite..
