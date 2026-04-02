@@ -368,6 +368,35 @@ exec env -i HOME=$HOME TERM=$TERM PS1='\u:\w\$ ' /bin/bash
 EOF
 ```
 
+The new shell instance is a connectionless shell, which therefore does not read or execute the `/etc/profile` or `.bash_profile` files, but rather the  `.bashrc ` file. Now create the `.bashrc` file :
+
+```
+⛔🔜 lfs@srv-fr:~ # cat > ~/.bashrc << "EOF"
+set +h
+umask 022
+LFS=/mnt/usbcrypt
+LC_ALL=POSIX
+LFS_TGT=$(uname -m)-lfs-linux-gnu
+PATH=/usr/bin
+if [ ! -L /bin ]; then PATH=/bin:$PATH; fi
+PATH=$LFS/tools/bin:$PATH
+CONFIG_SITE=$LFS/usr/share/config.site
+export LFS LC_ALL LFS_TGT PATH CONFIG_SITE
+EOF
+```
+
+For many modern systems with multiple processors (or cores), the compilation time for a package can be reduced by performing a "parallel make" by telling the make program how many processors are available via a command-line option or an environment variable.
+
+```
+⛔🔜 lfs@srv-fr:~ # cat >> ~/.bashrc << "EOF"
+export MAKEFLAGS=-j$(nproc)
+EOF
+```
+
+Finally, to have an environment fully prepared for building temporary tools, force the bash shell to read the profile of the newly created user :
+```
+⛔🔜 lfs@srv-fr:~ #source ~/.bash_profile
+```
 
 ...
 
@@ -1993,5 +2022,3 @@ For infos CPU Load Average :
 😉
 
 Romain.
-
-
