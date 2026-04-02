@@ -220,12 +220,23 @@ OK :     g++ fonctionne
 OK : nproc rapporte 16 cœurs logiques disponibles
 ```
 
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 4. Dernières préparations / [🇫🇷 4.4. Configurer l'environnement](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter04/settingenvironment.html) 
+
+...
+
 ##### Linux From Scratch - Version 13.0-systemd / Informations préliminaires importantes / [🇫🇷 iii. Instructions générales de compilation](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/partintro/generalinstructions.html)
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt #  echo $LFS
+/mnt/usbcrypt/
+```
 
 ```
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt # cd sources/
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # 
 ```
+
+...
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 5. Compilation d'une chaîne d'outils croisée / [🇫🇷 5.2. Binutils-2.46.0 — Passe 1](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter05/binutils-pass1.html)
 
