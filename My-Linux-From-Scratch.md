@@ -1504,6 +1504,23 @@ Install the package :
 ⛔🔜 root@lfs_srv-fr:/sources/perl-5.42.0 # make install
 ```
 
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.10. Python-3.14.3](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/Python.html)
+
+The Python 3 package contains the Python development environment. It is useful for object-oriented programming, writing scripts, prototyping larger programs, or developing complete applications.
+
+```
+⛔🔜 root@srv-fr:/mnt/usbcrypt/sources # tar -xf Python-3.14.3.tar.xz
+⛔🔜 root@srv-fr:/mnt/usbcrypt/sources # cd Python-3.14.3/
+```
+
+```
+⛔🔜 root@lfs_srv-fr:/sources/Python-3.14.3 # time { ./configure --prefix=/usr --enable-shared --without-ensurepip --without-static-libpython && make && make install ; }
+[...]
+
+⛔🔜 root@lfs_srv-fr:/sources/Python-3.14.3 # cd ..
+```
+
+
 ---
 
 The Sequel..
