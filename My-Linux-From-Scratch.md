@@ -1946,8 +1946,8 @@ tmpfs                  32G     0   32G   0% /run
 > 
 > ```
 > ⛔🔜 root@srv-fr:~ # cd $LFS
-> ⛔🔜 root@srv-fr:~ # rm --exclude-dir=$LFS/home/orj/ -rf  ./*
-> ⛔🔜 root@srv-fr:~ # tar -xpf $HOME/lfs-temp-tools-13.0-systemd.tar.xz
+> ⛔🔜 root@srv-fr:/mnt/usbcrypt # rm --exclude-dir=$LFS/home/orj/ -rf ./*
+> ⛔🔜 root@srv-fr:/mnt/usbcrypt # tar -xpf $HOME/lfs-temp-tools-13.0-systemd.tar.xz
 > ```
 
 #### Linux From Scratch - Version 13.0-systemd / [🇫🇷 IV. Construction of the LFS system](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/part4.html) 
