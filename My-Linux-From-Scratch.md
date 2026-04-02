@@ -1689,11 +1689,32 @@ tmpfs                  32G     0   32G   0% /run
 
 ###### 7.13.2. Sauvegarde 
 
-....
+> ```
+> ⛔🔜 root@lfs_srv-fr:/ # exit
+> ```
+
+> ```
+> ⛔🔜 root@srv-fr:~ # export LFS=/mnt/usbcrypt/
+> ```
+
+> ```
+> ⛔🔜 root@srv-fr:~ # mountpoint -q $LFS/dev/shm && umount $LFS/dev/shm
+> ⛔🔜 root@srv-fr:~ # umount $LFS/dev/pts
+> ⛔🔜 root@srv-fr:~ # umount $LFS/{sys,proc,run,dev}
+> ```
+
+> ```
+> ⛔🔜 root@srv-fr:~ # cd $LFS
+> ⛔🔜 root@srv-fr:/mnt/usbcrypt # tar --exclude=$LFS/home/orj/ -cJpf $HOME/lfs-temp-tools-13.0-systemd.tar.xz .
+> ```
 
 ###### 7.13.3. Restauration du système 
 
-....
+> ```
+> ⛔🔜 root@srv-fr:~ # cd $LFS
+> ⛔🔜 root@srv-fr:~ # rm --exclude-dir=/home/orj/ -rf  ./*
+> ⛔🔜 root@srv-fr:~ # tar -xpf $HOME/lfs-temp-tools-13.0-systemd.tar.xz
+> ```
 
 #### Linux From Scratch - Version 13.0-systemd / [🇫🇷 IV. Construction du système LFS](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/part4.html) 
 
