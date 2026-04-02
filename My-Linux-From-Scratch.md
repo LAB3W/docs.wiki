@@ -653,6 +653,23 @@ removed '/mnt/usbcrypt/usr/lib/libmagic.la'
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/file-5.46 # cd ..
 ```
 
+##### Linux From Scratch - Version 13.0-systemd / Chapitre 6. Compilation croisée des outils temporaires / [6.8. Findutils-4.10.0](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter06/findutils.html)
+
+The Findutils package contains file search programs. These programs are provided for traversing all files in a directory hierarchy and for creating, maintaining, and browsing a database (often faster than recursive searching but less reliable if the database has not been recently updated). Findutils also provides the `xargs` program, which can be used to execute a specific command on each file selected by the search.
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # tar xf findutils-4.10.0.tar.xz
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources # cd findutils-4.10.0
+```
+
+Prepare the Findutils compilation (`./configure`) ; Compile the package (`make`) ; Install the package (`make DESTDIR=$LFS install`)
+
+```
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/findutils-4.10.0 # time { ./configure --prefix=/usr --localstatedir=/var/lib/locate --host=$LFS_TGT  --build=$(build-aux/config.guess) && make && make DESTDIR=$LFS install ; }
+[...]
+
+```
+
 
 La Suite..
 
