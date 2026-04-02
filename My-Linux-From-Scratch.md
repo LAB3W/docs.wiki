@@ -1380,24 +1380,25 @@ The chroot name should be changed from "srv-fr" to "lfs_srv-fr".
 ```
 
 ```
-⛔🔜 root@lfs_srv-fr:/home # touch /var/log/{btmp,lastlog,faillog,wtmp}
+⛔🔜 root@lfs_srv-fr:/ # touch /var/log/{btmp,lastlog,faillog,wtmp}
 ```
 
 ```
-⛔🔜 root@lfs_srv-fr:/home # chgrp -v utmp /var/log/lastlog
+⛔🔜 root@lfs_srv-fr:/ # chgrp -v utmp /var/log/lastlog
 changed group of '/var/log/lastlog' from root to utmp
 ```
 
 ```
-⛔🔜 root@lfs_srv-fr:/home # chmod -v 664  /var/log/lastlog
+⛔🔜 root@lfs_srv-fr:/ # chmod -v 664  /var/log/lastlog
 mode of '/var/log/lastlog' changed from 0644 (rw-r--r--) to 0664 (rw-rw-r--)
 ```
 
 ```
-⛔🔜 root@lfs_srv-fr:/home # chmod -v 600  /var/log/btmp
+⛔🔜 root@lfs_srv-fr:/ # chmod -v 600  /var/log/btmp
 mode of '/var/log/btmp' changed from 0644 (rw-r--r--) to 0600 (rw-------)
 ```
 
+>[!NOTE]
 > I had "already prepared" a "personal user" directory with data.
 > 
 > ```
@@ -1417,6 +1418,8 @@ mode of '/var/log/btmp' changed from 0644 (rw-r--r--) to 0600 (rw-------)
 > drwxr-x---  3 1000 1000 4096 Jul  2  2016 backup_db
 > drwxr-x---  2  997  998 4096 Mar 31 15:26 backup_mails
 > [...]
+>
+> ⛔🔜 root@lfs_srv-fr:/home # cd ..
 > ```
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.7. Gettext-1.0](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/gettext.html)
