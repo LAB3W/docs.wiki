@@ -2020,10 +2020,6 @@ This is a quick overview of the process. Detailed information on each step is co
 
 The Sequel..
 
-- Youtube / [Bat Simo | Boiler Room Sofia: Zabranena Muzika](https://www.youtube.com/watch?v=sSnsHGqAEAE)
-  - Our latest Broadcast Lab commission comes from Zabranena Muzika, the Sofia-based collective championing the full Balkancore continuum – from Chalga music to Bulgarian rap.
-  - My ZW3BTV : https://zw3b.tv/music/deep-house/UCGBpxWJr9FNOcFYA5GkKrMg#sSnsHGqAEAE
-
 ---
 
 See you tomorrow !
