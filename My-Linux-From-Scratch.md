@@ -1811,7 +1811,7 @@ See you tomorrow !
 
 For infos CPU Load Average : 
 
-[<img width="473" height="329" alt="Screenshot 2026-04-02 at 10-28-36 Charge CPU Router @ST ◕‿◕ 🇫🇷 SRV" src="https://github.com/user-attachments/assets/727dc3b1-6973-4777-ba36-e8815cff1529" />](https://srv.xn--j77hya.xn--hwgz2tba.st/infos/mrtg/cpu.html)
+[<img width="469" height="329" alt="Screenshot 2026-04-02 at 13-32-45 Charge CPU Router @ST ◕‿◕ 🇫🇷 SRV" src="https://github.com/user-attachments/assets/d3b3a473-daa0-4ed0-bdd4-03ed67d9756e" />](https://srv.xn--j77hya.xn--hwgz2tba.st/infos/mrtg/cpu.html)
 
 ---
 😉
