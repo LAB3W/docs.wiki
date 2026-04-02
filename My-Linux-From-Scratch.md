@@ -1469,6 +1469,7 @@ The Bison package contains an analyzer generator.
 [...]
 
 
+⛔🔜 root@lfs_srv-fr:/sources/bison-3.8.2 # cd ..
 ```
 
 ##### Linux From Scratch - Version 13.0-systemd / Chapitre 7. Entrée dans le chroot et construction des outils temporaires supplémentaires / [🇫🇷 7.9. Perl-5.42.0](http://fr.linuxfromscratch.org/view/lfs-systemd-stable/chapter07/perl.html)
@@ -1478,8 +1479,9 @@ The Perl package contains the Practical Extraction and Report Language.
 Prepare the Perl compilation :
 
 ```
-⛔🔜 root@lfs_srv-fr:/sources # cd perl
-sh Configure -des                                         \
+⛔🔜 root@lfs_srv-fr:/sources # tar -xf perl-5.42.0.tar.xz
+⛔🔜 root@lfs_srv-fr:/sources # cd perl-5.42.0
+⛔🔜 root@lfs_srv-fr:/sources/perl-5.42.0 # sh Configure -des                                         \
              -D prefix=/usr                               \
              -D vendorprefix=/usr                         \
              -D useshrplib                                \
@@ -1491,6 +1493,7 @@ sh Configure -des                                         \
              -D vendorarch=/usr/lib/perl5/5.42/vendor_perl
 ```
 
+....
 
 ---
 
