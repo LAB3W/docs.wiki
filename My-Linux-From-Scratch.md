@@ -1433,7 +1433,7 @@ Here's what the configuration option `--disable-shared` means:
 
 ---
 
-La Suite..
+The Sequel..
 
 😉
 
