@@ -1142,7 +1142,7 @@ sys     0m27.902s
 Remove the libtool archive files as they are dangerous for cross-compilation and remove unnecessary static libraries:
 
 ```
-⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0/build # lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0/build # rm -v $LFS/usr/lib/lib{bfd,ctf,ctf-nobfd,opcodes,sframe}.{a,la}
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/binutils-2.46.0/build # rm -v $LFS/usr/lib/lib{bfd,ctf,ctf-nobfd,opcodes,sframe}.{a,la}
 removed '/mnt/usbcrypt/usr/lib/libbfd.a'
 removed '/mnt/usbcrypt/usr/lib/libbfd.la'
 removed '/mnt/usbcrypt/usr/lib/libctf.a'
@@ -1206,7 +1206,7 @@ mkdir: created directory 'build'
 ```
 
 ```
-⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # time { ../configure --build=$(../config.guess) --host=$LFS_TGT --target=$LFS_TGT --prefix=/usr --with-build-sysroot=$LFS --enable-default-pie --enable-default-ssp --disable-nls --disable-multilib --disable-libatomic --disable-libgomp --disable-libquadmath --disable-libsanitizer --disable-libssp --disable-libvtv --enable-languages=c,c++ LDFLAGS_FOR_TARGET=-L$PWD/$LFS_TGT/libgcc && make && make DESTDIR=$LFS install ; }
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0/build # time { ../configure --build=$(../config.guess) --host=$LFS_TGT --target=$LFS_TGT --prefix=/usr --with-build-sysroot=$LFS --enable-default-pie --enable-default-ssp --disable-nls --disable-multilib --disable-libatomic --disable-libgomp --disable-libquadmath --disable-libsanitizer --disable-libssp --disable-libvtv --enable-languages=c,c++ LDFLAGS_FOR_TARGET=-L$PWD/$LFS_TGT/libgcc && make && make DESTDIR=$LFS install ; }
 [...]
 
 make[1]: Leaving directory '/mnt/usbcrypt/sources/gcc-15.2.0/build'
@@ -1219,7 +1219,7 @@ sys     3m42.621s
 As a finishing touch, create a utility symbolic link. Many programs and scripts launch `cc` instead of `gcc`, so that the programs remain generic and therefore usable on any type of UNIX system where the GNU C compiler is not always installed. Launching `cc` leaves the system administrator free to decide which C compiler to install.
 
 ```
-⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0/build # ln -sv gcc $LFS/usr/bin/cc
+⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0/build # ln -sv gcc $LFS/usr/bin/cc
 '/mnt/usbcrypt/usr/bin/cc' -> 'gcc'
 
 ⛔🔜 lfs@srv-fr:/mnt/usbcrypt/sources/gcc-15.2.0 # cd ..
