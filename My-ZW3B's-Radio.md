@@ -87,7 +87,7 @@ Go to http://localhost:8000 or to your server's address.
 
 #### LiquidSoap
 
- * Liquidsoap / [Docs](https://www.liquidsoap.info/doc-dev/)
+ * [LiquidSoap](https://www.liquidsoap.info/) / [Docs](https://www.liquidsoap.info/doc-dev/)
 
 > [!NOTE]
 > To be able to use "`jingle = single("say: My Radio !")`" in a "`.liq`" script :
@@ -287,6 +287,10 @@ Start Web Radio 👍
 ```
 
 You must have your 2 points "**/reggae**" "**/reggae.ogg**" mounted on IceCast and your web radio functional.
+
+[LiquidSoap](https://www.liquidsoap.info/) / [Docs](https://www.liquidsoap.info/doc-dev/) / [Interaction with the server](https://www.liquidsoap.info/doc-dev/server.html#interaction-with-the-server)
+
+I'll let you try, like me, to create a video stream with overlays in "`.liq`" format, and/or to encode and output another type of streaming stream.
 
 😉
 
