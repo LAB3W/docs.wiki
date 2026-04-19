@@ -55,6 +55,8 @@ Interrupted/Intervention until XX/XX/2026 : Dedicated [Linux Debian](https://www
 
 [¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Network](https://howto.zw3b.fr/linux/reseaux/), [🇫🇷 Configure a Linux workstation and/or router for internet browsing](https://howto.zw3b.fr/linux/reseaux/configurer-un-poste-linux-pour-naviguer-sur-internet) ([Translate Page](https://howto-zw3b-fr.translate.goog/linux/reseaux/configurer-un-poste-linux-pour-naviguer-sur-internet?t=dark&_x_tr_sl=fr&_x_tr_tl=en&_x_tr_hl=auto)).
 
+🌐 [Internet.nl](https://internet.nl) : Modern Internet Standards provide for more reliability and further growth of the Internet. Are you using them ?
+
 🌐 [Create your network map with GestióIP IPv4/IPv6 subnet calculator](http://www.gestioip.net/cgi-bin/subnet_calculator.cgi).
 
 ### Security
