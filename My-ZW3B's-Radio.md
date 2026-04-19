@@ -17,7 +17,7 @@ Listen to the music (VLC, Winamp..)
 - [https://📻.🇫🇷.◕‿◕.st/listen](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/listen)
 - [https://📻.🇫🇷.◕‿◕.st/reggae](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/reggae)
 
-Soundtracks Electro, Deep House, Groove, SoulFull, Funky, Reggae
+Soundtracks Electro, Deep House, Groove, SoulFull, Funky, Reggae.
 
 ---
 
@@ -78,6 +78,8 @@ media.🇫🇷.◕‿◕.st ; (alias AAAA x A for identificate IPs)
 ### Installation and configuration of services for the Web Radio
 
 Install and configure "`icecast2`" and "`liquidsoap`"
+
+[¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Servers](https://howto.zw3b.fr/linux/serveurs/), [🇫🇷 Icecast VLC Streaming audio video and LiquidSOAP Savonet](https://howto.zw3b.fr/linux/serveurs/icecast-vlc-streaming-audio-video-liquidsoap-savonet).
 
 #### IceCast2
 
