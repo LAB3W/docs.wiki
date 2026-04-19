@@ -264,13 +264,13 @@ s = skip_blank(max_blank=3.,s)
 
 output.icecast(
   %vorbis,
-  host = "media.xn--j77hya.xn--hwgz2tba.st", port = 8000, password = "hackme",
+  host = "localhost", port = 8000, password = "hackme",
   name = "ZW3B's Radio : The Web Radio - Reggae", description = "ZW3B's LAB3W : The Web Laroratory", genre = "Soundtracks Reggae", url = "https://📻.🇫🇷.◕‿◕.st",
   mount="reggae.ogg",s)
 
 output.icecast(
   %mp3(bitrate=128),
-  host = "media.xn--j77hya.xn--hwgz2tba.st", port = 8000, password = "hackme",
+  host = "localhost", port = 8000, password = "hackme",
   name = "ZW3B's Radio : The Web Radio - Reggae", description = "ZW3B's LAB3W : The Web Laroratory", genre = "Soundtracks Reggae", url = "https://📻.🇫🇷.◕‿◕.st",
   mount="reggae",s)
 
