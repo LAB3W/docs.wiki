@@ -39,40 +39,40 @@ Changes ton drapeau si tu n'es pas français ou met le dans l'URL pour essayer.
 
 Full Emoji List and more : https://unicode.org/emoji/charts/full-emoji-list.html
 
-```
+```bash
 ; SSL Certificat 1
-fr.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
-🇫🇷.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
-*.fr.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
-*.🇫🇷.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
+fr.◕‿◕.st ; (alias AAAA x A for identificate IPs)
+🇫🇷.◕‿◕.st ; (alias AAAA x A for identificate IPs)
+*.fr.◕‿◕.st ; (alias AAAA x A for identificate IPs)
+*.🇫🇷.◕‿◕.st ; (alias AAAA x A for identificate IPs)
 
 ; SSL Certificat 2
-radio.fr.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
-📻.fr.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
-radio.🇫🇷.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
-📻.🇫🇷.◕‿◕.st ; (alias / reverse PTR IP6.ARPA for identificate Container/Docker)
+radio.fr.◕‿◕.st ; (alias AAAA x A for identificate IPs)
+📻.fr.◕‿◕.st ; (alias AAAA x A for identificate IPs)
+radio.🇫🇷.◕‿◕.st ; (alias AAAA x A for identificate IPs)
+📻.🇫🇷.◕‿◕.st ; (alias AAAA x A / reverse PTR IP6.ARPA for identificate Container/Docker)
 
 ; SSL Certificat 3
-tv.fr.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
-📺.fr.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
-tv.🇫🇷.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
-📺.🇫🇷.◕‿◕.st ; (alias / reverse PTR IP6.ARPA for identificate Container/Docker)
+tv.fr.◕‿◕.st ; (alias AAAA x A for identificate IPs)
+📺.fr.◕‿◕.st ; (alias AAAA x A for identificate IPs)
+tv.🇫🇷.◕‿◕.st ; (alias AAAA x A for identificate IPs)
+📺.🇫🇷.◕‿◕.st ; (alias AAAA x A / reverse PTR IP6.ARPA for identificate Container/Docker)
 
 ; SSL Certificat 4
-clap.fr.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
-🎬.fr.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
-clap.🇫🇷.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
-🎬.🇫🇷.◕‿◕.st ; (alias AAAA ; A / reverse PTR IP6.ARPA for identificate Container/Docker)
+clap.fr.◕‿◕.st ; (alias AAAA x A for identificate IPs)
+🎬.fr.◕‿◕.st ; (alias AAAA x A for identificate IPs)
+clap.🇫🇷.◕‿◕.st ; (alias AAAA x A for identificate IPs)
+🎬.🇫🇷.◕‿◕.st ; (alias AAAA x A / reverse PTR IP6.ARPA for identificate Container/Docker)
 
 ; SSL Certificat 5 or SSL Certificat 1
-media.fr.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
-media.🇫🇷.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
-💿.fr.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
-💿.🇫🇷.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
-📀.fr.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
-📀.🇫🇷.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
-💽.fr.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
-💽.🇫🇷.◕‿◕.st ; (alias AAAA ; A / reverse PTR IP6.ARPA for identificate Container/Docker)
+media.fr.◕‿◕.st ; (alias AAAA x A for identificate IPs)
+media.🇫🇷.◕‿◕.st ; (alias AAAA x A for identificate IPs)
+💿.fr.◕‿◕.st ; (alias AAAA x A for identificate IPs)
+💿.🇫🇷.◕‿◕.st ; (alias AAAA x A for identificate IPs)
+📀.fr.◕‿◕.st ; (alias AAAA x A for identificate IPs)
+📀.🇫🇷.◕‿◕.st ; (alias AAAA x A for identificate IPs)
+💽.fr.◕‿◕.st ; (alias AAAA x A for identificate IPs)
+💽.🇫🇷.◕‿◕.st ; (alias AAAA x A / reverse PTR IP6.ARPA for identificate Container/Docker)
 ```
 
 ### Installation et configuration des services pour la Web Radio
@@ -94,7 +94,7 @@ Rendez-vous à l'adresse http://localhost:8000 ou sur l'adresse de votre serveur
 
 Mon script program "`.liq`" qui lit mes fichiers "mp3" de Reggae et qui les encodent - À améliorer 👍 
 
-```
+```bash
 ⛔🔜 root@srv-fr.h1.media:~ # su - streaming
 ⛔🔜 streaming@srv-fr.h1.media:~ # cat radio-reggae.liq
 #!/usr/bin/liquidsoap
