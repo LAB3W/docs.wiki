@@ -64,7 +64,7 @@ Interrupted/Intervention until XX/XX/2026 : Dedicated [Linux Debian](https://www
 #### My ZW3B's LAB3W :-: The Web Radio
 
 * [My ZW3B's Radio : IceCast2 / LiquidSoap](https://github.com/LAB3W/docs/wiki/My-ZW3B's-Radio)
-* Soundtracks Electro, Deep House, Groove, SoulFull, Funky, Reggae : 
+* Soundtracks Electro, Deep House, Groove, SoulFull, Funky, Reggae
   * [https://📻.🇫🇷.◕‿◕.st/listen](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/listen.ogg)
   * [https://📻.🇫🇷.◕‿◕.st/reggae](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/reggae.ogg)
 
