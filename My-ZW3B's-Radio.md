@@ -10,7 +10,7 @@ Un serveur "[Icecast2](https://icecast.org/)" pour récupérer des flux streamin
 
 - My ZW3B's LAB3W : The Web Radio (at home) : [https://📻.🇫🇷.◕‿◕.st](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/) (en France chez moi).
 
-Le son du bureau est ici ;-)
+Le son du bureau est ici 😉
 
 Écouter la musique (VLC, Winamp..)
 
@@ -29,13 +29,15 @@ J'ai fais une playlist : [https://zw3b.tv/pub/📻.◕‿◕.st.pls](https://zw3
 
 ---
 
+### Configuration DNS avec IDNA pour les futurs services.
+
+IDNA (Internationalized Domain Names in Applications) : [https://en.wikipedia.org/wiki/Internationalized_domain_name](https://en.wikipedia.org/wiki/Internationalized_domain_name)
+
 Je vous colle le code à coller dans le formulaire Punycoder : https://www.punycoder.com/ en changeant "◕‿◕.st" par votre nom de domaine pour faire vos alias DNS (et installer les services qui vont bien) et pouvoir faire vos Certificats SSL/TLS :
 
 Changes ton drapeau si tu n'es pas français ou met le dans l'URL pour essayer.
 
 Full Emoji List and more : https://unicode.org/emoji/charts/full-emoji-list.html
-
-IDNA (Internationalized Domain Names in Applications) : [https://en.wikipedia.org/wiki/Internationalized_domain_name](https://en.wikipedia.org/wiki/Internationalized_domain_name)
 
 ```
 # SSL Certificat 1
@@ -72,6 +74,16 @@ media.🇫🇷.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
 💽.fr.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
 💽.🇫🇷.◕‿◕.st ; (alias AAAA ; A / reverse PTR IP6.ARPA for identificate Container/Docker)
 ```
+
+### Installation et configuration des services
+
+Installer et configurer "icecast2" et "liquidsoap"
+
+ * Liquidsoap / [Docs](https://www.liquidsoap.info/doc-dev/)
+
+Pour pouvoir utiliser "`jingle = single("say: My Radio !")`" ; il faut installer la librairie Text-to-Speech pico2wave "`libttspico-utils`".
+
+😉
 
 ---
 
