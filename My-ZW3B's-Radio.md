@@ -31,7 +31,7 @@ Changes ton drapeau si tu n'es pas français ou met le dans l'URL pour essayer.
 
 Full Emoji List and more : https://unicode.org/emoji/charts/full-emoji-list.html
 
-IDNA (Internationalized Domain Names in Applications) : [https://fr.wikipedia.org/wiki/Nom_de_domaine_internationalisé](https://en.wikipedia.org/wiki/Internationalized_domain_name)
+IDNA (Internationalized Domain Names in Applications) : [https://en.wikipedia.org/wiki/Internationalized_domain_name](https://en.wikipedia.org/wiki/Internationalized_domain_name)
 
 ```
 # SSL Certificat 1
