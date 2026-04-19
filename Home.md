@@ -62,7 +62,7 @@ Interrupted/Intervention until XX/XX/2026 : Dedicated [Linux Debian](https://www
 
 ### Security
 
-[🇫🇷 ❗NETDOC.net](https://inetdoc.net/index.html) : [🇫🇷 Iptables Tutorial 1.2.2](https://inetdoc.net/guides/iptables-tutorial/traversingoftables.html), [🇫🇷 Prototyping and self-hosting: the BEET IPSec VPN with strongSwan](https://inetdoc.net/archives/2025/05/05/maquettage_et_autoh_bergement__le_vpn_ipsec_beet_avec_strongswan/index.html)
+[❗NETDOC.net](https://inetdoc.net/index.html) : [🇫🇷 Iptables Tutorial 1.2.2](https://inetdoc.net/guides/iptables-tutorial/traversingoftables.html), [🇫🇷 Prototyping and self-hosting: the BEET IPSec VPN with strongSwan](https://inetdoc.net/archives/2025/05/05/maquettage_et_autoh_bergement__le_vpn_ipsec_beet_avec_strongswan/index.html)
 
 ![Github](https://github.githubassets.com/favicons/favicon.png) Internet Protocol securised 🦢 [strongswan](https://github.com/strongswan) / [Discussions](https://github.com/strongswan/strongswan/discussions) / [🔑 How to configure strongSwan v6 Post-Quantum Cryptography NIST compliant](https://github.com/strongswan/strongswan/discussions/2731)
 #2731
