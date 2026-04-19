@@ -83,7 +83,7 @@ dns.xn--j77hya.xn--hwgz2tba.st has IPv6 address 2a01:cb1d:6aa:b400:1ab3::1
 
 [¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Servers](https://howto.zw3b.fr/linux/serveurs/), [🇫🇷 BIND9 Masters and Slaves Configuration](https://howto.zw3b.fr/linux/serveurs/configuration-bind9-master-and-slaves)
 
-How to configure the DNS (Domain Name Services) server for domain name BIND9 (Berkeley InterNet Domain) / NAMED with its secondary DNS(s) via TSIG (Transaction SIGnature) - Updated by nsupdate..
+> How to configure the DNS (Domain Name Services) server for domain name BIND9 (Berkeley InterNet Domain) / NAMED with its secondary DNS(s) via TSIG (Transaction SIGnature) - Updated by nsupdate..
 
 #### My ZW3B's LAB3W : The Web Mail
 
