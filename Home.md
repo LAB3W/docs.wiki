@@ -56,7 +56,7 @@ Internet Protocol securised 🦢 [strongswan](https://github.com/strongswan) / [
 
 #### My ZW3B's LAB3W : The Web Mail
 
-* https://webmail.zw3b.eu
+* https://webmail.zw3b.com
 
 DMARC (Domain-based Message Authentication, Reporting and Conformance) prevents spoofing and phishing.
 
