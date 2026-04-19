@@ -65,7 +65,7 @@ Internet Protocol securised 🦢 [strongswan](https://github.com/strongswan) / [
 
 #### My ZW3B's LAB3W :-: The Domain Names Services
 
-My DNS server IPs with DNS64 : 
+My DNS servers IPs with DNS64 : 
 ```
 ⛔🔜 root@hst-fr:~ # host dns.ipv10.net
 dns.ipv10.net has address 135.125.133.51
@@ -103,7 +103,7 @@ DMARC (Domain-based Message Authentication, Reporting and Conformance) prevents 
 #### My ZW3B's LAB3W :-: The Web Radio
 
 * [My ZW3B's Radio : IceCast2 / LiquidSoap](https://github.com/LAB3W/docs/wiki/My-ZW3B's-Radio)
-* Soundtracks Electro, Deep House, Groove, SoulFull, Funky, Reggae music
+* Soundtracks Electro, Deep House, Groove, SoulFull, Funky, Reggae music.
 
   * [https://flows.zw3b.fr/radio](https://flows.zw3b.fr/radio) → ~~[https://📻.🇨🇦.◕‿◕.st/radio](https://xn--xu8h.xn--e77hd.xn--hwgz2tba.st/radio)~~
   * [https://📻.🇫🇷.◕‿◕.st/listen](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/listen.ogg)
