@@ -51,10 +51,18 @@ Interrupted/Intervention until XX/XX/2026 : Dedicated [Linux Debian](https://www
 
 ## Documentations 
 
+[¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Network](https://howto.zw3b.fr/linux/reseaux/), [🇫🇷 Configure a Linux workstation and/or router for internet browsing](https://howto.zw3b.fr/linux/reseaux/configurer-un-poste-linux-pour-naviguer-sur-internet) ([Translate Page](https://howto-zw3b-fr.translate.goog/linux/reseaux/configurer-un-poste-linux-pour-naviguer-sur-internet?t=dark&_x_tr_sl=fr&_x_tr_tl=en&_x_tr_hl=auto)).
+
+🌐 [Create your network map with GestióIP IPv4/IPv6 subnet calculator](http://www.gestioip.net/cgi-bin/subnet_calculator.cgi).
+
 ### Security
 
 Internet Protocol securised 🦢 [strongswan](https://github.com/strongswan) / [Discussions](https://github.com/strongswan/strongswan/discussions) / [🔑 How to configure strongSwan v6 Post-Quantum Cryptography NIST compliant](https://github.com/strongswan/strongswan/discussions/2731)
 #2731
+
+[¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Security](https://howto.zw3b.fr/linux/securite/), 🔥 [🇫🇷 My Firewall ICMPv6 - IPv6 Netfilter GNU/Linux](https://howto.zw3b.fr/linux/securite/comment-faire-un-reseau-ipv6-firewall-icmpv6) ([Translate Page](https://howto-zw3b-fr.translate.goog/linux/securite/comment-faire-un-reseau-ipv6-firewall-icmpv6?t=dark&_x_tr_sl=fr&_x_tr_tl=en&_x_tr_hl=auto)).
+
+
 
 #### My 2026 Personnal Security 
 
@@ -83,7 +91,7 @@ dns.xn--j77hya.xn--hwgz2tba.st has address 109.210.49.186
 dns.xn--j77hya.xn--hwgz2tba.st has IPv6 address 2a01:cb1d:6aa:b400:1ab3::1
 ```
 
-[¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Servers](https://howto.zw3b.fr/linux/serveurs/), [🇫🇷 BIND9 Masters and Slaves Configuration](https://howto.zw3b.fr/linux/serveurs/configuration-bind9-master-and-slaves)
+[¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Servers](https://howto.zw3b.fr/linux/serveurs/), [🇫🇷 BIND9 Masters and Slaves Configuration](https://howto.zw3b.fr/linux/serveurs/configuration-bind9-master-and-slaves)  ([Translate Page](https://howto-zw3b-fr.translate.goog/linux/serveurs/configuration-bind9-master-and-slaves?t=dark&_x_tr_sl=fr&_x_tr_tl=en&_x_tr_hl=auto))
 
 > How to configure the DNS (Domain Name Services) server for domain name BIND9 (Berkeley InterNet Domain) / NAMED with its secondary DNS(s) via TSIG (Transaction SIGnature) - Updated by nsupdate..
 
@@ -93,7 +101,7 @@ dns.xn--j77hya.xn--hwgz2tba.st has IPv6 address 2a01:cb1d:6aa:b400:1ab3::1
 
 DMARC (Domain-based Message Authentication, Reporting and Conformance) prevents spoofing and phishing.
 
-[¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Servers](https://howto.zw3b.fr/linux/serveurs/), [🇫🇷 How to enable DNS Records DMARC - DKIM SPF?](https://howto.zw3b.fr/linux/serveurs/comment-avoir-dns-records-dmarc-enabled-dkim-spf)
+[¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Servers](https://howto.zw3b.fr/linux/serveurs/), [🇫🇷 How to enable DNS Records DMARC - DKIM SPF?](https://howto.zw3b.fr/linux/serveurs/comment-avoir-dns-records-dmarc-enabled-dkim-spf) ([Translate Page](https://howto-zw3b-fr.translate.goog/linux/serveurs/linux/serveurs/comment-avoir-dns-records-dmarc-enabled-dkim-spf?t=dark&_x_tr_sl=fr&_x_tr_tl=en&_x_tr_hl=auto))
 > How to fix DMARC quarantine reject policy not enabled ? Configuration des enregistrements DMARC : DNS Record found, DMARC Record found et DMARC Quarantine/Reject policy enabled
 
 #### My ZW3B's LAB3W :-: The Web API
