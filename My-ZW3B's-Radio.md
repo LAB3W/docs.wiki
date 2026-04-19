@@ -29,7 +29,7 @@ J'ai fais une playlist : [https://zw3b.tv/pub/📻.◕‿◕.st.pls](https://zw3
 
 ---
 
-### Configuration DNS avec IDNA pour les futurs services.
+### Configuration DNS avec IDNA pour les futurs services
 
 IDNA (Internationalized Domain Names in Applications) : [https://en.wikipedia.org/wiki/Internationalized_domain_name](https://en.wikipedia.org/wiki/Internationalized_domain_name)
 
@@ -75,13 +75,13 @@ media.🇫🇷.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
 💽.🇫🇷.◕‿◕.st ; (alias AAAA ; A / reverse PTR IP6.ARPA for identificate Container/Docker)
 ```
 
-### Installation et configuration des services
+### Installation et configuration des services pour la Web Radio
 
 Installer et configurer "icecast2" et "liquidsoap"
 
  * Liquidsoap / [Docs](https://www.liquidsoap.info/doc-dev/)
 
-Pour pouvoir utiliser "`jingle = single("say: My Radio !")`"
+Pour pouvoir utiliser "`jingle = single("say: My Radio !")`" dans un script "`.liq`"
 
 - Installer la librairie Text-to-Speech pico2wave "`libttspico-utils`".
 
