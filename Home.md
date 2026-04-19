@@ -44,6 +44,8 @@ Interrupted/Intervention until XX/XX/2026 : Dedicated [Linux Debian](https://www
 * [VPS.🇦🇺.IP❤10.WS](https://vps.xn--e77hib.xn--ip10-mw4b.ws/) 1/128
 [Linux Debian](https://www.debian.org/) [OVHCloud](https://www.ovhcloud.com/) VPS for connection testing [ASN 16276](https://www.peeringdb.com/asn/16276) in Sydney, New South Wales, Australia (UTC+11).
 
+![ZW3B's LAB3W :-: IPv6 ULA](https://www.zw3b.com/pub/screens/others/network_map-ipv10.jpg)
+
 </details>
 
 
