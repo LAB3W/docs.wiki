@@ -186,7 +186,7 @@ def add_replaygain(m) =
 end
 
 
-# --------------------------------------------------------------------------------
+# ----- Script --------------------------------------------------------------------------------
 
 security = single("say:Hello, this is radio FOO! We are currently having some technical difficulties but we'll be back soon so stay tuned!")
 
@@ -198,8 +198,12 @@ list = src_reggae
 
 src = normalize(list)
 
+#-----------------------------------
+
 src = rotate(weights=[3,1], [src, jingle_radio])
 #src = request.dynamic.list(id="s",get_request)
+
+#-----------------------------------
 
 s = fallback([request.queue(), src])
 
@@ -210,6 +214,8 @@ s = amplify(override="replay_gain",1., s)
 s = map_metadata(update_title, s)
 
 s = normalize(s)
+
+#-----------------------------------
 
 timed_hours = switch (
 #track_sensitive = true,
@@ -242,15 +248,14 @@ timed_hours = switch (
 
 s = add([s, timed_hours])
 
-#---------------------------------------------------------------------------------------------
+#-----------------------------------
 
 s = my_safe(s)
 
 s = skip_blank(max_blank=3.,s)
 #s = skip_blank(id="blanc", threshold=-35., max_blank=5., min_noise=0., track_sensitive=true, s)
 
-#---------------------------------------------------------------------------------------------
-# outputs(s)
+# ----- outputs(s) --------------------------------------------------------------------------------
 
 output.icecast(
   %vorbis,
@@ -264,8 +269,11 @@ output.icecast(
   name = "ZW3B's Radio : The Web Radio - Reggae", description = "ZW3B's LAB3W : The Web Laroratory", genre = "Soundtracks Reggae", url = "https://📻.🇫🇷.◕‿◕.st",
   mount="reggae",s)
 
+# -------------------------------------------------------------------------------------
 ⛔🔜 streaming@srv-fr.h1.media:~ # liquidsoap radio-reggae.liq
 ```
+
+Vous devez avoir vos 2 points "**/reggae**" "**/reggae.ogg**" montés sur IceCast et votre web radio fonctionnelle.
 
 😉
 
