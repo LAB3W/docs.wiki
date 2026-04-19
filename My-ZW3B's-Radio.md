@@ -1,18 +1,18 @@
-Le streaming c'est bien pour tester si la connexion est stable - çà envoi "peu" de paquets et en continu.
+Streaming is good for testing if the connection is stable - it sends "few" packets continuously.
 
-J'ai donc mis en place un web Service chez moi avec une configuration DNS qui se tient (Certificats TLS/SSL).
+So I set up a web service at home with a solid DNS configuration (TLS/SSL certificates).
 
-Un serveur "[Icecast2](https://icecast.org/)" pour récupérer des flux streaming et les diffuser sur Internet (par le(s) protocole HTTP(s)) - et - en utilisant le langage.liq "[LiquidSoap](https://www.liquidsoap.info/)" pour la gestion des flux audio et video.
+An "[Icecast2](https://icecast.org/)" server to retrieve streaming feeds and broadcast them on the Internet (via the HTTP(s) protocol) - and - using the .liq language "[LiquidSoap](https://www.liquidsoap.info/)" for managing audio and video streams.
 
-> _Icecast Server_ est un logiciel libre (sous licence GPL) de type serveur de diffusion de flux (streaming), audio et vidéo.
+> _Icecast Server_ is a free software (under GPL license) of the type server for streaming audio and video.
 
-> _Liquidsoap_ est un outil puissant permettant de créer des générateurs de flux audio et vidéo complexes, généralement destinés aux radios internet et aux webtv.
+> _Liquidsoap_ is a powerful tool for creating complex audio and video stream generators, generally intended for internet radio and web TV.
 
-- My ZW3B's LAB3W : The Web Radio (at home) : [https://📻.🇫🇷.◕‿◕.st](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/) (en France chez moi).
+- My ZW3B's LAB3W : The Web Radio (at home) : [https://📻.🇫🇷.◕‿◕.st](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/) (in France, at my home).
 
-Le son du bureau est ici 😉
+The sound from the office is here 😉
 
-Écouter la musique (VLC, Winamp..)
+Listen to the music (VLC, Winamp..)
 
 - [https://📻.🇫🇷.◕‿◕.st/listen](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/listen)
 - [https://📻.🇫🇷.◕‿◕.st/reggae](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/reggae)
@@ -21,21 +21,21 @@ Soundtracks Electro, Deep House, Groove, SoulFull, Funky, Reggae
 
 ---
 
-J'ai fais une playlist : [https://zw3b.tv/pub/📻.◕‿◕.st.pls](https://zw3b.tv/pub/%F0%9F%93%BB.%E2%97%95%E2%80%BF%E2%97%95.st.pls) de mes web radios..
+I made a playlist : [https://zw3b.tv/pub/📻.◕‿◕.st.pls](https://zw3b.tv/pub/%F0%9F%93%BB.%E2%97%95%E2%80%BF%E2%97%95.st.pls) de mes web radios..
 
 ![Capture d'écran 2026-04-18 225329 radio.◕‿◕.st - Winamp](https://zw3b.tv/pub/screens/Capture%20d'%c3%a9cran%202026-04-18%20225329%20radio.%e2%97%95%e2%80%bf%e2%97%95.st%20-%20Winamp.png)
 
-À lancer avec votre player audio préféré [VLC](https://www.videolan.org), [Winamp](https://www.winamp.com) ou votre naviguateur Web..
+Launch with your favorite audio player [VLC](https://www.videolan.org), [Winamp](https://www.winamp.com) or your web browser..
 
 ---
 
-### Configuration DNS avec IDNA pour les futurs services
+### DNS configuration with IDNA for future services
 
 IDNA (Internationalized Domain Names in Applications) : [https://en.wikipedia.org/wiki/Internationalized_domain_name](https://en.wikipedia.org/wiki/Internationalized_domain_name)
 
-Je vous colle le code à coller dans le formulaire Punycoder : https://www.punycoder.com/ en changeant "◕‿◕.st" par votre nom de domaine pour faire vos alias DNS (et installer les services qui vont bien) et pouvoir faire vos Certificats SSL/TLS :
+Here's the code to paste into the Punycoder form https://www.punycoder.com/ replace "◕‿◕.st" with your domain name to create your DNS aliases (and install the necessary services) and generate your SSL/TLS certificates :
 
-Changes ton drapeau si tu n'es pas français ou met le dans l'URL pour essayer.
+Change your flag if you are not French or put it in the URL to try.
 
 Full Emoji List and more : https://unicode.org/emoji/charts/full-emoji-list.html
 
@@ -75,13 +75,13 @@ media.🇫🇷.◕‿◕.st ; (alias AAAA x A for identificate IPs)
 💽.🇫🇷.◕‿◕.st ; (alias AAAA x A / reverse PTR IP6.ARPA for identificate Container/Docker)
 ```
 
-### Installation et configuration des services pour la Web Radio
+### Installation and configuration of services for the Web Radio
 
-Installer et configurer "icecast2" et "liquidsoap"
+Install and configure "`icecast2`" and "`liquidsoap`"
 
 #### IceCast2
 
-Rendez-vous à l'adresse http://localhost:8000 ou sur l'adresse de votre serveur.
+Go to http://localhost:8000 or to your server's address.
 
 #### LiquidSoap
 
@@ -284,7 +284,7 @@ Start Web Radio 👍
 [...]
 ```
 
-Vous devez avoir vos 2 points "**/reggae**" "**/reggae.ogg**" montés sur IceCast et votre web radio fonctionnelle.
+You must have your 2 points "**/reggae**" "**/reggae.ogg**" mounted on IceCast and your web radio functional.
 
 😉
 
