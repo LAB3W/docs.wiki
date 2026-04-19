@@ -81,7 +81,7 @@ Installer et configurer "icecast2" et "liquidsoap"
 
 #### IceCast2
 
-Rendez-vous à l'adresse http://localhost:8000 ou sur l'adresse de votre serveur :
+Rendez-vous à l'adresse http://localhost:8000 ou sur l'adresse de votre serveur.
 
 #### LiquidSoap
 
@@ -90,7 +90,7 @@ Rendez-vous à l'adresse http://localhost:8000 ou sur l'adresse de votre serveur
 > [!NOTE]
 > Pour pouvoir utiliser "`jingle = single("say: My Radio !")`" dans un script "`.liq`"
 > 
-> - Installer la librairie Text-to-Speech pico2wave "`libttspico-utils`".
+> - Installer la librairie **Text-to-Speech** `pico2wave` "`libttspico-utils`".
 
 Mon script program "`.liq`" qui lit mes fichiers "mp3" de Reggae et qui les encodent - À améliorer 👍 
 
