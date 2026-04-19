@@ -85,7 +85,7 @@ dns.ipv10.net has IPv6 address 2607:5300:60:9389:15:2:a:1000
 At home for test zones DNS reverse IPv6 "`c.f.ip6.arpa`" (ULA) and "`c.e.f.ip6.arpa`" (SLA) ; Parent Zone Delegation to Child-zones.. 
 
 ```
-⛔🔜 root@hst-fr:~ # host dns.fr.◕‿◕.st
+⛔🔜 root@hst-fr:~ # host dns.🇫🇷.◕‿◕.st
 dns.xn--j77hya.xn--hwgz2tba.st has address 109.210.49.186
 dns.xn--j77hya.xn--hwgz2tba.st has IPv6 address 2a01:cb1d:6aa:b400:1ab3::1
 ```
