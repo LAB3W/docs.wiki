@@ -96,6 +96,13 @@ Mon script program "`.liq`" qui lit mes fichiers "mp3" de Reggae et qui les enco
 
 ```bash
 ⛔🔜 root@srv-fr.h1.media:~ # su - streaming
+
+⛔🔜 streaming@srv-fr.h1.media:~ # liquidsoap --version
+Liquidsoap 2.4.2+dev
+Copyright (c) 2003-2026 Savonet team
+Liquidsoap is open-source software, released under GNU General Public License.
+See <http://liquidsoap.info> for more information.
+
 ⛔🔜 streaming@srv-fr.h1.media:~ # cat radio-reggae.liq
 #!/usr/bin/liquidsoap
 
@@ -104,7 +111,6 @@ set("log.stdout",true)
 set("log.level",3)
 
 set("log.file.path","/var/log/liquidsoap/liquidsoap.log")
-set("log.stdout",true)
 
 set("send_icy_metadata", true)
 #set("harbor.icy",true)
@@ -184,7 +190,6 @@ def add_replaygain(m) =
     []
   end
 end
-
 
 # ----- Script --------------------------------------------------------------------------------
 
@@ -270,7 +275,13 @@ output.icecast(
   mount="reggae",s)
 
 # -------------------------------------------------------------------------------------
+```
+
+Start Web Radio 👍 
+
+```
 ⛔🔜 streaming@srv-fr.h1.media:~ # liquidsoap radio-reggae.liq
+[...]
 ```
 
 Vous devez avoir vos 2 points "**/reggae**" "**/reggae.ogg**" montés sur IceCast et votre web radio fonctionnelle.
