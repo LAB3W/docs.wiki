@@ -61,7 +61,7 @@ Interrupted/Intervention until XX/XX/2026 : Dedicated [Linux Debian](https://www
 
 ### Services
 
-#### My ZW3B's LAB3W :-: The Domain Names Service
+#### My ZW3B's LAB3W :-: The Domain Names Services
 
 My DNS server IPs with DNS64 : 
 ```
