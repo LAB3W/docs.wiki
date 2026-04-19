@@ -21,7 +21,7 @@ Soundtracks Electro, Deep House, Groove, SoulFull, Funky, Reggae
 
 ---
 
-I made a playlist : [https://zw3b.tv/pub/📻.◕‿◕.st.pls](https://zw3b.tv/pub/%F0%9F%93%BB.%E2%97%95%E2%80%BF%E2%97%95.st.pls) de mes web radios..
+I made a playlist : [https://zw3b.tv/pub/📻.◕‿◕.st.pls](https://zw3b.tv/pub/%F0%9F%93%BB.%E2%97%95%E2%80%BF%E2%97%95.st.pls) of my web radios..
 
 ![Capture d'écran 2026-04-18 225329 radio.◕‿◕.st - Winamp](https://zw3b.tv/pub/screens/Capture%20d'%c3%a9cran%202026-04-18%20225329%20radio.%e2%97%95%e2%80%bf%e2%97%95.st%20-%20Winamp.png)
 
