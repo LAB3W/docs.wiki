@@ -88,11 +88,11 @@ Go to http://localhost:8000 or to your server's address.
  * Liquidsoap / [Docs](https://www.liquidsoap.info/doc-dev/)
 
 > [!NOTE]
-> Pour pouvoir utiliser "`jingle = single("say: My Radio !")`" dans un script "`.liq`"
+> To be able to use "`jingle = single("say: My Radio !")`" in a "`.liq`" script :
 > 
-> - Installer la librairie **Text-to-Speech** `pico2wave` "`libttspico-utils`".
+> - Install the **Text-to-Speech** `pico2wave` library "`libttspico-utils`".
 
-Mon script program "`.liq`" qui lit mes fichiers "mp3" de Reggae et qui les encodent - À améliorer 👍 
+My script program "`.liq`" reads and encodes my Reggae "mp3" files - Needs improvement 👍
 
 ```bash
 ⛔🔜 root@srv-fr.h1.media:~ # su - streaming
