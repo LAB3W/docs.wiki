@@ -54,6 +54,13 @@ Interrupted/Intervention until XX/XX/2026 : Dedicated [Linux Debian](https://www
 Internet Protocol securised 🦢 [strongswan](https://github.com/strongswan) / [Discussions](https://github.com/strongswan/strongswan/discussions) / [🔑 How to configure strongSwan v6 Post-Quantum Cryptography NIST compliant](https://github.com/strongswan/strongswan/discussions/2731)
 #2731
 
+#### My 2026 Personnal Security 
+
+* [Protection / Security Hard-Drive and Authentification Yubikey](https://github.com/LAB3W/docs/wiki/My-2026-Personnal-Security)
+* [My LFS Linux From Scratch - Version 13.0-systemd](https://github.com/LAB3W/docs/wiki/My-Linux-From-Scratch) 😉
+
+### Services
+
 #### My ZW3B's LAB3W : The Web Mail
 
 * [ZW3B.COM :-: The Web Mail](https://webmail.zw3b.com) / [Zimbra](https://www.zimbra.com) + [RSpamd](https://rspamd.com/)
@@ -62,13 +69,6 @@ DMARC (Domain-based Message Authentication, Reporting and Conformance) prevents 
 
 [¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Servers](https://howto.zw3b.fr/linux/serveurs/), [🇫🇷 How to enable DNS Records DMARC - DKIM SPF?](https://howto.zw3b.fr/linux/serveurs/comment-avoir-dns-records-dmarc-enabled-dkim-spf)
 > How to fix DMARC quarantine reject policy not enabled ? Configuration des enregistrements DMARC : DNS Record found, DMARC Record found et DMARC Quarantine/Reject policy enabled
-
-#### My 2026 Personnal Security 
-
-* [Protection / Security Hard-Drive and Authentification Yubikey](https://github.com/LAB3W/docs/wiki/My-2026-Personnal-Security)
-* [My LFS Linux From Scratch - Version 13.0-systemd](https://github.com/LAB3W/docs/wiki/My-Linux-From-Scratch) 😉
-
-### Services
 
 #### My ZW3B's LAB3W :-: The Domain Names Services
 
