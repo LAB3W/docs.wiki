@@ -64,7 +64,9 @@ Interrupted/Intervention until XX/XX/2026 : Dedicated [Linux Debian](https://www
 * [A nearly unhackable 'quantum internet' is being built in New York](https://www.newscientist.com/article/2368353-an-unhackable-quantum-internet-is-being-built-in-new-york-city/)
 * [An Unprecedented 100 km – Researchers Set New Distance Record With Quantum Keys](https://scitechdaily.com/an-unprecedented-100-km-researchers-set-new-distance-record-with-quantum-keys/)
 
-By the way, we, in The World want to catch the Moon and make it shine, illuminate it. [#Moonlight](https://en.wikipedia.org/wiki/Moonlight_Initiative) #GPS #SafeSpaceLanding 🚩
+By the way, we, in The World want to catch the Moon and make it shine, illuminate it. 
+
+Moonlight GPS SafeSpaceLanding 🚩
 
 ---
 
