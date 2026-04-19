@@ -81,11 +81,11 @@ Install and configure "`icecast2`" and "`liquidsoap`"
 
 [¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Servers](https://howto.zw3b.fr/linux/serveurs/), [🇫🇷 Icecast VLC Streaming audio video and LiquidSOAP Savonet](https://howto.zw3b.fr/linux/serveurs/icecast-vlc-streaming-audio-video-liquidsoap-savonet).
 
-#### IceCast2
+#### IceCast2 server
 
 Go to http://localhost:8000 or to your server's address.
 
-#### LiquidSoap
+#### LiquidSoap language, shell
 
  * [LiquidSoap](https://www.liquidsoap.info/) / [Docs](https://www.liquidsoap.info/doc-dev/)
 
