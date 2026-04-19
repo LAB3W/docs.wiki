@@ -81,7 +81,9 @@ Installer et configurer "icecast2" et "liquidsoap"
 
  * Liquidsoap / [Docs](https://www.liquidsoap.info/doc-dev/)
 
-Pour pouvoir utiliser "`jingle = single("say: My Radio !")`" ; il faut installer la librairie Text-to-Speech pico2wave "`libttspico-utils`".
+Pour pouvoir utiliser "`jingle = single("say: My Radio !")`"
+
+- Installer la librairie Text-to-Speech pico2wave "`libttspico-utils`".
 
 😉
 
