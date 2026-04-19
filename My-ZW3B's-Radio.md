@@ -4,6 +4,10 @@ J'ai donc mis en place un web Service chez moi avec une configuration DNS qui se
 
 Un serveur "[Icecast2](https://icecast.org/)" pour récupérer des flux streaming et les diffuser sur Internet (par le(s) protocole HTTP(s)) - et - en utilisant le langage.liq "[LiquidSoap](https://www.liquidsoap.info/)" pour la gestion des flux audio et video.
 
+> _Icecast Server_ est un logiciel libre (sous licence GPL) de type serveur de diffusion de flux (streaming), audio et vidéo.
+
+> _Liquidsoap_ est un outil puissant permettant de créer des générateurs de flux audio et vidéo complexes, généralement destinés aux radios internet et aux webtv.
+
 - My ZW3B's LAB3W : The Web Radio (at home) : [https://📻.🇫🇷.◕‿◕.st](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/) (en France chez moi).
 
 Le son du bureau est ici ;-)
