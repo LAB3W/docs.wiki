@@ -61,6 +61,22 @@ Interrupted/Intervention until XX/XX/2026 : Dedicated [Linux Debian](https://www
 
 ### Services
 
+#### My ZW3B's LAB3W :-: The Domain Name Service
+
+Les IPs de mes serveurs DNS : 
+```
+⛔🔜 root@hst-fr:~ # host dns.ipv10.net
+dns.ipv10.net has address 135.125.133.51
+dns.ipv10.net has address 158.69.126.137
+dns.ipv10.net has IPv6 address 2001:41d0:701:1100::6530
+dns.ipv10.net has IPv6 address 2607:5300:60:9389:15:1:a:1000
+dns.ipv10.net has IPv6 address 2607:5300:60:9389:15:2:a:1000
+```
+
+[¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Servers](https://howto.zw3b.fr/linux/serveurs/) [🇫🇷 BIND9 Masters and Slaves Configuration](https://howto.zw3b.fr/linux/serveurs/configuration-bind9-master-and-slaves)
+
+How to configure the DNS (Domain Name Services) server for domain name BIND9 (Berkeley InterNet Domain) / NAMED with its secondary DNS(s) via TSIG (Transaction SIGnature) - Updated by nsupdate..
+
 #### My ZW3B's LAB3W :-: The Web Radio
 
 * [My ZW3B's Radio : IceCast2 / LiquidSoap](https://github.com/LAB3W/docs/wiki/My-ZW3B's-Radio)
