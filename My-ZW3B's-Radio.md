@@ -1,8 +1,8 @@
 Le streaming c'est bien pour tester si la connexion est stable - çà envoi "peu" de paquets et en continu.
 
-Exemple un serveur "[Icecast2](https://icecast.org/)" pour récupérer des flux streaming et les diffuser sur Internet (par le(s) protocole HTTP(s)) - et - en utilisant le langage.liq "[LiquidSoap](https://www.liquidsoap.info/)" pour la gestion des flux audio et video.
+J'ai donc mis en place un web Service chez moi avec une configuration DNS qui se tient (Certificats TLS/SSL).
 
-J'ai donc mis en place ce web Service chez moi avec une configuration DNS qui se tient (Certificats TLS/SSL).
+Un serveur "[Icecast2](https://icecast.org/)" pour récupérer des flux streaming et les diffuser sur Internet (par le(s) protocole HTTP(s)) - et - en utilisant le langage.liq "[LiquidSoap](https://www.liquidsoap.info/)" pour la gestion des flux audio et video.
 
 - My ZW3B's LAB3W : The Web Radio (at home) : [https://📻.🇫🇷.◕‿◕.st](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/) (en France chez moi).
 
