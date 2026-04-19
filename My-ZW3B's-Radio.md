@@ -2,7 +2,7 @@ Streaming is good for testing if the connection is stable - it sends "few" packe
 
 So I set up a web service at home with a solid DNS configuration (TLS/SSL certificates).
 
-An "[Icecast2](https://icecast.org/)" server to retrieve streaming feeds and broadcast them on the Internet (via the HTTP(s) protocol) - and - using the .liq language "[LiquidSoap](https://www.liquidsoap.info/)" for managing audio and video streams.
+An "[Icecast2](https://icecast.org/)" server to retrieve streaming feeds and broadcast them on the Internet (via the HTTP(s) protocol) - and - using the "`.liq`" language "[LiquidSoap](https://www.liquidsoap.info/)" for managing audio and video streams.
 
 > _Icecast Server_ is a free software (under GPL license) of the type server for streaming audio and video.
 
