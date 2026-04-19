@@ -79,11 +79,190 @@ media.🇫🇷.◕‿◕.st ; (alias AAAA ; A for identificate IPs)
 
 Installer et configurer "icecast2" et "liquidsoap"
 
+#### IceCast2
+
+Rendez-vous à l'adresse http://localhost:8000 ou sur l'adresse de votre serveur :
+
+#### LiquidSoap
+
  * Liquidsoap / [Docs](https://www.liquidsoap.info/doc-dev/)
 
-Pour pouvoir utiliser "`jingle = single("say: My Radio !")`" dans un script "`.liq`"
+> [!NOTE]
+> Pour pouvoir utiliser "`jingle = single("say: My Radio !")`" dans un script "`.liq`"
+> 
+> - Installer la librairie Text-to-Speech pico2wave "`libttspico-utils`".
 
-- Installer la librairie Text-to-Speech pico2wave "`libttspico-utils`".
+Mon script program "`.liq`" qui lit mes fichiers "mp3" de Reggae et qui les encodent - À améliorer 👍 
+
+```
+⛔🔜 root@srv-fr.h1.media:~ # su - streaming
+⛔🔜 streaming@srv-fr.h1.media:~ # cat radio-reggae.liq
+#!/usr/bin/liquidsoap
+
+set("log.file",false)
+set("log.stdout",true)
+set("log.level",3)
+
+set("log.file.path","/var/log/liquidsoap/liquidsoap.log")
+set("log.stdout",true)
+
+set("send_icy_metadata", true)
+#set("harbor.icy",true)
+
+##############--------- functions -------------------------------------------------------------
+# This function turns a fallible
+# source into an infallible source
+# by playing a static single when
+# the original song is not available
+def my_safe(s) =
+  # We assume that festival is installed and
+  # functional in liquidsoap
+  security = single("say:Hello, this is radio FOO! We are currently having some technical difficulties but we'll be back soon so stay tuned!")
+
+  # We return a fallback where the original
+  # source has priority over the security
+  # single. We set track_sensitive to false
+  # to return immediately to the original source
+  # when it becomes available again.
+  fallback(track_sensitive=false,[s,security])
+end
+
+# This function is called when
+# a new metadata block is passed in
+# the stream.
+def apply_metadata(m) =
+  title = m["title"]
+  artist = m["artist"]
+  print("Now playing: #{title} by #{artist}")
+end
+
+# Our custom request function
+def get_request() =
+  # Get the URI
+  uri = list.hd(default="",get_process_lines("cat /tmp/request"))
+  # Create a request
+  [request.create(uri)]
+end
+
+# This function updates the title metadata with
+# the content of "/tmp/metadata"
+def update_title(m) =
+  # The title metadata
+  title = m["title"]
+  # Our addition
+   content = list.hd(get_process_lines("cat /home/streaming/metadata.reggae.title"))
+  # If title is empty
+  if title == "" then
+    [("title", content)]
+  # Otherwise
+  else
+    [("title","#{title} on #{content}")]
+  end
+end
+
+# This function takes a metadata,
+# check if it is of type "file"
+# and add the replay_gain metadata in
+# this case
+def add_replaygain(m) =
+  # Get the type
+  type = m["type"]
+  # The replaygain script is located there
+  script = "#{configure.libdir}/extract-replaygain"
+  # The filename is contained in this value
+  filename = m["filename"]
+
+  # If type = "song", proceed:
+  if type == "song" then
+    info = list.hd(get_process_lines("#{script} #{filename}"))
+    [("replay_gain",info)]
+  # Otherwise add nothing
+  else
+    []
+  end
+end
+
+
+# --------------------------------------------------------------------------------
+
+security = single("say:Hello, this is radio FOO! We are currently having some technical difficulties but we'll be back soon so stay tuned!")
+
+jingle_radio = amplify(1.0, single("say: The Web Radio!"))
+
+src_reggae = mksafe(playlist("/var/pro/share/music/reggae/"))
+
+list = src_reggae 
+
+src = normalize(list)
+
+src = rotate(weights=[3,1], [src, jingle_radio])
+#src = request.dynamic.list(id="s",get_request)
+
+s = fallback([request.queue(), src])
+
+s = fallback(track_sensitive=true, [s, security])
+
+s = amplify(override="replay_gain",1., s)
+
+s = map_metadata(update_title, s)
+
+s = normalize(s)
+
+timed_hours = switch (
+#track_sensitive = true,
+[
+#  ({  00h59m55s }, amplify(5., override="replay_gain", single("say: une heure!")) ),
+#  ({  01h59m55s }, amplify(5., override="replay_gain", single("say: deux heure!")) ),
+#  ({  02h59m55s }, amplify(5., override="replay_gain", single("say: trois heure!")) ),
+  ({  03h59m55s }, amplify(5., override="replay_gain", single("say: quatre heure! on the web radio !")) ),
+#  ({  04h59m55s }, amplify(5., override="replay_gain", single("say: cinq heure!")) ),
+#  ({  05h59m55s }, amplify(5., override="replay_gain", single("say: six heure!")) ),
+#  ({  06h59m55s }, amplify(5., override="replay_gain", single("say: sept heure!")) ),
+  ({  07h59m55s }, amplify(5., override="replay_gain", single("say: huigt heure! on the web radio !")) ),
+#  ({  08h59m55s }, amplify(5., override="replay_gain", single("say: neuf heure!")) ),
+#  ({  09h59m55s }, amplify(5., override="replay_gain", single("say: dix heure!")) ),
+#  ({  10h59m55s }, amplify(5., override="replay_gain", single("say: onze heure!")) ),
+  ({  11h59m55s }, amplify(5., override="replay_gain", single("say: midi! on the web radio !")) ),
+#  ({  12h59m55s }, amplify(5., override="replay_gain", single("say: treize heure!")) ),
+#  ({  13h59m55s }, amplify(5., override="replay_gain", single("say: quatorze heure!")) ),
+#  ({  14h59m55s }, amplify(5., override="replay_gain", single("say: quinze heure!")) ),
+  ({  15h59m55s }, amplify(5., override="replay_gain", single("say: quatre heure! on the web radio !")) ),
+#  ({  16h59m55s }, amplify(5., override="replay_gain", single("say: dix sept heure!")) ),
+#  ({  17h59m55s }, amplify(5., override="replay_gain", single("say: dix huigt heure!")) ),
+#  ({  18h59m55s }, amplify(5., override="replay_gain", single("say: dix neuf heure!")) ),
+  ({  19h59m55s }, amplify(5., override="replay_gain", single("say: vingt heure! on the web radio !")) ),
+#  ({  20h59m55s }, amplify(5., override="replay_gain", single("say: vingt et une heure!")) ),
+#  ({  21h59m55s }, amplify(5., override="replay_gain", single("say: vingt deux heure!")) ),
+#  ({  22h59m55s }, amplify(5., override="replay_gain", single("say: vingt trois heure!")) ),
+  ({  23h59m55s }, amplify(5., override="replay_gain", single("say: minuit! sur the web radio !")) )
+])
+
+s = add([s, timed_hours])
+
+#---------------------------------------------------------------------------------------------
+
+s = my_safe(s)
+
+s = skip_blank(max_blank=3.,s)
+#s = skip_blank(id="blanc", threshold=-35., max_blank=5., min_noise=0., track_sensitive=true, s)
+
+#---------------------------------------------------------------------------------------------
+# outputs(s)
+
+output.icecast(
+  %vorbis,
+  host = "media.xn--j77hya.xn--hwgz2tba.st", port = 8000, password = "",
+  name = "ZW3B's Radio : The Web Radio - Reggae", description = "ZW3B's LAB3W : The Web Laroratory", genre = "Soundtracks Reggae", url = "https://📻.🇫🇷.◕‿◕.st",
+  mount="reggae.ogg",s)
+
+output.icecast(
+  %mp3(bitrate=128),
+  host = "media.xn--j77hya.xn--hwgz2tba.st", port = 8000, password = "",
+  name = "ZW3B's Radio : The Web Radio - Reggae", description = "ZW3B's LAB3W : The Web Laroratory", genre = "Soundtracks Reggae", url = "https://📻.🇫🇷.◕‿◕.st",
+  mount="reggae",s)
+
+⛔🔜 streaming@srv-fr.h1.media:~ # liquidsoap radio-reggae.liq
+```
 
 😉
 
