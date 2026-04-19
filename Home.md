@@ -63,7 +63,7 @@ Interrupted/Intervention until XX/XX/2026 : Dedicated [Linux Debian](https://www
 
 #### My ZW3B's LAB3W :-: The Domain Names Service
 
-My DNS server IPs : 
+My DNS server IPs with DNS64 : 
 ```
 ⛔🔜 root@hst-fr:~ # host dns.ipv10.net
 dns.ipv10.net has address 135.125.133.51
