@@ -51,6 +51,23 @@ Interrupted/Intervention until XX/XX/2026 : Dedicated [Linux Debian](https://www
 
 ## Documentations 
 
+----
+
+> For the Fun : When will this [RFC 9583 - Application Scenarios for the Quantum Internet](https://www.rfc-editor.org/rfc/rfc9583.html)  (Published: June 2024)
+> Prepare and Measure : A set of Quantum Internet scenarios where quantum nodes only support simple quantum functionalities (i.e., prepare qubits and measure qubits). For example, [BB84](https://www.rfc-editor.org/rfc/rfc9583.html#BB84) is a prepare-and-measure quantum key distribution protocol
+> [Zhang2018](https://www.rfc-editor.org/rfc/rfc9583.html#Zhang2018) : Large scale quantum key distribution : challenges and solutions [Invited] Optics Express, DOI 10.1364/OE.26.024260, August 2018
+
+🌈 [Quantum Key Distribution (QKD)](https://en.wikipedia.org/wiki/Quantum_key_distribution) - SPD_A photon counter from [AUREA](https://www.aureatechnology.com/) Technology. 
+
+> Researchers have developed the first operating system for quantum networks. Called [QNodeOS](https://thequantuminsider.com/2025/03/12/quantum-internet-alliance-announces-qnodeos-the-first-operating-system-for-quantum-networks/), it aims to simplify the development of applications on this type of network that interconnects quantum computers. SOURCE : [QuTech](https://qutech.nl/).
+
+* [A nearly unhackable 'quantum internet' is being built in New York](https://www.newscientist.com/article/2368353-an-unhackable-quantum-internet-is-being-built-in-new-york-city/)
+* [An Unprecedented 100 km – Researchers Set New Distance Record With Quantum Keys](https://scitechdaily.com/an-unprecedented-100-km-researchers-set-new-distance-record-with-quantum-keys/)
+
+By the way, we, in The World want to catch the Moon and make it shine, illuminate it. [#Moonlight](https://en.wikipedia.org/wiki/Moonlight_Initiative) #GPS #SafeSpaceLanding 🚩
+
+---
+
 ### Networks
 
 [¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Network](https://howto.zw3b.fr/linux/reseaux/), [🇫🇷 Configure a Linux workstation and/or router for internet browsing](https://howto.zw3b.fr/linux/reseaux/configurer-un-poste-linux-pour-naviguer-sur-internet) ([Translate Page](https://howto-zw3b-fr.translate.goog/linux/reseaux/configurer-un-poste-linux-pour-naviguer-sur-internet?t=dark&_x_tr_sl=fr&_x_tr_tl=en&_x_tr_hl=auto)).
