@@ -301,3 +301,7 @@ Infos :
 ![Screenshot 2026-04-19 at 03-17-03 Certificat pour radio.fr.◕‿◕.st](https://zw3b.tv/pub/screens/Screenshot%202026-04-19%20at%2003-17-03%20Certificat%20pour%20radio.fr.%e2%97%95%e2%80%bf%e2%97%95.st.png)
 
 ![Capture d'écran 2026-04-19 032732 radio.fr.◕‿◕.st](https://zw3b.tv/pub/screens/Capture%20d'%c3%a9cran%202026-04-19%20032732%20radio.fr.%e2%97%95%e2%80%bf%e2%97%95.st.png)
+
+---
+
+2026 © ZW3B’s LAB3W : The Web’s Laboratory ; Engineering of the Internet
