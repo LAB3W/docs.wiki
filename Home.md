@@ -51,7 +51,7 @@ Interrupted/Intervention until XX/XX/2026 : Dedicated [Linux Debian](https://www
 
 ### Security
 
-[strongswan](https://github.com/strongswan) / [Discussions](https://github.com/strongswan/strongswan/discussions) / [🔑 How to configure strongSwan v6 Post-Quantum Cryptography NIST compliant](https://github.com/strongswan/strongswan/discussions/2731)
+🦢 [strongswan](https://github.com/strongswan) / [Discussions](https://github.com/strongswan/strongswan/discussions) / [🔑 How to configure strongSwan v6 Post-Quantum Cryptography NIST compliant](https://github.com/strongswan/strongswan/discussions/2731)
 #2731
 
 #### My 2026 Personnal Security 
