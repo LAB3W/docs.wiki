@@ -33,7 +33,7 @@ I'm going to look into adding the scripts/pages from the GitHub projects to the 
 
 * [SRV.🇨🇦.◕‿◕.ST](https://srv.xn--e77hd.xn--hwgz2tba.st/) 9389::1/64
 Dedicated [Linux Debian](https://www.debian.org/) [Proxmox VM Server](https://www.proxmox.com/) with connection [ASN 16276](https://www.peeringdb.com/asn/16276) [OVHCloud](https://www.ovhcloud.com/) in Montreal (CA), Canada (UTC-4) for Load-balancing Virtual Machine Services.
-* [SRV.🇫🇷.◕‿◕.ST](https://srv.xn--j77hya.xn--hwgz2tba.st/) 4A00:1AB3::1/70
+* [SRV.🇫🇷.◕‿◕.ST](https://srv.xn--j77hya.xn--hwgz2tba.st/) 1AB3::1/70
 Interrupted/Intervention until XX/XX/2026 : Dedicated [Linux Debian](https://www.debian.org/) [Proxmox VM Server](https://www.proxmox.com/) with connection [ASN 3215](https://www.peeringdb.com/asn/3215) [Orange S.A.](https://wholesale.orange.com/france/fr/) in Valdeblore (FR), France (UTC+1) for Load-balancing Virtual Machine Services.
 * [HST.🇫🇷.◕‿◕.ST](https://hst.xn--j77hya.xn--hwgz2tba.st/) 1/128
 [Linux Debian](https://www.debian.org/) [Hostinger](https://www.hostinger.com/) KVM for connection testing [ASN 47583](https://www.peeringdb.com/asn/47583) in Paris (FR), France (UTC+1).
