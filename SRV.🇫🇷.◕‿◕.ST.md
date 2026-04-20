@@ -1,6 +1,6 @@
 Pour repartir sur le sujet ; l'IPv6 et les services informatique.
 
-J'ai une machine sur mon réseau local ; la suivante : 
+J'ai une machine sur mon réseau local ; l'adresse [IPv6 GUA](https://datatracker.ietf.org/doc/html/rfc3587) (Global Unicast Address) est la suivante : 
 
 [SRV.🇫🇷.◕‿◕.ST](https://srv.xn--j77hya.xn--hwgz2tba.st/) / [infos](https://srv.xn--j77hya.xn--hwgz2tba.st/infos/) /
 
@@ -24,6 +24,8 @@ En sachant que mon routeur internet personnel ; un Linux est aussi dans le même
 ```
 
 Selon les Recommandations des RFC sur le sujet quels services "réseaux" et aux quels endroits installeriez-vous tel ou tel services ?
+
+[IANA](https://www.iana.org) / [IPv6 Address Space](https://www.iana.org/assignments/ipv6-address-space/ipv6-address-space.xhtml) (Last Updated 2025-10-23), [IPv6 Global Unicast Address Space](https://www.iana.org/assignments/ipv6-unicast-address-assignments/ipv6-unicast-address-assignments.xhtml) (Last Updated 2025-10-10), [Internet Control Message Protocol version 6 (ICMPv6) Parameters](https://www.iana.org/assignments/icmpv6-parameters/icmpv6-parameters.xhtml) (Last Updated 2026-04-17).
 
 J'ai installé 3 VMs (Virtual Machines), un Windows Serveur 2007 (qui plante ^^) et 2 Linux pour répartir des services tels que des backends web et autres..
 
