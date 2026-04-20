@@ -59,7 +59,7 @@ J'ai installé 3 VMs (Virtuelle Machines), un Windows Serveur 2007 (qui plante ^
 >
 > - What network devices do you commonly use ?
 >
-> - How would you set up your network, and what tools (services) do you use or would you like to have "portable/disponibility" ?
+> - How would you set up your network, and what tools (services) do you use or would you like to have "proximity/disponibility" ?
 > 
 > - Are you doing this for work, for pleasure, or for the future (finding a job) ?
 > 
