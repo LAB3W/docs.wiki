@@ -88,6 +88,8 @@ Déjà, il me faut de la musique à la maison disponible rapidement.
   * [https://📻.🇫🇷.◕‿◕.st/listen](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/listen.ogg)
   * [https://📻.🇫🇷.◕‿◕.st/reggae](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/reggae.ogg)
 
+Pour interagir depuis mon poste Windows sur les radios "ambiante", j'utilise Winamp ou Mixxx pour activer le direct ; mais je n'ai pas essayer sur la version LiquidSoao 2.4.
+
 @+
 
 Romain.
