@@ -25,9 +25,9 @@ En sachant que mon routeur internet personnel ; un Linux est aussi dans le même
 
 Selon les Recommandations des RFC sur le sujet quels services "réseaux" et aux quels endroits installeriez-vous tel ou tel services ?
 
----
-
 J'ai installé 3 VMs (Virtual Machines), un Windows Serveur 2007 (qui plante ^^) et 2 Linux pour répartir des services tels que des backends web et autres..
+
+---
 
 Pour faire simple comme question : 
 
