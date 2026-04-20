@@ -8,7 +8,7 @@ J'ai une machine sur mon réseau local ; la suivante :
 XX:1AB3::1/70"
 ```
 
-Dedicated Linux Debian Proxmox Load-balancing Virtual Machine Services.
+A Dedicated Linux Debian Proxmox Load-balancing Virtual Machine Services.
 
 Elle se trouve dans le réseau "`XX:1800::/70`" suivant : 
 
@@ -27,7 +27,7 @@ Selon les Recommandations des RFC sur le sujet quels services "réseaux" et aux 
 
 ---
 
-J'ai installé 3 VMS, un Windows Serveur 2007 (qui plante ^^) et 2 autres pour load-balancer des services tels que des backends web et autres..
+J'ai installé 3 VMs (Virtual Machines), un Windows Serveur 2007 (qui plante ^^) et 2 Linux pour répartir des services tels que des backends web et autres..
 
 Pour faire simple comme question : 
 
