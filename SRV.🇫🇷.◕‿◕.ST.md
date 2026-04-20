@@ -39,6 +39,8 @@ J'ai installé 3 VMs (Virtuelle Machines), un Windows Serveur 2007 (qui plante ^
 
 > [!NOTE]
 > Pour faire simple comme question : 
+>
+> - Qu'utilisez-vous comme appareil réseau couramment ?
 > 
 > - Comment feriez-vous votre réseau et quels outils (services) utilisez-vous ou souhaiteriez-vous avoir à "porter/disponibilité" ? 
 > 
@@ -54,6 +56,8 @@ J'ai installé 3 VMs (Virtuelle Machines), un Windows Serveur 2007 (qui plante ^
 
 > [!NOTE]
 > To put it simply :
+>
+> - What network devices do you commonly use ?
 >
 > - How would you set up your network, and what tools (services) do you use or would you like to have "portable/disponibility" ?
 > 
