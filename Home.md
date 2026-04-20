@@ -141,6 +141,13 @@ dns.xn--j77hya.xn--hwgz2tba.st has IPv6 address 2a01:cb1d:6aa:b400:1ab3::1
   * [https://📻.🇫🇷.◕‿◕.st/listen](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/listen.ogg)
   * [https://📻.🇫🇷.◕‿◕.st/reggae](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/reggae.ogg)
 
+---
+
+### Pages 
+
+#### [SRV.🇫🇷.◕‿◕.ST](https://github.com/LAB3W/docs/wiki/SRV.%F0%9F%87%AB%F0%9F%87%B7.%E2%97%95%E2%80%BF%E2%97%95.ST)
+
+> Pour repartir sur le sujet ; l'IPv6 et les services informatique.
 
 ---
 
