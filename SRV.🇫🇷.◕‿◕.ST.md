@@ -35,7 +35,7 @@ Pour faire simple comme question :
 
 - Faites-vous çà pour votre travail, votre plaisir ou pour l'Avenir (trouver un job) ?
 
-- Souhaiteriez-vous avoir un Humanoïde ; avez vous déjà un robot sur votre réseau piloter par votre voix, par votre ordinateur, utilisez-vous la domotique (gestion électricité / informatique) ? Pour quelles raisons et est-ce bénéfice pour votre vie ? 
+- Souhaiteriez-vous avoir un drone ou un Humanoïde ; avez vous déjà un robot sur votre réseau piloter par votre voix, par votre ordinateur, utilisez-vous la domotique (gestion électricité / informatique) ? Pour quelles raisons et est-ce bénéfice pour votre vie ? 
 
 - Allez-vous toujours au Cinéma, au Théâtre, en Vacances, faites vous des pique-nique, emmèneriez-vous votre Humanoïde, souhaiteriez-vous qu'il conduise votre voiture, qu'il ou elle amène vos enfants à l'école ?
 
