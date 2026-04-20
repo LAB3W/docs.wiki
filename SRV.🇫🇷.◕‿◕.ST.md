@@ -2,7 +2,7 @@ Pour repartir sur le sujet ; l'IPv6 et les services informatique.
 
 J'ai une machine sur mon réseau local ; la suivante : 
 
-[SRV.🇫🇷.◕‿◕.ST](https://srv.xn--j77hya.xn--hwgz2tba.st/)
+[SRV.🇫🇷.◕‿◕.ST](https://srv.xn--j77hya.xn--hwgz2tba.st/) / [infos](https://srv.xn--j77hya.xn--hwgz2tba.st/infos/) /
 
 ```
 XX:1AB3::1/70"
