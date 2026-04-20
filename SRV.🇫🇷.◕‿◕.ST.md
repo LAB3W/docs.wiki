@@ -28,7 +28,7 @@ En sachant que mon routeur internet personnel ; un Linux est aussi dans le même
 ```
 
 Selon les Recommandations des RFC sur le sujet quels services "réseaux" et aux quels endroits installeriez-vous tel ou tel services ?
-> According to the RFC Recommendations on the subject, which "network" services and in which locations would you install the services an one place, rather than another? ?
+> According to the RFC Recommendations on the subject, which "network" services and in which locations would you install the services an one place, rather than another ?
 
 
 A une place ; plutot qu'à une autre  ?
