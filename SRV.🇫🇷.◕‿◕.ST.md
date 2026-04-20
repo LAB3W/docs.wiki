@@ -88,8 +88,8 @@ Déjà, il me faut de la musique à la maison disponible rapidement.
   * [https://📻.🇫🇷.◕‿◕.st/listen](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/listen.ogg)
   * [https://📻.🇫🇷.◕‿◕.st/reggae](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/reggae.ogg)
 
-Pour interagir depuis mon poste Windows sur les radios "ambiante", j'utilise Winamp ou Mixxx pour activer le direct ; mais je n'ai pas essayer sur la version LiquidSoap 2.4 de configurer les entrées et les authorizations d'utilsateurs.
-> To interact from my Windows machine with "ambient" radios, I use Winamp or Mixxx to activate live; but I have not tried on LiquidSoap version 2.4 to configure the inputs and user authorizations.
+Pour interagir depuis mon poste Windows sur les radios "ambiante", j'utilise Winamp ou Mixxx pour activer le direct, changer la musique quand je suis là  ; mais je n'ai pas essayer sur la version LiquidSoap 2.4 de configurer les entrées et les authorizations d'utilsateurs.
+> To interact from my Windows machine with "ambient" radios, I use Winamp or Mixxx to activate live, change the music when I am there ; but I have not tried on LiquidSoap version 2.4 to configure the inputs and user authorizations.
 
 @+
 
