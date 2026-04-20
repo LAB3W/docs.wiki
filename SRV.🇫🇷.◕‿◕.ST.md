@@ -76,6 +76,20 @@ J'ai installé 3 VMs (Virtuelle Machines), un Windows Serveur 2007 (qui plante ^
 Je détaille bientôt ; À plus.
 > I'll give you more details soon ; see you later.
 
+Déjà, il me faut de la musique à la maison disponible rapidement.
+> First, I need music at home that's readily available.
+
+#### My ZW3B's LAB3W :-: The Web Radio
+
+* [My ZW3B's Radio : IceCast2 / LiquidSoap](https://github.com/LAB3W/docs/wiki/My-ZW3B's-Radio)
+* [🎶](https://zw3b.tv/pub/%F0%9F%93%BB.%E2%97%95%E2%80%BF%E2%97%95.st.pls) Soundtracks Electro, Deep House, Groove, SoulFull, Funky, Reggae music.
+
+  * [https://flows.zw3b.fr/radio](https://flows.zw3b.fr/radio) → ~~[https://📻.🇨🇦.◕‿◕.st/radio](https://xn--xu8h.xn--e77hd.xn--hwgz2tba.st/radio)~~
+  * [https://📻.🇫🇷.◕‿◕.st/listen](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/listen.ogg)
+  * [https://📻.🇫🇷.◕‿◕.st/reggae](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/reggae.ogg)
+
+@+
+
 Romain.
 
 ---
