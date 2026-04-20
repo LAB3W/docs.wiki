@@ -2,10 +2,10 @@ Pour repartir sur le sujet ; l'IPv6 et les services informatique.
 
 J'ai une machine sur mon réseau local ; la suivante : 
 
-SRV.🇫🇷.◕‿◕.ST 
+[SRV.🇫🇷.◕‿◕.ST](https://srv.xn--j77hya.xn--hwgz2tba.st/)
 
 ```
-XX:1AB3::1/7"
+XX:1AB3::1/70"
 ```
 
 Dedicated Linux Debian Proxmox Load-balancing Virtual Machine Services.
