@@ -28,7 +28,11 @@ En sachant que mon routeur internet personnel ; un Linux est aussi dans le même
 ```
 
 Selon les Recommandations des RFC sur le sujet quels services "réseaux" et aux quels endroits installeriez-vous tel ou tel services ?
-> According to the RFC Recommendations on the subject, which "network" services and in which locations would you install which services ?
+> According to the RFC Recommendations on the subject, which "network" services and in which locations would you install the services an one place, rather than another? ?
+
+
+A une place ; plutot qu'à une autre  ?
+In a location; rather than that one?
 
 [IANA](https://www.iana.org) / [IPv6 Address Space](https://www.iana.org/assignments/ipv6-address-space/ipv6-address-space.xhtml) (Last Updated 2025-10-23), [IPv6 Global Unicast Address Space](https://www.iana.org/assignments/ipv6-unicast-address-assignments/ipv6-unicast-address-assignments.xhtml) (Last Updated 2025-10-10), [Internet Control Message Protocol version 6 (ICMPv6) Parameters](https://www.iana.org/assignments/icmpv6-parameters/icmpv6-parameters.xhtml) (Last Updated 2026-04-17).
 
