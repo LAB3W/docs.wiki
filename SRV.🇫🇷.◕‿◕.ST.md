@@ -37,7 +37,7 @@ Pour faire simple comme question :
 
 - Souhaiteriez-vous avoir un drone ou un Humanoïde ; avez vous déjà un robot sur votre réseau piloter par votre voix, par votre ordinateur, utilisez-vous la domotique (gestion électricité / informatique) ? Pour quelles raisons et est-ce bénéfice pour votre Vie ? 
 
-- Allez-vous toujours au Cinéma, au Théâtre, en Vacances, faites vous des pique-nique, emmèneriez-vous votre Humanoïde, souhaiteriez-vous qu'il conduise votre voiture, qu'il ou elle amène vos enfants à l'école ?
+- Allez-vous toujours au Cinéma, au Théâtre, en Vacances, faites vous des pique-niques, emmèneriez-vous votre Humanoïde, souhaiteriez-vous qu'il conduise votre voiture, qu'il ou elle amène vos enfants à l'école ?
 
 Je vais me lancer sur le sujet à l'écris ; vu que je ne peut pas tout faire, je vais vous l'essaie me l'expliquer, comme souvent, je partagerais ce que je peut et cherche et trouve. En demandant sur des forums spécialisés et en lisant de la documentions.
 
