@@ -290,8 +290,7 @@ You must have your 2 points "**/reggae**" "**/reggae.ogg**" mounted on IceCast a
 
 [LiquidSoap](https://www.liquidsoap.info/) / [Docs](https://www.liquidsoap.info/doc-dev/) / [Interaction with the server](https://www.liquidsoap.info/doc-dev/server.html#interaction-with-the-server)
 
-Pour interagir depuis mon poste Windows sur les radios "ambiante", j'utilise Winamp ou Mixxx pour activer le direct, changer la musique quand je suis là  ; mais je n'ai pas essayer sur la version LiquidSoap 2.4 de configurer les entrées et les authorizations d'utilsateurs.
-> To interact from my Windows machine with "ambient" radios, I use Winamp or Mixxx to activate live, change the music when I am there; but I have not tried on LiquidSoap version 2.4 to configure the inputs and user authorizations.
+To interact from my Windows machine with "ambient" radios, I use Winamp or Mixxx to activate live, change the music when I am there; but I have not tried on LiquidSoap version 2.4 to configure the inputs and user authorizations.
 
 CF : [🇫🇷 Icecast VLC Streaming audio video and LiquidSOAP Savonet](https://howto.zw3b.fr/linux/serveurs/icecast-vlc-streaming-audio-video-liquidsoap-savonet).
 
