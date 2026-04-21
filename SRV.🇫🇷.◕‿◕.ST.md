@@ -7,7 +7,7 @@ J'ai une machine sur mon réseau local ; l'adresse [IPv6 GUA](https://datatracke
 [SRV.🇫🇷.◕‿◕.ST](https://srv.xn--j77hya.xn--hwgz2tba.st/) / [infos](https://srv.xn--j77hya.xn--hwgz2tba.st/infos/) /
 
 ```
-XX:1AB3::1/70"
+XX:1AB3::1/70
 ```
 
 A Dedicated Linux Debian Proxmox Load-balancing Virtual Machine Services.
