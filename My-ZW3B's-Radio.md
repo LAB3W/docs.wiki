@@ -46,7 +46,7 @@ fr.◕‿◕.st ; (alias AAAA x A for identificate IPs)
 *.fr.◕‿◕.st ; (alias AAAA x A for identificate IPs)
 *.🇫🇷.◕‿◕.st ; (alias AAAA x A for identificate IPs)
 
-; SSL Certificat 2
+; SSL Certificat 2 - OK
 radio.fr.◕‿◕.st ; (alias AAAA x A for identificate IPs)
 📻.fr.◕‿◕.st ; (alias AAAA x A for identificate IPs)
 radio.🇫🇷.◕‿◕.st ; (alias AAAA x A for identificate IPs)
@@ -64,7 +64,7 @@ clap.fr.◕‿◕.st ; (alias AAAA x A for identificate IPs)
 clap.🇫🇷.◕‿◕.st ; (alias AAAA x A for identificate IPs)
 🎬.🇫🇷.◕‿◕.st ; (alias AAAA x A / reverse PTR IP6.ARPA for identificate Container/Docker)
 
-; SSL Certificat 5 or SSL Certificat 1
+; SSL Certificat 5 or SSL Certificat 1 - OK
 media.fr.◕‿◕.st ; (alias AAAA x A for identificate IPs)
 media.🇫🇷.◕‿◕.st ; (alias AAAA x A for identificate IPs)
 💿.fr.◕‿◕.st ; (alias AAAA x A for identificate IPs)
