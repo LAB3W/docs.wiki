@@ -72,7 +72,7 @@ Moonlight GPS SafeSpaceLanding 🚩
 
 ### Networks
 
-[¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Network](https://howto.zw3b.fr/linux/reseaux/), [🇫🇷 Configure a Linux workstation and/or router for internet browsing](https://howto.zw3b.fr/linux/reseaux/configurer-un-poste-linux-pour-naviguer-sur-internet) ([Translate Page](https://howto-zw3b-fr.translate.goog/linux/reseaux/configurer-un-poste-linux-pour-naviguer-sur-internet?t=dark&_x_tr_sl=fr&_x_tr_tl=en&_x_tr_hl=auto)).
+🌐 [¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Network](https://howto.zw3b.fr/linux/reseaux/), [🇫🇷 Configure a Linux workstation and/or router for internet browsing](https://howto.zw3b.fr/linux/reseaux/configurer-un-poste-linux-pour-naviguer-sur-internet) ([Translate Page](https://howto-zw3b-fr.translate.goog/linux/reseaux/configurer-un-poste-linux-pour-naviguer-sur-internet?t=dark&_x_tr_sl=fr&_x_tr_tl=en&_x_tr_hl=auto)).
 
 🌐 [Internet.nl](https://internet.nl) : Modern Internet Standards provide for more reliability and further growth of the Internet. Are you using them ?
 
@@ -122,8 +122,8 @@ dns.xn--j77hya.xn--hwgz2tba.st has IPv6 address 2a01:cb1d:6aa:b400:1ab3::1
 
 #### My ZW3B's LAB3W :-: The Web Mail
 
-* [ZW3B.COM :-: The Web Mail](https://webmail.zw3b.com) / [Zimbra](https://www.zimbra.com) + [RSpamd](https://rspamd.com/)
-  * [DMARC](https://www.zw3b.com/dmarc/) (Domain-based Message Authentication, Reporting and Conformance) prevents spoofing and phishing.
+- [ZW3B.COM :-: The Web Mail](https://webmail.zw3b.com) / [Zimbra](https://www.zimbra.com) + [RSpamd](https://rspamd.com/)
+  - [DMARC](https://www.zw3b.com/dmarc/) (Domain-based Message Authentication, Reporting and Conformance) prevents spoofing and phishing.
 
 🌐 [¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Servers](https://howto.zw3b.fr/linux/serveurs/), [🇫🇷 How to enable DNS Records DMARC - DKIM SPF?](https://howto.zw3b.fr/linux/serveurs/comment-avoir-dns-records-dmarc-enabled-dkim-spf) ([Translate Page](https://howto-zw3b-fr.translate.goog/linux/serveurs/linux/serveurs/comment-avoir-dns-records-dmarc-enabled-dkim-spf?t=dark&_x_tr_sl=fr&_x_tr_tl=en&_x_tr_hl=auto))
 > How to fix DMARC quarantine reject policy not enabled ? Configuration des enregistrements DMARC : DNS Record found, DMARC Record found et DMARC Quarantine/Reject policy enabled
