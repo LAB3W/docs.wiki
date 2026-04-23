@@ -224,34 +224,36 @@ s = normalize(s)
 
 #-----------------------------------
 
+# https://preply.com/fr/blog/nombres-en-francais/
 timed_hours = switch (
 #track_sensitive = true,
 [
 #  ({  00h59m55s }, amplify(5., override="replay_gain", single("say: une heure!")) ),
 #  ({  01h59m55s }, amplify(5., override="replay_gain", single("say: deux heure!")) ),
 #  ({  02h59m55s }, amplify(5., override="replay_gain", single("say: trois heure!")) ),
-  ({  03h59m55s }, amplify(5., override="replay_gain", single("say: quatre heure! on the web radio !")) ),
+  ({  03h59m55s }, amplify(5., override="replay_gain", single("say: katr heure sur the web radio !")) ),
 #  ({  04h59m55s }, amplify(5., override="replay_gain", single("say: cinq heure!")) ),
 #  ({  05h59m55s }, amplify(5., override="replay_gain", single("say: six heure!")) ),
 #  ({  06h59m55s }, amplify(5., override="replay_gain", single("say: sept heure!")) ),
-  ({  07h59m55s }, amplify(5., override="replay_gain", single("say: huigt heure! on the web radio !")) ),
+  ({  07h59m55s }, amplify(5., override="replay_gain", single("say: oo-eat heure sur the web radio !")) ),
 #  ({  08h59m55s }, amplify(5., override="replay_gain", single("say: neuf heure!")) ),
 #  ({  09h59m55s }, amplify(5., override="replay_gain", single("say: dix heure!")) ),
 #  ({  10h59m55s }, amplify(5., override="replay_gain", single("say: onze heure!")) ),
-  ({  11h59m55s }, amplify(5., override="replay_gain", single("say: midi! on the web radio !")) ),
+  ({  11h59m55s }, amplify(5., override="replay_gain", single("say: dooze heure sur the web radio !")) ),
 #  ({  12h59m55s }, amplify(5., override="replay_gain", single("say: treize heure!")) ),
 #  ({  13h59m55s }, amplify(5., override="replay_gain", single("say: quatorze heure!")) ),
 #  ({  14h59m55s }, amplify(5., override="replay_gain", single("say: quinze heure!")) ),
-  ({  15h59m55s }, amplify(5., override="replay_gain", single("say: quatre heure! on the web radio !")) ),
+  ({  15h59m55s }, amplify(5., override="replay_gain", single("say: sez heure sur the web radio !")) ),
 #  ({  16h59m55s }, amplify(5., override="replay_gain", single("say: dix sept heure!")) ),
 #  ({  17h59m55s }, amplify(5., override="replay_gain", single("say: dix huigt heure!")) ),
 #  ({  18h59m55s }, amplify(5., override="replay_gain", single("say: dix neuf heure!")) ),
-  ({  19h59m55s }, amplify(5., override="replay_gain", single("say: vingt heure! on the web radio !")) ),
+  ({  19h59m55s }, amplify(5., override="replay_gain", single("say: vingt heure sur the web radio !")) ),
 #  ({  20h59m55s }, amplify(5., override="replay_gain", single("say: vingt et une heure!")) ),
 #  ({  21h59m55s }, amplify(5., override="replay_gain", single("say: vingt deux heure!")) ),
 #  ({  22h59m55s }, amplify(5., override="replay_gain", single("say: vingt trois heure!")) ),
-  ({  23h59m55s }, amplify(5., override="replay_gain", single("say: minuit! sur the web radio !")) )
+  ({  23h59m55s }, amplify(5., override="replay_gain", single("say: minuit sur the web radio !")) )
 ])
+
 
 s = add([s, timed_hours])
 
