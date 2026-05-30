@@ -70,6 +70,42 @@ Moonlight GPS SafeSpaceLanding 🚩
 
 ---
 
+> [!NOTE]
+> To put it simply :
+>
+> - What network devices do you commonly use ?
+>
+> - How would you set up your network, and what tools (services) do you use or would you like to have "proximity/disponibility" ?
+> 
+> - Are you doing this for work, for pleasure, or for the future (finding a job) ?
+> 
+> - Would you like to have a drone or a Humanoid robot? Do you already have a robot on your network that can be controlled by your voice or computer ? Do you use home automation (electricity/IT management) ? Why, and is it beneficial to your life ?
+> 
+> - Do you still go to the Cinemas, Theaters, or on Holidays ? Do you have picnics and go for walks ? Would you take your Humanoid robot with you ? Would you like it to drive your car or take your children to school ?
+> 
+> I'm going to start writing about this. Since I can't do everything myself, I'll try to explain it to you. As usual, I'll share what I can, what I research, and what I find. I'll do this by asking on specialized forums and reading documentation.
+> 
+> To clarify things ;
+
+> [!NOTE]
+> Pour faire simple comme question : 
+>
+> - Qu'utilisez-vous comme appareil réseau couramment ?
+> 
+> - Comment feriez-vous votre réseau et quels outils (services) utilisez-vous ou souhaiteriez-vous avoir à "porter/disponibilité" ? 
+> 
+> - Faites-vous çà pour votre travail, votre plaisir ou pour l'Avenir (trouver un job) ?
+> 
+> - Souhaiteriez-vous avoir un drone ou un Humanoïde ; avez vous déjà un robot sur votre réseau piloter par votre voix, par votre ordinateur, utilisez-vous la domotique (gestion électricité / informatique) ? Pour quelles raisons et est-ce bénéfice pour votre Vie ? 
+> 
+> - Allez-vous toujours au Cinéma, au Théâtre, en Vacances, faites vous des pique-niques et des promenades, emmèneriez-vous votre Humanoïde, souhaiteriez-vous qu'il conduise votre voiture, qu'il ou elle amène vos enfants à l'école ?
+> 
+> Je vais me lancer sur le sujet à l'écris ; vu que je ne peut pas tout faire, je vais vous l'essaie me l'expliquer, comme souvent, je partagerais ce que je peut et cherche et trouve. En demandant sur des forums spécialisés et en lisant de la documentions.
+> 
+> Pour vous éclaircir ; 
+
+---
+
 ### Networks
 
 🌐 [¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Network](https://howto.zw3b.fr/linux/reseaux/), [🇫🇷 Configure a Linux workstation and/or router for internet browsing](https://howto.zw3b.fr/linux/reseaux/configurer-un-poste-linux-pour-naviguer-sur-internet) ([Translate Page](https://howto-zw3b-fr.translate.goog/linux/reseaux/configurer-un-poste-linux-pour-naviguer-sur-internet?t=dark&_x_tr_sl=fr&_x_tr_tl=en&_x_tr_hl=auto)).
