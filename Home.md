@@ -70,8 +70,8 @@ Moonlight GPS SafeSpaceLanding 🚩
 
 ---
 
-> [!NOTE]
-> To put it simply :
+> [!NOTE] 
+> 🇪🇺 To put it simply :
 >
 > - What network devices do you commonly use ?
 >
@@ -88,7 +88,7 @@ Moonlight GPS SafeSpaceLanding 🚩
 > To clarify things ;
 
 > [!NOTE]
-> Pour faire simple comme question : 
+> 🇫🇷 Pour faire simple comme question : 
 >
 > - Qu'utilisez-vous comme appareil réseau couramment ?
 > 
