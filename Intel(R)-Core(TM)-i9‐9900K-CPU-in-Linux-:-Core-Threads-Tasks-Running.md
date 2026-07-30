@@ -1,6 +1,4 @@
 
-
-
 Mode IA : https://www.google.com/search?q=linux+intel+threads+tasks+running
 
 <!--
@@ -23,7 +21,7 @@ In Linux, the kernel treats every thread as an individual task (task_struct), sc
 - Monitor thread counts: Use watch `ps -o thcount <PID>` for real-time tracking of a specific application's thread footprint.
 > - Surveillez le nombre de threads : utilisez la commande `watch ps -o thcount <PID>` pour suivre en temps réel l'empreinte en threads d'une application spécifique.
 
-### Intel Hybrid Scheduling on Linux
+### Intel Hybrid Scheduling on Linux (Planification hybride Intel sous Linux)
 
 - P-cores & E-cores: Modern Intel hybrid processors use Intel Thread Director to classify tasks and guide the Linux scheduler on whether to place a thread on a Performance-core or an Efficient-core.
 > - P-cores & E-cores: les processeurs hybrides modernes d'Intel utilisent Intel Thread Director pour classer les tâches et guider l'ordonnanceur Linux quant au choix d'affecter un thread à un cœur de performance (Performance-core) ou à un cœur d'efficacité (Efficient-core).
@@ -108,11 +106,30 @@ CPUAffinity=0 2 4 6 8 10 12 14
 3. Save and exit (if using Nano: Ctrl+O, Enter, then Ctrl+X).
 > 3. Enregistrez et quittez (si vous utilisez Nano : Ctrl+O, Entrée, puis Ctrl+X).
 
-4. Restart the MariaDB service to apply the change:
-> 4. Redémarrez le service MariaDB pour appliquer la modification :
+4. Rechargez Systemd et redémarrez MariaDB pour appliquer :bashsudo systemctl daemon-reload
+> 4. Rechargez Systemd et redémarrez MariaDB pour appliquer :bashsudo systemctl daemon-reload
+```bash
+sudo systemctl daemon-reload
+```
+
+5. Restart the MariaDB service to apply the change:
+> 5. Redémarrez le service MariaDB pour appliquer la modification :
 ```bash
 sudo systemctl restart mariadb.service
 ```
+
+6. Verification
+> 6. Vérification
+
+To verify that MariaDB is indeed restricted to the correct cores, run:
+> Pour valider que MariaDB est bien restreint aux bons cœurs, exécutez :
+
+```bash
+taskset -p $(pgrep mariadbd)
+```
+
+The system must return the corresponding affinity mask (such as 0x5555).
+> Le système doit vous retourner le masque d'affinité correspondant (comme 0x5555).
 
 #### Alternative Method: Via an automation script (if required) (Méthode Alternative : Via un script d'automatisation (si requis))
 
@@ -198,17 +215,16 @@ fi
 #taskset -cp 0,2,4,6,8,10,12,14 $MARIADB_PID
 #echo "MariaDB (PID $MARIADB_PID) a été épinglé sur les CPU 0,2,4,6,8,10,12,14."
 
-taskset -cp 1,3,5,7,9,12,13,15 $MARIADB_PID
-echo "MariaDB (PID $MARIADB_PID) a été épinglé sur les CPU 1,3,5,7,9,12,13,15."
+taskset -cp 1,3,5,7,9,11,13,15 $MARIADB_PID
+echo "MariaDB (PID $MARIADB_PID) a été épinglé sur les CPU 1,3,5,7,9,11,13,15."
 ```
 
 ```bash
 ⛔🔜 root@srv-fr.h1.db1:~ # /usr/local/bin/pin_mariadb.sh
 pid 15982's current affinity list: 0-15
-pid 15982's new affinity list: 1,3,5,7,9,12,13,15
-MariaDB (PID 15982) a été épinglé sur les CPU 1,3,5,7,9,12,13,15.
+pid 15982's new affinity list: 1,3,5,7,9,11,13,15
+MariaDB (PID 15982) a été épinglé sur les CPU 1,3,5,7,9,11,13,15.
 ```
-
 ```bash
 ⛔🔜 root@srv-fr.h1.db1:~ # ps -mo pid,tid,psr,comm -p $(pgrep mariadbd)
     PID     TID PSR COMMAND
@@ -216,27 +232,34 @@ MariaDB (PID 15982) a été épinglé sur les CPU 1,3,5,7,9,12,13,15.
       -   15982   0 -
       -   15983   0 -
       -   15984   0 -
-      -   15986   0 -
-      -   15987   0 -
-      -   15988   0 -
-      -   15989   0 -
-      -   15990   0 -
-      -   15991   0 -
-      -   15992   0 -
-      -   15993   0 -
-      -   15994   0 -
-      -   15995   0 -
-      -   15996   0 -
-      -   15997   0 -
-      -   15998   0 -
-      -   16010   0 -
+```
+
+```bash
+⛔🔜 root@srv-fr.h1.db1:~ # taskset -p $(pgrep mariadbd)
+pid 16472's current affinity mask: aaaa
+```
+
+---
+
+```bash
+⛔🔜 root@srv-fr.h2.db2:~ # /usr/local/bin/pin_mariadb.sh
+pid 28127's current affinity list: 0-15
+pid 28127's new affinity list: 0,2,4,6,8,10,12,14
+MariaDB (PID 28127) a été épinglé sur les CPU 0,2,4,6,8,10,12,14.
+```
+```bash
+⛔🔜 root@srv-fr.h2.db2:~ # ps -mo pid,tid,psr,comm -p $(pgrep mariadbd)
+    PID     TID PSR COMMAND
+  28520       -   - mariadbd
+      -   28520   0 -
+      -   28521   0 -
+      -   28522   0 -
 
 ```
 
-The PSRs are not on CPUs 1, 3, 5, 7, 9, 12, 13, and 15.
-> Le PSR n'est pas sur les CPU 1,3,5,7,9,12,13,15.
-
-
-
+```bash
+⛔🔜 root@srv-fr.h2.db2:~ # taskset -p $(pgrep mariadbd)
+pid 28520's current affinity mask: 5555
+```
 
 
