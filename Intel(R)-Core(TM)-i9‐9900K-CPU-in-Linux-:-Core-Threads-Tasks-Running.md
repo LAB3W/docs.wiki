@@ -1,0 +1,246 @@
+
+
+
+Mode IA : https://www.google.com/search?q=linux+intel+threads+tasks+running
+
+<!--
+&client=firefox-b-d&hs=ZxLq&sca_esv=2c719d755bc25006&sxsrf=APpeQnt8zPiA6_Hz5_V4yROQe8_4mn3NaQ%3A1785413567340&ei=vz9rat-uFLbU7M8Py8m-gQo&biw=1623&bih=969&uact=5&sclient=gws-wiz-serp&udm=50&fbs=ABfTbFUDadgeu2mn4mYJ8iEZ1GUDvHiAxmyz5V69dg7G5qXzqygYT_WwI9XwbuHMyUSQmFUv6umd6K5C4bzE3YekoHAtlJuZTprGIgrenc72kTehUX5lhK6YjPT83XIdho8BqNmGA4iG9K7ZzQm-peTP9SmxCp0UTwQ8DkAKCx811IPtLB95A4Os9Dg8_yUfxG0TdfbMI1Dc&aep=10&ntc=1&mstk=AUtExfDCfGMWCUJgdrj83cZsAfoZ-HIQJeU12eeqVWdJ99Ch4lgaKypag67TamBZ-pWicXISW1_liToZs4lEyYLRvNoLoKBIjFrfzY5LevgnCsmz0WRTzmjJhTfLfbslxyyWQwfiQhw-CNeGK5lx_GEir1SxKvsQpXPVzo5vFAIgbH5-yeccqdiEjKqLC1eklclQB5ROZEEzVPa4bov3wAM3o523RLSXtCYYnJCV3xKyBRBxI-BMWsDOrSdBHeWrlvpEtWthJVJmaL_Lx_Ijl58mS4F4iHnH76PvOv9RggNr0LRmdbUHXCsxUiZxY0MkAT7Rs1foh-EGgQ_xZg&aioh=3&csuir=1&mtid=qUBrapfxFtWtkdUP24iDmAI
+//-->
+
+In Linux, the kernel treats every thread as an individual task (task_struct), scheduling execution units dynamically across physical and logical Intel CPU cores.
+> Sous Linux, le noyau traite chaque thread comme une tâche individuelle (task_struct) et planifie dynamiquement les unités d'exécution sur les cœurs physiques et logiques des processeurs Intel.
+
+### Monitoring Tasks and Threads (Surveillance des tâches et des threads)
+
+- View Threads: Use `top -H` or `htop` (press F2 to enable the processor column) to see live thread activity.
+> - Afficher les threads : utilisez `top -H` ou `htop` (appuyez sur F2 pour activer la colonne du processeur) pour visualiser l'activité des threads en temps réel.
+- Count Threads: Check a process's thread count via the Stack Overflow recommended command `ps -o nlwp <PID>`.
+> - Compter les threads : vérifiez le nombre de threads d'un processus à l'aide de la commande recommandée par Stack Overflow : `ps -o nlwp <PID>`.
+- Check Core Assignment: Run `ps -eo pid,tid,psr,comm` to see which specific CPU (PSR) a thread is running on.
+> - Vérification de l'affectation au cœur : exécutez `ps -eo pid,tid,psr,comm` pour voir sur quel processeur (PSR) spécifique s'exécute un thread.
+- View all threads for a process: Use `ps -o pid,nlwp,args -p <PID>`.
+> - Afficher tous les threads d'un processus : utilisez `ps -o pid,nlwp,args -p <PID>`.
+- Monitor thread counts: Use watch `ps -o thcount <PID>` for real-time tracking of a specific application's thread footprint.
+> - Surveillez le nombre de threads : utilisez la commande `watch ps -o thcount <PID>` pour suivre en temps réel l'empreinte en threads d'une application spécifique.
+
+### Intel Hybrid Scheduling on Linux
+
+- P-cores & E-cores: Modern Intel hybrid processors use Intel Thread Director to classify tasks and guide the Linux scheduler on whether to place a thread on a Performance-core or an Efficient-core.
+> - P-cores & E-cores: les processeurs hybrides modernes d'Intel utilisent Intel Thread Director pour classer les tâches et guider l'ordonnanceur Linux quant au choix d'affecter un thread à un cœur de performance (Performance-core) ou à un cœur d'efficacité (Efficient-core).
+- Task-based vs Thread-based: Frameworks like Intel oneTBB map light software tasks onto logical hardware threads to minimize time-slice overhead.
+> - Approche par tâches ou par threads: des frameworks tels qu'Intel oneTBB mappent des tâches logicielles légères sur des threads matériels logiques afin de minimiser la surcharge liée au découpage temporel.
+
+If you want to optimize or check a specific application, tell me:
+> Si vous souhaitez optimiser ou vérifier une application spécifique, dites-moi :
+
+Are you trying to monitor thread performance or pin threads to specific CPU cores?
+> Cherchez-vous à surveiller les performances des threads ou à les assigner à des cœurs de processeur spécifiques ?
+
+What is the Intel CPU model you are running on?
+> Quel est le modèle de processeur Intel que vous utilisez ?
+
+---
+
+## Intel(R) Core(TM) i9-9900K CPU @ 3.60GHz
+
+The Intel Core i9-9900K processor features 8 physical cores and 16 logical cores (threads) thanks to Hyper-Threading. Unlike recent chips, all its cores are identical (there is no hybrid P-core/E-core architecture).
+> Le processeur Intel Core i9-9900K possède 8 cœurs physiques et 16 cœurs logiques (threads) grâce à l'Hyper-Threading. Contrairement aux puces récentes, tous ses cœurs sont identiques (pas d'architecture hybride P-core/E-core).
+
+Here is how to monitor, distribute, and optimize your Linux tasks on this specific processor.
+> Voici comment surveiller, répartir et optimiser vos tâches Linux sur ce processeur spécifique.
+
+#### Identify the order of the hearts (0 to 15) (Identifier l'ordre des cœurs (0 à 15))
+
+- List cores: Run `lscpu -e` to see the mapping between physical and logical cores.
+>- Lister les cœurs : Exécutez `lscpu -e` pour voir la correspondance entre cœurs physiques et logiques.
+- Identifying Hyper-Threading: Physical core 0 generally handles logical processors (CPUs) 0 and 8. Core 1 handles 1 and 9, and so on.
+>- Repérer l'Hyper-Threading : Le cœur physique 0 gère généralement les processeurs logiques (CPU) 0 et 8. Le cœur 1 gère 1 et 9, et ainsi de suite.
+
+#### Pin a task to a core (CPU affinity) (Épingler une tâche sur un cœur (Affinité CPU))
+
+To maximize performance on the i9-9900K, you need to prevent the Linux scheduler from moving your threads from one core to another.
+> Pour maximiser les performances sur le i9-9900K, vous devez éviter que le planificateur Linux déplace vos threads d'un cœur à un autre.
+
+- Launch a process on a dedicated physical core (e.g., CPU 2): `taskset -c 2 your_application_command`
+>- Lancer un processus sur un cœur physique dédié (ex: CPU 2) : `taskset -c 2 commande_de_votre_application`
+>- Lancer un processus lourd sur deux cœurs physiques complets (sans partager de thread) : `taskset -c 0,1,2,3 commande_de_votre_application`
+- Launch a resource-intensive process on two full physical cores (without sharing threads): `taskset -c 0,1,2,3 your_application_command`
+- Modify the affinity of a process that is already running: `taskset -cp 0-7 <PID>` (restricts the process to the first 8 threads).
+>- Modifier l'affinité d'un processus déjà en cours d'exécution : `taskset -cp 0-7 <PID>` (restreint le processus aux 8 premiers threads).
+
+#### Optimizing i9-9900K performance (Optimiser les performances du i9-9900K)
+
+- Avoid Hyper-Threading saturation: For scientific computing or 3D rendering, limit your application to a maximum of 8 threads and pin them to individual physical cores (e.g., `0,1,2,3,4,5,6,7`). This prevents two resource-intensive threads from competing for the resources of the same physical core.
+>- Éviter la saturation Hyper-Threading : Pour les calculs scientifiques ou le rendu 3D, limitez votre application à 8 threads maximum et épinglez-les sur les cœurs physiques uniques (ex: `0,1,2,3,4,5,6,7`). Cela évite que deux threads gourmands se disputent les ressources d'un même cœur physique.
+- Performance Mode: Force Linux to use the i9-9900K's maximum frequency of 5.0 GHz with the command: `echo performance | sudo tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor`
+>- Mode Performance : Forcez Linux à utiliser la fréquence maximale de 5.0 GHz du i9-9900K avec la commande : `echo performance | sudo tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor`
+
+####
+
+To properly automate CPU pinning for MariaDB on your Intel Core i9-9900K, using manual `taskset` scripts after the fact is not recommended, as MariaDB’s PID changes with every restart. 
+> Pour automatiser proprement l'épinglage de MariaDB sur votre Intel Core i9-9900K, l'utilisation de scripts `taskset` manuels après coup n'est pas recommandée car MariaDB change de PID à chaque redémarrage.
+The modern, robust approach is to configure affinity directly within Systemd, the Linux service manager. This ensures that pinning is applied automatically as soon as the server starts, without the need for additional scripts.
+> La méthode moderne et robuste consiste à intégrer l'affinité directement dans Systemd, le gestionnaire de services Linux. De cette manière, l'épinglage est appliqué automatiquement dès le démarrage du serveur, sans aucun script additionnel.
+
+##### Here is how to configure MariaDB using two scenarios optimized for your i9-9900K. (Voici comment configurer MariaDB selon deux scénarios optimisés pour votre i9-9900K.)
+
+Professional Method: Systemd Override (`CPUAffinity`)
+> Méthode Professionnelle : Surcharge Systemd (`CPUAffinity`)
+
+Systemd features a native directive called `CPUAffinity` that effectively replaces `taskset`.
+> Systemd possède une directive native appelée `CPUAffinity` qui remplace avantageusement `taskset`.
+
+1. Open the MariaDB override configuration file: 
+> 1.Ouvrez le fichier de configuration de surcharge de MariaDB :
+```bash
+sudo systemctl edit mariadb.service
+```
+
+2. An empty file opens. Add the following lines between the two comment lines (make sure to respect the [Service] section):
+> 2. Un fichier vide s'ouvre. Ajoutez les lignes suivantes entre les deux lignes de commentaires (respectez bien la section [Service]) :
+```ini
+[Service]
+CPUAffinity=0 2 4 6 8 10 12 14
+```
+(This setting targets 8 unique threads, distributed across the 8 distinct physical cores, to maximize raw compute performance without suffering from Hyper-Threading contention.)
+> (Ce réglage cible 8 threads uniques, répartis sur les 8 cœurs physiques distincts pour maximiser les performances de calcul pur sans souffrir de la contention de l'Hyper-Threading).
+
+3. Save and exit (if using Nano: Ctrl+O, Enter, then Ctrl+X).
+> 3. Enregistrez et quittez (si vous utilisez Nano : Ctrl+O, Entrée, puis Ctrl+X).
+
+4. Restart the MariaDB service to apply the change:
+> 4. Redémarrez le service MariaDB pour appliquer la modification :
+```bash
+sudo systemctl restart mariadb.service
+```
+
+#### Alternative Method: Via an automation script (if required) (Méthode Alternative : Via un script d'automatisation (si requis))
+
+If your infrastructure requires the use of a Bash script or a Cron job (for example, if you re-pin on the fly based on the time of day), you must dynamically retrieve the main MariaDB PID.
+> Si votre infrastructure impose l'utilisation d'un script Bash ou d'une tâche Cron (par exemple si vous ré-épinglez à la volée selon les heures de la journée), vous devez récupérer dynamiquement le PID principal de MariaDB.
+
+Here is the automation script to save (e.g., /usr/local/bin/pin_mariadb.sh):
+> Voici le script d'automatisation à enregistrer (ex: /usr/local/bin/pin_mariadb.sh) :
+
+```bash
+#!/bin/bash
+# 1. Retrieve the main MariaDB PID
+# 1. Récupérer le PID principal de MariaDB
+MARIADB_PID=$(systemctl show --property=MainPID mariadb.service | cut -d= -f2)
+
+# 2. Check if MariaDB is running correctly.
+# 2. Vérifier si MariaDB tourne bien
+if [ "$MARIADB_PID" -eq 0 ] || [ -z "$MARIADB_PID" ]; then
+    echo "MariaDB n'est pas en cours d'exécution."
+    exit 1
+fi
+
+# 3. Apply taskset to the main PID and all its threads (-p)
+# Here, it is pinned to logical cores 0 through 7.
+# 3. Appliquer taskset sur le PID principal et tous ses threads (-p)
+# Ici on l'épingle sur les cœurs logiques 0 à 7
+
+sudo taskset -cp 0-7 $MARIADB_PID
+echo "MariaDB (PID $MARIADB_PID) a été épinglé sur les CPU 0-7."
+```
+
+Make the script executable:
+> Rendez le script exécutable :
+
+```bash
+sudo chmod +x /usr/local/bin/pin_mariadb.sh
+```
+
+##### Pinning verification (Vérification de l'épinglage)
+
+To ensure that all MariaDB sub-threads have inherited the change, run:
+> Pour vous assurer que tous les sous-threads de MariaDB ont bien hérité de la modification, exécutez :
+
+```bash
+ps -mo pid,tid,psr,comm -p $(pgrep mariadbd)
+```
+
+The PSR column must now display only the core indices you have defined (e.g., 0 to 7).
+> La colonne PSR doit désormais afficher uniquement les index de cœurs que vous avez définis (ex: 0 à 7).
+
+Would you like to pair this configuration with full isolation at kernel boot (isolcpus) to prevent the rest of the OS from using these cores?
+> Souhaitez-vous coupler cette configuration avec une isolation complète au démarrage du noyau (isolcpus) pour empêcher le reste de l'OS d'utiliser ces cœurs ?
+
+
+---
+
+### TEST
+
+
+```bash
+⛔🔜 root@srv-fr.h1.db1:~ # cat /usr/local/bin/pin_mariadb.sh
+
+#!/bin/bash
+# 1. Retrieve the main MariaDB PID
+# 1. Récupérer le PID principal de MariaDB
+MARIADB_PID=$(systemctl show --property=MainPID mariadb.service | cut -d= -f2)
+
+# 2. Check if MariaDB is running correctly.
+# 2. Vérifier si MariaDB tourne bien
+if [ "$MARIADB_PID" -eq 0 ] || [ -z "$MARIADB_PID" ]; then
+    echo "MariaDB n'est pas en cours d'exécution."
+    exit 1
+fi
+
+# 3. Apply taskset to the main PID and all its threads (-p)
+# Here, it is pinned to logical cores 0 through 7.
+# 3. Appliquer taskset sur le PID principal et tous ses threads (-p)
+# Ici on l'épingle sur les cœurs logiques 0 à 7
+
+#taskset -cp 0-7 $MARIADB_PID
+#echo "MariaDB (PID $MARIADB_PID) a été épinglé sur les CPU 0-7."
+
+#taskset -cp 0,2,4,6,8,10,12,14 $MARIADB_PID
+#echo "MariaDB (PID $MARIADB_PID) a été épinglé sur les CPU 0,2,4,6,8,10,12,14."
+
+taskset -cp 1,3,5,7,9,12,13,15 $MARIADB_PID
+echo "MariaDB (PID $MARIADB_PID) a été épinglé sur les CPU 1,3,5,7,9,12,13,15."
+```
+
+```bash
+⛔🔜 root@srv-fr.h1.db1:~ # /usr/local/bin/pin_mariadb.sh
+pid 15982's current affinity list: 0-15
+pid 15982's new affinity list: 1,3,5,7,9,12,13,15
+MariaDB (PID 15982) a été épinglé sur les CPU 1,3,5,7,9,12,13,15.
+```
+
+```bash
+⛔🔜 root@srv-fr.h1.db1:~ # ps -mo pid,tid,psr,comm -p $(pgrep mariadbd)
+    PID     TID PSR COMMAND
+  15982       -   - mariadbd
+      -   15982   0 -
+      -   15983   0 -
+      -   15984   0 -
+      -   15986   0 -
+      -   15987   0 -
+      -   15988   0 -
+      -   15989   0 -
+      -   15990   0 -
+      -   15991   0 -
+      -   15992   0 -
+      -   15993   0 -
+      -   15994   0 -
+      -   15995   0 -
+      -   15996   0 -
+      -   15997   0 -
+      -   15998   0 -
+      -   16010   0 -
+
+```
+
+The PSRs are not on CPUs 1, 3, 5, 7, 9, 12, 13, and 15.
+> Le PSR n'est pas sur les CPU 1,3,5,7,9,12,13,15.
+
+```bash
+⛔🔜 root@srv-fr.h1.db1:~ # netstat -nat | awk '{if (NR!=1 && NR!=2) print $6}' | sort | uniq -c | sort -n
+      6 LISTEN
+     61 ESTABLISHED
+```
+
+
+
