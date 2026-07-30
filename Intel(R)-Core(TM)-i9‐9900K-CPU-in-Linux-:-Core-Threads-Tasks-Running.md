@@ -250,6 +250,53 @@ Do you also want to adjust the CPU performance governor to force these cores to 
 
 ### TEST ?
 
+On physical Machine :
+
+```
+⛔🔜 root@srv-fr:~ # lscpu -e
+CPU NODE SOCKET CORE L1d:L1i:L2:L3 ONLINE    MAXMHZ   MINMHZ       MHZ
+  0    0      0    0 0:0:0:0          oui 5000,0000 800,0000 4099,9751
+  1    0      0    1 1:1:1:0          oui 5000,0000 800,0000 4100,0171
+  2    0      0    2 2:2:2:0          oui 5000,0000 800,0000 4099,9961
+  3    0      0    3 3:3:3:0          oui 5000,0000 800,0000 4100,0000
+  4    0      0    4 4:4:4:0          oui 5000,0000 800,0000 4100,0308
+  5    0      0    5 5:5:5:0          oui 5000,0000 800,0000 4100,0098
+  6    0      0    6 6:6:6:0          oui 5000,0000 800,0000 4099,9961
+  7    0      0    7 7:7:7:0          oui 5000,0000 800,0000 4099,9932
+  8    0      0    0 0:0:0:0          oui 5000,0000 800,0000 4099,9731
+  9    0      0    1 1:1:1:0          oui 5000,0000 800,0000 4099,9980
+ 10    0      0    2 2:2:2:0          oui 5000,0000 800,0000 4099,9951
+ 11    0      0    3 3:3:3:0          oui 5000,0000 800,0000 4099,9849
+ 12    0      0    4 4:4:4:0          oui 5000,0000 800,0000 4100,0200
+ 13    0      0    5 5:5:5:0          oui 5000,0000 800,0000 4099,9858
+ 14    0      0    6 6:6:6:0          oui 5000,0000 800,0000 4099,9902
+ 15    0      0    7 7:7:7:0          oui 5000,0000 800,0000 4100,0171
+```
+
+On Virtual Machine : 
+
+```
+⛔🔜 root@srv-fr.h1:~ # lscpu -e
+CPU NODE SOCKET CORE L1d:L1i:L2:L3 ONLINE
+  0    0      0    0 0:0:0:0          oui
+  1    0      0    1 1:1:1:0          oui
+  2    0      0    2 2:2:2:0          oui
+  3    0      0    3 3:3:3:0          oui
+  4    0      0    4 4:4:4:0          oui
+  5    0      0    5 5:5:5:0          oui
+  6    0      0    6 6:6:6:0          oui
+  7    0      0    7 7:7:7:0          oui
+  8    0      0    8 8:8:8:0          oui
+  9    0      0    9 9:9:9:0          oui
+ 10    0      0   10 10:10:10:0       oui
+ 11    0      0   11 11:11:11:0       oui
+ 12    0      0   12 12:12:12:0       oui
+ 13    0      0   13 13:13:13:0       oui
+ 14    0      0   14 14:14:14:0       oui
+ 15    0      0   15 15:15:15:0       oui
+```
+
+On containers : 
 
 ```bash
 ⛔🔜 root@srv-fr.h1.db1:~ # cat /usr/local/bin/pin_mariadb.sh
@@ -287,6 +334,13 @@ pid 16472's current affinity list: 0-15
 pid 16472's new affinity list: 1,3,5,7,9,11,13,15
 MariaDB (PID 15982) a été épinglé sur les CPU 1,3,5,7,9,11,13,15.
 ```
+
+CPU Affinity Bitmask :
+```bash
+⛔🔜 root@srv-fr.h1.db1:~ # taskset -p $(pgrep mariadbd)
+pid 16472's current affinity mask: aaaa
+```
+
 ```bash
 ⛔🔜 root@srv-fr.h1.db1:~ # ps -mo pid,tid,psr,comm -p $(pgrep mariadbd)
     PID     TID PSR COMMAND
@@ -302,11 +356,10 @@ MariaDB (PID 15982) a été épinglé sur les CPU 1,3,5,7,9,11,13,15.
   16472   19 /usr/sbin/mariadbd
 ```
 
-CPU Affinity Bitmask :
-
 ```bash
-⛔🔜 root@srv-fr.h1.db1:~ # taskset -p $(pgrep mariadbd)
-pid 16472's current affinity mask: aaaa
+⛔🔜 root@srv-fr.h1.db1:~ # ps -o pid,nlwp,args -p 16472
+    PID NLWP COMMAND
+  16472  139 /usr/sbin/mariadbd
 ```
 
 ---
@@ -317,6 +370,15 @@ pid 28127's current affinity list: 0-15
 pid 28127's new affinity list: 0,2,4,6,8,10,12,14
 MariaDB (PID 28127) a été épinglé sur les CPU 0,2,4,6,8,10,12,14.
 ```
+
+CPU Affinity Bitmask :
+
+```bash
+⛔🔜 root@srv-fr.h2.db2:~ # taskset -p $(pgrep mariadbd)
+pid 28520's current affinity mask: 5555
+```
+
+
 ```bash
 ⛔🔜 root@srv-fr.h2.db2:~ # ps -mo pid,tid,psr,comm -p $(pgrep mariadbd)
     PID     TID PSR COMMAND
@@ -332,10 +394,10 @@ MariaDB (PID 28127) a été épinglé sur les CPU 0,2,4,6,8,10,12,14.
   28520   73 /usr/sbin/mariadbd
 ```
 
-CPU Affinity Bitmask :
 ```bash
-⛔🔜 root@srv-fr.h2.db2:~ # taskset -p $(pgrep mariadbd)
-pid 28520's current affinity mask: 5555
+⛔🔜 root@srv-fr.h2.db2:~ # ps -o pid,nlwp,args -p 28520
+    PID NLWP COMMAND
+  28520  365 /usr/sbin/mariadbd
 ```
 
 
