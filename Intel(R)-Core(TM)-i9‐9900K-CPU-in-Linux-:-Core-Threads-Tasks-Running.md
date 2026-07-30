@@ -186,6 +186,68 @@ Would you like to pair this configuration with full isolation at kernel boot (is
 
 ---
 
+To isolate cores 0, 2, 4, 6, 8, 10, 12, and 14 at system startup so that they are reserved exclusively for MariaDB, you must modify the bootloader (GRUB) configuration.
+> Pour isoler les cœurs 0, 2, 4, 6, 8, 10, 12, 14 au démarrage du système afin qu'ils soient exclusivement réservés à MariaDB, vous devez modifier la configuration du chargeur de démarrage (GRUB).
+
+1. Modify the GRUB configuration
+> 1. Modifier la configuration de GRUB
+
+1. Open the GRUB configuration file with administrative privileges:
+> 1. Ouvrez le fichier de configuration de GRUB avec les droits d'administration :
+
+
+```bash
+sudo nano /etc/default/grub
+```
+
+2. Locate the line that starts with GRUB_CMDLINE_LINUX_DEFAULT 
+> 2. Repérez la ligne qui commence par GRUB_CMDLINE_LINUX_DEFAULT)
+
+3. Add the argument isolcpus=0,2,4,6,8,10,12,14 to the end of the existing options (inside the quotation marks). 
+> 3. Ajoutez l'argument isolcpus=0,2,4,6,8,10,12,14 à la fin des options existantes (à l'intérieur des guillemets).
+
+```text
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash isolcpus=0,2,4,6,8,10,12,14"
+```
+
+4. Save the file (Ctrl+O, then Enter) and exit (Ctrl+X) 
+> 4. Enregistrez le fichier (Ctrl+O, puis Entrée) et quittez (Ctrl+X)
+
+2. Update GRUB and reboot 
+> 2. Mettre à jour GRUB et redémarrer
+
+For the system to take this change into account, you must regenerate the boot configuration file:
+> Pour que le système prenne en compte ce changement, vous devez régénérer le fichier de configuration de démarrage :
+
+Ubuntu / Debian / Mint :
+
+```bash
+sudo update-grub
+```
+
+Then, restart your server to apply core isolation:
+> Redémarrez ensuite votre serveur pour appliquer l'isolement des cœurs :
+
+3. Vérification 
+
+Une fois le serveur redémarré, vérifiez que l'isolement est actif avec cette commande :
+
+```bash
+cat /sys/devices/system/cpu/isolated
+```
+
+The command must display: 0, 2, 4, 6, 8, 10, 12, 14.
+> La commande doit afficher : 0,2,4,6,8,10,12,14.
+
+From now on, the Linux kernel will no longer assign any general tasks to these even-numbered cores. Only MariaDB (via the `CPUAffinity` directive previously configured in its `systemd` service) will utilize this dedicated processing power.
+> Désormais, le noyau Linux n'assignera plus aucune tâche générale sur ces cœurs pairs. Seul MariaDB (via la directive `CPUAffinity` configurée précédemment dans son service `Systemd`) exploitera cette puissance dédiée.
+
+Do you also want to adjust the CPU performance governor to force these cores to run continuously at their maximum frequency?
+> Voulez-vous également ajuster le gouverneur de performance des CPU (CPU Governor) pour forcer ces cœurs à tourner en permanence à leur fréquence maximale ?
+
+
+---
+
 ### TEST ?
 
 
@@ -221,18 +283,26 @@ echo "MariaDB (PID $MARIADB_PID) a été épinglé sur les CPU 1,3,5,7,9,11,13,1
 
 ```bash
 ⛔🔜 root@srv-fr.h1.db1:~ # /usr/local/bin/pin_mariadb.sh
-pid 15982's current affinity list: 0-15
-pid 15982's new affinity list: 1,3,5,7,9,11,13,15
+pid 16472's current affinity list: 0-15
+pid 16472's new affinity list: 1,3,5,7,9,11,13,15
 MariaDB (PID 15982) a été épinglé sur les CPU 1,3,5,7,9,11,13,15.
 ```
 ```bash
 ⛔🔜 root@srv-fr.h1.db1:~ # ps -mo pid,tid,psr,comm -p $(pgrep mariadbd)
     PID     TID PSR COMMAND
-  15982       -   - mariadbd
+  16472       -   - mariadbd
       -   15982   0 -
       -   15983   0 -
       -   15984   0 -
 ```
+
+```bash
+⛔🔜 root@srv-fr.h1.db1:~ # ps -o pid,nlwp,args -p 16472
+    PID NLWP COMMAND
+  16472   19 /usr/sbin/mariadbd
+```
+
+CPU Affinity Bitmask :
 
 ```bash
 ⛔🔜 root@srv-fr.h1.db1:~ # taskset -p $(pgrep mariadbd)
@@ -254,9 +324,15 @@ MariaDB (PID 28127) a été épinglé sur les CPU 0,2,4,6,8,10,12,14.
       -   28520   0 -
       -   28521   0 -
       -   28522   0 -
-
 ```
 
+```bash
+⛔🔜 root@srv-fr.h2.db2:~ # ps -o pid,nlwp,args -p 28520
+    PID NLWP COMMAND
+  28520   73 /usr/sbin/mariadbd
+```
+
+CPU Affinity Bitmask :
 ```bash
 ⛔🔜 root@srv-fr.h2.db2:~ # taskset -p $(pgrep mariadbd)
 pid 28520's current affinity mask: 5555
