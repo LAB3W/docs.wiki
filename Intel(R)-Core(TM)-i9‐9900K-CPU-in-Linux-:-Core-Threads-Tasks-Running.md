@@ -236,11 +236,7 @@ MariaDB (PID 15982) a été épinglé sur les CPU 1,3,5,7,9,12,13,15.
 The PSRs are not on CPUs 1, 3, 5, 7, 9, 12, 13, and 15.
 > Le PSR n'est pas sur les CPU 1,3,5,7,9,12,13,15.
 
-```bash
-⛔🔜 root@srv-fr.h1.db1:~ # netstat -nat | awk '{if (NR!=1 && NR!=2) print $6}' | sort | uniq -c | sort -n
-      6 LISTEN
-     61 ESTABLISHED
-```
+
 
 
 
