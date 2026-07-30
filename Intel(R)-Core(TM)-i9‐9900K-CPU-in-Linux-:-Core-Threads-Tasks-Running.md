@@ -324,21 +324,32 @@ fi
 #taskset -cp 0,2,4,6,8,10,12,14 $MARIADB_PID
 #echo "MariaDB (PID $MARIADB_PID) a été épinglé sur les CPU 0,2,4,6,8,10,12,14."
 
-taskset -cp 1,3,5,7,9,11,13,15 $MARIADB_PID
-echo "MariaDB (PID $MARIADB_PID) a été épinglé sur les CPU 1,3,5,7,9,11,13,15."
+#taskset -cp 1,3,5,7,9,11,13,15 $MARIADB_PID
+#echo "MariaDB (PID $MARIADB_PID) a été épinglé sur les CPU 1,3,5,7,9,11,13,15."
+
+# TEST PHYSICAL CORE (i9-9900K CPU)
+#taskset -p -c 0,1,2,3,4,5,6,7 $MARIADB_PID
+#echo "MariaDB (PID $MARIADB_PID) a été épinglé sur les CPU 0,1,2,3,4,5,6,7."
+
+# TEST LOGICAL CORE (THREADS)
+taskset -p -c 8,9,10,11,12,13,14,15 $MARIADB_PID
+echo "MariaDB (PID $MARIADB_PID) a été épinglé sur les CPU 8,9,10,11,12,13,14,15."
+
 ```
+
+###### TEST LOGICAL CORE (THREADS)
 
 ```bash
 ⛔🔜 root@srv-fr.h1.db1:~ # /usr/local/bin/pin_mariadb.sh
-pid 16472's current affinity list: 0-15
-pid 16472's new affinity list: 1,3,5,7,9,11,13,15
-MariaDB (PID 15982) a été épinglé sur les CPU 1,3,5,7,9,11,13,15.
+pid 16472's current affinity list: 1,3,5,7,9,11,13,15
+pid 16472's new affinity list: 8-15
+MariaDB (PID 16472) a été épinglé sur les CPU 8,9,10,11,12,13,14,15.
 ```
 
 CPU Affinity Bitmask :
 ```bash
 ⛔🔜 root@srv-fr.h1.db1:~ # taskset -p $(pgrep mariadbd)
-pid 16472's current affinity mask: aaaa
+pid 16472's current affinity mask: ff00
 ```
 
 ```bash
@@ -364,18 +375,20 @@ pid 16472's current affinity mask: aaaa
 
 ---
 
+###### TEST PHYSICAL CORE (i9-9900K CPU)
+
 ```bash
 ⛔🔜 root@srv-fr.h2.db2:~ # /usr/local/bin/pin_mariadb.sh
-pid 28127's current affinity list: 0-15
-pid 28127's new affinity list: 0,2,4,6,8,10,12,14
-MariaDB (PID 28127) a été épinglé sur les CPU 0,2,4,6,8,10,12,14.
+pid 29275's current affinity list: 0,2,4,6,8,10,12,14
+pid 29275's new affinity list: 0-7
+MariaDB (PID 29275) a été épinglé sur les CPU 0,1,2,3,4,5,6,7.
 ```
 
 CPU Affinity Bitmask :
 
 ```bash
 ⛔🔜 root@srv-fr.h2.db2:~ # taskset -p $(pgrep mariadbd)
-pid 28520's current affinity mask: 5555
+pid 28520's current affinity mask: ff
 ```
 
 
