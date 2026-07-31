@@ -247,7 +247,75 @@ Do you also want to adjust the CPU performance governor to force these cores to 
 >🇫🇷  Voulez-vous également ajuster le gouverneur de performance des CPU (CPU Governor) pour forcer ces cœurs à tourner en permanence à leur fréquence maximale ?
 
 
+Changing the Governor : 
+>🇫🇷 Changement du régulateur :
+
+Set to performance (single core): `echo performance | sudo tee /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor`
+>🇫🇷 Passer en mode « performance » (cœur unique) : `echo performance | sudo tee /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor`
+
+Set to powersave (all cores): `echo powersave | sudo tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor`
+>🇫🇷 Passer en mode « powersave » (tous les cœurs) : `echo powersave | sudo tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor`
+
+To make the CPU governor change persistent across reboots, the most reliable and modern method on Linux is to use a `systemd-tmpfiles` rule.
+>🇫🇷 Pour rendre le changement de gouverneur CPU permanent après le redémarrage, la méthode la plus fiable et moderne sous Linux consiste à utiliser une règle `systemd-tmpfiles`. 
+
+This method works on the majority of current distributions (Ubuntu, Debian, Arch Linux, Fedora, RHEL).
+>🇫🇷 Cette méthode fonctionne sur la majorité des distributions actuelles (Ubuntu, Debian, Arch Linux, Fedora, RHEL).
+
+Step 1: Create the configuration file
+>🇫🇷 Étape 1 : Créer le fichier de configuration
+
+Create a new dedicated configuration file using your text editor (e.g., `nano`) with `sudo` privileges:
+>🇫🇷 Créez un nouveau fichier de configuration dédié avec votre éditeur de texte (par exemple, `nano`) en utilisant les privilèges `sudo` :
+
+```bash
+sudo nano /etc/tmpfiles.d/cpu-governor.conf
+```
+
+Step 2: Add the configuration rule
+>🇫🇷 Étape 2 : Ajouter la règle de configuration
+
+Add the following line to the file to apply the desired governor (replace `performance` with `powersave` or another governor if necessary):
+>🇫🇷 Ajoutez la ligne suivante dans le fichier pour appliquer le gouverneur souhaité (remplacez performance par powersave ou un autre gouverneur si nécessaire) :
+
+```text
+w /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor - - - - performance
+```
+
+w : Instructs systemd to write a value to a file at startup. 
+>🇫🇷 w Indique à systemd d'écrire une valeur dans un fichier au démarrage.
+
+cpu* : The * symbol allows the rule to be applied automatically to all processor cores.
+>🇫🇷 cpu* : Le symbole * permet d'appliquer la règle automatiquement à tous les cœurs du processeur.
+
+Save and close the file (with nano: press Ctrl+O, Enter, then Ctrl+X).
+>🇫🇷 Enregistrez et fermez le fichier (avec nano : faites Ctrl+O, Entrée, puis Ctrl+X).
+
+Step 3: Test without restarting (Optional)
+>🇫🇷 Étape 3 : Tester sans redémarrer (Optionnel)
+
+You can force systemd to apply the configuration immediately, without waiting for the next reboot, using the following command:
+>🇫🇷 Vous pouvez forcer systemd à appliquer immédiatement la configuration sans attendre le prochain redémarrage avec la commande suivante :
+
+```bash
+sudo systemd-tmpfiles --create /etc/tmpfiles.d/cpu-governor.conf
+```
+
+Step 4: Check the result
+>🇫🇷 Étape 4 : Vérifier le résultat
+
+Ensure that the change has been successfully applied to your processor cores:
+>🇫🇷 Assurez-vous que le changement a bien été pris en compte sur vos cœurs de processeur :
+
+
+```bash
+cat /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor
+```
+
+🤩
+
 ---
+
 
 ### TEST ?
 
@@ -425,4 +493,29 @@ Intel(R)-Core(TM)-i9‐9900K-CPU_Affinity_list_0,2,4,6,8,10,12,14_and_1,3,5,7,9,
 Intel(R)-Core(TM)-i9‐9900K-CPU_Affinity_list_ 8-15_and_0-7 : 
 
 [<img width="50%" height="50%" alt="Capture d&#39;écran 2026-07-30 223225 - Intel(R)-Core(TM)-i9‐9900K-CPU_Affinity_list_ 8-15_and_0-7" src="https://github.com/user-attachments/assets/8480d2fa-e81f-4ec0-a40c-0e4d080b2199" />](https://www.zw3b.net/pub/screens/proxmox/Capture%20d'%c3%a9cran%202026-07-30%20223225%20-%20Intel(R)-Core(TM)-i9%e2%80%909900K-CPU_Affinity_list_%208-15_and_0-7.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
