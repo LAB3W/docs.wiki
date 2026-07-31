@@ -73,7 +73,9 @@ To maximize performance on the i9-9900K, you need to prevent the Linux scheduler
 - Performance Mode: Force Linux to use the i9-9900K's maximum frequency of 5.0 GHz with the command: `echo performance | sudo tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor`
 >🇫🇷 - Mode Performance : Forcez Linux à utiliser la fréquence maximale de 5.0 GHz du i9-9900K avec la commande : `echo performance | sudo tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor`
 
-####
+---
+
+#### CPU Affinity
 
 To properly automate CPU pinning for MariaDB on your Intel Core i9-9900K, using manual `taskset` scripts after the fact is not recommended, as MariaDB’s PID changes with every restart. 
 >🇫🇷  Pour automatiser proprement l'épinglage de MariaDB sur votre Intel Core i9-9900K, l'utilisation de scripts `taskset` manuels après coup n'est pas recommandée car MariaDB change de PID à chaque redémarrage.
@@ -187,6 +189,8 @@ Would you like to pair this configuration with full isolation at kernel boot (is
 
 ---
 
+#### To isolate cores at system startup
+
 To isolate cores 0, 2, 4, 6, 8, 10, 12, and 14 at system startup so that they are reserved exclusively for MariaDB, you must modify the bootloader (GRUB) configuration.
 >🇫🇷  Pour isoler les cœurs 0, 2, 4, 6, 8, 10, 12, 14 au démarrage du système afin qu'ils soient exclusivement réservés à MariaDB, vous devez modifier la configuration du chargeur de démarrage (GRUB).
 
@@ -247,8 +251,9 @@ From now on, the Linux kernel will no longer assign any general tasks to these e
 Do you also want to adjust the CPU performance governor to force these cores to run continuously at their maximum frequency?
 >🇫🇷  Voulez-vous également ajuster le gouverneur de performance des CPU (CPU Governor) pour forcer ces cœurs à tourner en permanence à leur fréquence maximale ?
 
+---
 
-Changing the Governor : 
+#### Changing the Governor : 
 >🇫🇷 Changement du régulateur :
 
 Set to performance (single core): `echo performance | sudo tee /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor`
