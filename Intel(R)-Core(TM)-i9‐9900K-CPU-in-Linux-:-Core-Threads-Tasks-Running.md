@@ -416,11 +416,13 @@ pid 28520's current affinity mask: ff
 
 ----
 
-Test with CPU_Affinity : 
+Test with CPU_Affinity 
 
-Intel(R)-Core(TM)-i9‐9900K-CPU_Affinity_list_0,2,4,6,8,10,12,14_and_1,3,5,7,9,11,13,15
-[<img width="3823" height="2147" alt="Capture d&#39;écran 2026-07-30 172117 - Intel(R)-Core(TM)-i9‐9900K-CPU_Affinity_list_0,2,4,6,8,10,12,14_and_1,3,5,7,9,11,13,15" src="https://github.com/user-attachments/assets/6f642db7-e538-4ecb-adf5-1b4cf806e329" />](https://www.zw3b.net/pub/screens/proxmox/Capture%20d'%c3%a9cran%202026-07-30%20172117%20-%20Intel(R)-Core(TM)-i9%e2%80%909900K-CPU_Affinity_list_0,2,4,6,8,10,12,14_and_1,3,5,7,9,11,13,15.png)
+Intel(R)-Core(TM)-i9‐9900K-CPU_Affinity_list_0,2,4,6,8,10,12,14_and_1,3,5,7,9,11,13,15 :
+
+[<img width="50%" height="50%" alt="Capture d&#39;écran 2026-07-30 172117 - Intel(R)-Core(TM)-i9‐9900K-CPU_Affinity_list_0,2,4,6,8,10,12,14_and_1,3,5,7,9,11,13,15" src="https://github.com/user-attachments/assets/6f642db7-e538-4ecb-adf5-1b4cf806e329" />](https://www.zw3b.net/pub/screens/proxmox/Capture%20d'%c3%a9cran%202026-07-30%20172117%20-%20Intel(R)-Core(TM)-i9%e2%80%909900K-CPU_Affinity_list_0,2,4,6,8,10,12,14_and_1,3,5,7,9,11,13,15.png)
 
 Intel(R)-Core(TM)-i9‐9900K-CPU_Affinity_list_ 8-15_and_0-7 : 
-[<img width="3769" height="910" alt="Capture d&#39;écran 2026-07-30 223225 - Intel(R)-Core(TM)-i9‐9900K-CPU_Affinity_list_ 8-15_and_0-7" src="https://github.com/user-attachments/assets/8480d2fa-e81f-4ec0-a40c-0e4d080b2199" />](https://www.zw3b.net/pub/screens/proxmox/Capture%20d'%c3%a9cran%202026-07-30%20223225%20-%20Intel(R)-Core(TM)-i9%e2%80%909900K-CPU_Affinity_list_%208-15_and_0-7.png)
+
+[<img width="50%" height="50%" alt="Capture d&#39;écran 2026-07-30 223225 - Intel(R)-Core(TM)-i9‐9900K-CPU_Affinity_list_ 8-15_and_0-7" src="https://github.com/user-attachments/assets/8480d2fa-e81f-4ec0-a40c-0e4d080b2199" />](https://www.zw3b.net/pub/screens/proxmox/Capture%20d'%c3%a9cran%202026-07-30%20223225%20-%20Intel(R)-Core(TM)-i9%e2%80%909900K-CPU_Affinity_list_%208-15_and_0-7.png)
 
