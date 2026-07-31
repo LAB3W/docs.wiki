@@ -77,6 +77,7 @@ To maximize performance on the i9-9900K, you need to prevent the Linux scheduler
 
 To properly automate CPU pinning for MariaDB on your Intel Core i9-9900K, using manual `taskset` scripts after the fact is not recommended, as MariaDB’s PID changes with every restart. 
 >🇫🇷  Pour automatiser proprement l'épinglage de MariaDB sur votre Intel Core i9-9900K, l'utilisation de scripts `taskset` manuels après coup n'est pas recommandée car MariaDB change de PID à chaque redémarrage.
+
 The modern, robust approach is to configure affinity directly within Systemd, the Linux service manager. This ensures that pinning is applied automatically as soon as the server starts, without the need for additional scripts.
 >🇫🇷  La méthode moderne et robuste consiste à intégrer l'affinité directement dans Systemd, le gestionnaire de services Linux. De cette manière, l'épinglage est appliqué automatiquement dès le démarrage du serveur, sans aucun script additionnel.
 
@@ -493,27 +494,6 @@ Intel(R)-Core(TM)-i9‐9900K-CPU_Affinity_list_0,2,4,6,8,10,12,14_and_1,3,5,7,9,
 Intel(R)-Core(TM)-i9‐9900K-CPU_Affinity_list_ 8-15_and_0-7 : 
 
 [<img width="50%" height="50%" alt="Capture d&#39;écran 2026-07-30 223225 - Intel(R)-Core(TM)-i9‐9900K-CPU_Affinity_list_ 8-15_and_0-7" src="https://github.com/user-attachments/assets/8480d2fa-e81f-4ec0-a40c-0e4d080b2199" />](https://www.zw3b.net/pub/screens/proxmox/Capture%20d'%c3%a9cran%202026-07-30%20223225%20-%20Intel(R)-Core(TM)-i9%e2%80%909900K-CPU_Affinity_list_%208-15_and_0-7.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
