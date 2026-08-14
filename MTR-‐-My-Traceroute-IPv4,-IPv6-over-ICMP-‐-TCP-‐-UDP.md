@@ -21,9 +21,9 @@ The HTML pages for MTR results are updated every 5 minutes :
 - https://srv.ca.◕‿◕.st/infos/my-traceroute/
 - https://srv.fr.◕‿◕.st/infos/my-traceroute/
 
-<img width="50%" height="50%" alt="Screenshot 2026-08-13 at 13-21-05 MTR SRV-CA TO GATE-FR over TCP 443" src="https://github.com/user-attachments/assets/52e7cf6c-6d23-4b2e-b057-48500468af42" />
+[<img width="50%" height="50%" alt="Screenshot 2026-08-13 at 13-21-05 MTR SRV-CA TO GATE-FR over TCP 443" src="https://github.com/user-attachments/assets/52e7cf6c-6d23-4b2e-b057-48500468af42" />](https://srv.xn--e77hd.xn--hwgz2tba.st/infos/my-traceroute/Screenshot%202026-08-14%20at%2012-52-27%20MTR%20SRV-CA%20TO%20GATE-FR%20over%20TCP%20443.png)
 
-<img width="50%" height="50%" alt="Screenshot 2026-08-13 at 16-57-19 MTR SRV-CA TO HST-FR over TCP 443" src="https://github.com/user-attachments/assets/6aa655b8-ce10-476d-bdc9-f90f309e7fe6" />
+[<img width="50%" height="50%" alt="Screenshot 2026-08-13 at 16-57-19 MTR SRV-CA TO HST-FR over TCP 443" src="https://github.com/user-attachments/assets/6aa655b8-ce10-476d-bdc9-f90f309e7fe6" />](https://srv.xn--e77hd.xn--hwgz2tba.st/infos/my-traceroute/Screenshot%202026-08-14%20at%2012-53-24%20MTR%20SRV-CA%20TO%20HST-FR%20over%20TCP%20443.png)
 
 ```
 @LAB3W/O.Romain.Jaillet-ramey : +33 61621****
