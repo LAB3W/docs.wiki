@@ -10,7 +10,8 @@ J'ai une machine sur mon réseau local ; l'adresse [IPv6 GUA](https://datatracke
 XX::1/64
 ```
 
-A Dedicated Linux Debian.
+
+A Dedicated Linux Debian for my router.
 
 Elle se trouve dans le réseau "`::/56`" suivant : 
 > It is located in the following network "`::/56`":
@@ -21,6 +22,26 @@ IPv6 GUA Network range : 2a01:cb1d:6aa:b4XX:0000:0000:0000:0000-2a01:cb1d:6aa:b4
 ```
 
 [GestióIP](http://www.gestioip.net/) > [IPv4/IPv6 subnet calculator](http://www.gestioip.net/cgi-bin/subnet_calculator.cgi)
+
+---
+
+Pour mon réseau local et interne, je configure cette adresse IPv6 ULA :
+> For my local and internal network, I am configuring this IPv6 ULA address :
+
+```
+ffff::fffd
+```
+Il faut que j'essaie 🫠
+> I have to give it a try 🫠
+
+---
+
+J'installe un RADvD pour avoir la connectivité des liens "`fe80::/64`" de voisinage et pouvoir attraper les annonces du routeur sur mes postes ; 
+> I am setting up RADVD to enable neighbor-link connectivity "`fe80::/64`" and allow my workstations to receive router advertisements ;
+- soit je configure un serveur DHCPv6 (en plus de celui du FAI) pour la configuration des adresses ULA (Unique Locales Addesses) cachées derrière mon NAT ; 
+> - I can either configure a DHCPv6 server (in addition to the ISP's) to assign ULA (Unique Local Address) addresses behind my NAT ;
+- soit je configure les adresses IPv6 manuellement sur mes postes.
+> - or I can configure the IPv6 addresses manually on my workstations.
 
 ---
 
