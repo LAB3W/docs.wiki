@@ -1,14 +1,14 @@
 Pour repartir sur le sujet ; l'IPv6 et les services informatique.
-> To get back to the topic ; IPv6 and IT services.
+> 🇪🇺 To get back to the topic ; IPv6 and IT services.
 
 Exemple de configuration réseau d'une boxe Internet.
-> Example of an internet gateway network configuration.
+> 🇪🇺 Example of an internet gateway network configuration.
 
 Selon moi ; la configuration IPv6 avec la gestion et distribution des adresses ULA (Unique Locales Addresses) GUA (Global Unicast Addresses) doit être celle-ci (permettant d'avoir la même configuration pour toutes les boxes) :
-> In my opinion, the IPv6 configuration—including the management and distribution of ULA (Unique Local Addresses) and GUA (Global Unicast Addresses) should be as follows (allowing for the same configuration across all gateways) :
+> 🇪🇺 In my opinion, the IPv6 configuration—including the management and distribution of ULA (Unique Local Addresses) and GUA (Global Unicast Addresses) should be as follows (allowing for the same configuration across all gateways) :
 
 Une boxe Internet sur mon réseau local ; l'adresse [IPv6 GUA](https://datatracker.ietf.org/doc/html/rfc3587) (Global Unicast Address) est la suivante : 
-> An internet boxe on my local network. ; the [IPv6 GUA](https://datatracker.ietf.org/doc/html/rfc3587) (Global Unicast Address) is as follows :
+> 🇪🇺 An internet boxe on my local network. ; the [IPv6 GUA](https://datatracker.ietf.org/doc/html/rfc3587) (Global Unicast Address) is as follows :
 
 BOX.🇫🇷.◕‿◕.ST
 
@@ -17,10 +17,10 @@ ff00::fff(d-e-f)/56
 ```
 
 La boxe du FAI (La boxe du Fournisseurs d'Accès Internet).
-> The ISP's box (The Internet Service Provider's box).
+> 🇪🇺 The ISP's box (The Internet Service Provider's box).
 
 Elle se trouve dans le réseau "`ff00::/56`" suivant de type MULTICAST :
-> It is located in the following MULTICAST network "`ff00::/56`":
+> 🇪🇺 It is located in the following MULTICAST network "`ff00::/56`":
 
 ```
 IPv6 GUA Network : 2a01:cb1d:6aa:ff00::/56
@@ -32,40 +32,37 @@ IPv6 GUA Network range : 2a01:cb1d:6aa:ff00:0000:0000:0000:0000-2a01:cb1d:6aa:ff
 ---
 
 Cette boxe est la boxe du fournisseur d'accès.
-> This box is the internet service provider's box.
+> 🇪🇺 This box is the internet service provider's box.
  
 
 - Envoie des annonces de voisinages réseaux sur tous les liens "`fe80::/64`" (les ports ethernet de la boxe Internet) appartenant au réseau interne "fe80::/10" du FAI — avec un service RADvD pour la configuration de mon bloc `IPv6::/56` GUA (Global Unicast Addresses).
-> - Sends network neighbor advertisements on all "fe80::/64" links (the internet gateway's Ethernet ports) belonging to the ISP's internal "fe80::/10" network — using a RADvD service to configure my `IPv6::/56` GUA block (Global Unicast Addresses).
+> - 🇪🇺 Sends network neighbor advertisements on all "fe80::/64" links (the internet gateway's Ethernet ports) belonging to the ISP's internal "fe80::/10" network — using a RADvD service to configure my `IPv6::/56` GUA block (Global Unicast Addresses).
 - Configuration de réseaux IPv6::/64 ULA (Unique Local Addresses) en "`fcXX::/64`" pour l'anonymat (par NAT) grâce à un service DHCPv6 et délégation de blocs "IPv6::/64" GUA (Global Unicast Addresses) sur (un) des liens "`fe80::/64`" connectés à la Boxe Internet.
-> - Configuration of IPv6 ULA (Unique Local Address) networks (using the `fcXX::/64` prefix) for anonymity (via NAT) using a DHCPv6 service, and delegation of GUA (Global Unicast Address) blocks (using the `IPv6::/64` prefix) over `fe80::/64` links connected to the internet gateway.
+> - 🇪🇺 Configuration of IPv6 ULA (Unique Local Address) networks (using the `fcXX::/64` prefix) for anonymity (via NAT) using a DHCPv6 service, and delegation of GUA (Global Unicast Address) blocks (using the `IPv6::/64` prefix) over `fe80::/64` links connected to the internet gateway.
 
 Plus haut sur le réseau du FAI ; des blocs "IPv6::/48" GUA sur leur réseau entier "IPv6::/32" ; "IPv6::/20" GUA (Global Unicast Addresses) - Ils peuvent alors déléguer rDNS (reverse DNS IPv6) depuis une de ces machines Internes et authoritaires de leur parc d'adresses IPv6 GUA.
-> Higher up in the ISP's network, there are IPv6 GUA /48 blocks within their overall GUA "IPv6::/32" ; "IPv6::/20" network ; they can then delegate rDNS (IPv6 reverse DNS) from one of these internal, authoritative machines within their IPv6 GUA address space.
+> 🇪🇺 Higher up in the ISP's network, there are IPv6 GUA /48 blocks within their overall GUA "IPv6::/32" ; "IPv6::/20" network ; they can then delegate rDNS (IPv6 reverse DNS) from one of these internal, authoritative machines within their IPv6 GUA address space.
 
 Et cela en configurant au moins 1 serveur DNS délégué ayant pour IPv6 GUA une IPv6 interne au réseau personnel du client et donc du FAI faisant authorité.
-> This is achieved by configuring at least one delegated DNS server with a GUA IPv6 address that is internal to the client's and thus the authoritative ISP's network.
+> 🇪🇺 This is achieved by configuring at least one delegated DNS server with a GUA IPv6 address that is internal to the client's and thus the authoritative ISP's network.
 
 - Configuration via la boxe du FAI.
-> Configuration via the internet service provider's box.
+> 🇪🇺 Configuration via the internet service provider's box.
 - Configuration d'un serveur DNS délégué pour un bloc "IPv6::/56" client.
-> Configuring a delegated DNS server for a client IPv6 /56 block.
+> 🇪🇺 Configuring a delegated DNS server for a client IPv6 /56 block.
 
 - Ajout d'un nom de serveur NS délégué pour votre bloc IPv6::/56 : "**myserverdns.mydomain.tld**" 
-> - Adding a delegated NS server name for your IPv6::/56 block : "**myserverdns.mydomain.tld**"
+> - 🇪🇺 Adding a delegated NS server name for your IPv6::/56 block : "**myserverdns.mydomain.tld**"
 
 Qui ajouterait la ligne ci-dessous sur leur serveur DNS de FAI faisant autorité.
-> Who would add the line below to their authoritative ISP DNS server.
+> 🇪🇺 Who would add the line below to their authoritative ISP DNS server.
 
 ```dns
 f.f.a.a.6.0.d.1.b.c.1.0.a.2.ip6.arpa.  NS  myserverdns.mydomain.tld.
 ```
 
-
-
-
 `myserverdns.mydomain.tld` doit être dans la plage d'adresses IPv6 GUA client : `2a01:cb1d:06aa:ff00:0000:0000:0000:0000-2a01:cb1d:06aa:ffff:ffff:ffff:ffff:ffff`
-> `myserverdns.mydomain.tld` must be within the client IPv6 GUA address range : `2a01:cb1d:06aa:ff00:0000:0000:0000:0000-2a01:cb1d:06aa:ffff:ffff:ffff:ffff:ffff`
+> 🇪🇺 `myserverdns.mydomain.tld` must be within the client IPv6 GUA address range : `2a01:cb1d:06aa:ff00:0000:0000:0000:0000-2a01:cb1d:06aa:ffff:ffff:ffff:ffff:ffff`
 
 ---
 
