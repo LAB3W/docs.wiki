@@ -10,7 +10,8 @@ Selon moi ; la configuration IPv6 avec la gestion et distribution des adresses U
 Une boxe Internet sur mon réseau local ; l'adresse [IPv6 GUA](https://datatracker.ietf.org/doc/html/rfc3587) (Global Unicast Address) est la suivante : 
 > 🇪🇺 An internet boxe on my local network. ; the [IPv6 GUA](https://datatracker.ietf.org/doc/html/rfc3587) (Global Unicast Address) is as follows :
 
-BOX.🇫🇷.◕‿◕.ST
+[BOX.🇫🇷.◕‿◕.ST](http://192.168.1.1)
+
 
 ```
 ff00::fff(d-e-f)/56
