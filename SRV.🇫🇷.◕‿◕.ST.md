@@ -1,8 +1,8 @@
 Pour repartir sur le sujet ; l'IPv6 et les services informatique.
-> To get back to the topic ; IPv6 and IT services.
+> 🇪🇺 To get back to the topic ; IPv6 and IT services.
 
 J'ai une machine sur mon réseau local ; l'adresse [IPv6 GUA](https://datatracker.ietf.org/doc/html/rfc3587) (Global Unicast Address) est la suivante : 
-> I have a machine on my local network ; the [IPv6 GUA](https://datatracker.ietf.org/doc/html/rfc3587) (Global Unicast Address) is as follows :
+> 🇪🇺 I have a machine on my local network ; the [IPv6 GUA](https://datatracker.ietf.org/doc/html/rfc3587) (Global Unicast Address) is as follows :
 
 [SRV.🇫🇷.◕‿◕.ST](https://srv.xn--j77hya.xn--hwgz2tba.st/) / [infos](https://srv.xn--j77hya.xn--hwgz2tba.st/infos/) /
 
@@ -10,10 +10,10 @@ J'ai une machine sur mon réseau local ; l'adresse [IPv6 GUA](https://datatracke
 XX:1AB3::1/70
 ```
 
-A Dedicated Linux Debian Proxmox Load-balancing Virtual Machine Services.
+> 🇪🇺 A Dedicated Linux Debian Proxmox Load-balancing Virtual Machine Services.
 
 Elle se trouve dans le réseau "`XX:1800::/70`" suivant : 
-> It is located in the following network "`XX:1800::/70`":
+> 🇪🇺 It is located in the following network "`XX:1800::/70`":
 
 ```
 IPv6 GUA Network : 2a01:cb1d:6aa:b400:1800::/70
@@ -23,27 +23,27 @@ IPv6 GUA Network range : 2a01:cb1d:6aa:b400:1800:0000:0000:0000-2a01:cb1d:6aa:b4
 [GestióIP](http://www.gestioip.net/) > [IPv4/IPv6 subnet calculator](http://www.gestioip.net/cgi-bin/subnet_calculator.cgi)
 
 En sachant que mon routeur internet personnel ; un Linux est aussi dans le même réseau "`XX00::/64`" avec l'adresse IPv6 suivante : 
-> Knowing that my personal internet router ; a Linux machine, is also on the same network "`XX00::/64`" with the following IPv6 address:
+> 🇪🇺 Knowing that my personal internet router ; a Linux machine, is also on the same network "`XX00::/64`" with the following IPv6 address:
 
 ```
 2a01:cb1d:6aa:b400::1/64
 ```
 
 Selon les Recommandations des RFC sur le sujet quels services "réseaux" et aux quels endroits installeriez-vous tel ou tel services ?
-> According to the RFC Recommendations on the subject, which "network" services and in which locations would you install the services an one place, rather than another ?
+> 🇪🇺 According to the RFC Recommendations on the subject, which "network" services and in which locations would you install the services an one place, rather than another ?
 
 [IANA](https://www.iana.org) / [IPv6 Address Space](https://www.iana.org/assignments/ipv6-address-space/ipv6-address-space.xhtml) (Last Updated 2025-10-23), [IPv6 Global Unicast Address Space](https://www.iana.org/assignments/ipv6-unicast-address-assignments/ipv6-unicast-address-assignments.xhtml) (Last Updated 2025-10-10), [Internet Protocol Version 6 (IPv6) Parameters](https://www.iana.org/assignments/ipv6-parameters/ipv6-parameters.xhtml) (Last Updated 2025-12-24), [IPv6 Multicast Address Space](-) (Last Updated 2026-04-07), [Internet Control Message Protocol version 6 (ICMPv6) Parameters](https://www.iana.org/assignments/icmpv6-parameters/icmpv6-parameters.xhtml) (Last Updated 2026-04-17), [IPv6 Neighbor Discovery Option Formats](https://www.iana.org/assignments/icmpv6-parameters/icmpv6-parameters.xhtml#icmpv6-parameters-5).
 
 J'ai installé 3 VMs (Virtuelle Machines), un Windows Serveur 2007 (qui plante ^^) et 2 Linux pour répartir des services tels que des "serveurs d'arrière plan" de type web et autres..
-> I installed 3 VMs (Virtual Machines), a Windows Server 2007 (which crashes ^^) and 2 Linux machines to distribute services such as web "backends" and others.
+> 🇪🇺 I installed 3 VMs (Virtual Machines), a Windows Server 2007 (which crashes ^^) and 2 Linux machines to distribute services such as web "backends" and others.
 
 ---
 
 Je détaille bientôt ; À plus.
-> I'll give you more details soon ; see you later.
+> 🇪🇺 I'll give you more details soon ; see you later.
 
 Déjà, il me faut de la musique à la maison disponible rapidement.
-> First, I need music at home that's readily available.
+> 🇪🇺 First, I need music at home that's readily available.
 
 #### My ZW3B's LAB3W :-: The Web Radio
 
@@ -55,7 +55,7 @@ Déjà, il me faut de la musique à la maison disponible rapidement.
   * [https://📻.🇫🇷.◕‿◕.st/reggae](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/reggae.ogg)
 
 Pour interagir depuis mon poste Windows sur les radios "ambiante", j'utilise Winamp ou Mixxx pour activer le direct, changer la musique quand je suis là  ; mais je n'ai pas essayer sur la version LiquidSoap 2.4 de configurer les entrées et les authorizations d'utilsateurs.
-> To interact from my Windows machine with "ambient" radios, I use Winamp or Mixxx to activate live, change the music when I am there ; but I have not tried on LiquidSoap version 2.4 to configure the inputs and user authorizations.
+> 🇪🇺 To interact from my Windows machine with "ambient" radios, I use Winamp or Mixxx to activate live, change the music when I am there ; but I have not tried on LiquidSoap version 2.4 to configure the inputs and user authorizations.
 
 @+
 
