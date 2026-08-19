@@ -7,7 +7,6 @@ Exemple de configuration réseau d'une boxe Internet.
 In my opinion, the IPv6 configuration including the management and distribution of GUA (Global Unicast Addresses) should be as follows (allowing for the same configuration across all gateways) :
 > Selon moi ; la configuration IPv6 avec la gestion et distribution des addressses GUA (Global Unicats Addresses) doit être celle-ci (permettant d'avoir la même configration pour toutes les boxes) :
 
-
 Une boxe Internet sur mon réseau local ; l'adresse [IPv6 GUA](https://datatracker.ietf.org/doc/html/rfc3587) (Global Unicast Address) est la suivante : 
 > An internet boxe on my local network. ; the [IPv6 GUA](https://datatracker.ietf.org/doc/html/rfc3587) (Global Unicast Address) is as follows :
 
@@ -17,7 +16,7 @@ BOX.🇫🇷.◕‿◕.ST
 00ff::ffff/56
 ```
 
-A Dedicated Linux Debian Proxmox Load-balancing Virtual Machine Services.
+The internet service provider's box.
 
 Elle se trouve dans le réseau "`ff00::/56`" suivant : 
 > It is located in the following network "`ff00::/56`":
