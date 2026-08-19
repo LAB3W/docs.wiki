@@ -16,7 +16,8 @@ BOX.🇫🇷.◕‿◕.ST
 ff00::fff(d-e-f)/56
 ```
 
-The internet service provider's box.
+La boxe du FAI (La boxe du Fournisseurs d'Accès Internet).
+> The ISP's box (The Internet Service Provider's box).
 
 Elle se trouve dans le réseau "`ff00::/56`" suivant de type MULTICAST :
 > It is located in the following MULTICAST network "`ff00::/56`":
