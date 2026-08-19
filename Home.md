@@ -106,8 +106,9 @@ Moonlight GPS SafeSpaceLanding 🚩
 
 ---
 
-🇪🇺 To begin with, I would like to share my expertise with you (the programmers) regarding the configuration of international networks for IPv6 (Internet Protocol version 6). Specifically, I will cover the optimal configuration for utilizing the [IPv6 Multicast Addresses Space](https://www.iana.org/assignments/ipv6-multicast-addresses) within your applications, ensuring maximum network-level security while simultaneously enhancing visibility within the local environment IPv6.
-> 🇫🇷 Pour commencer je vais vous faire, à vous (les programmeurs) un don sur mes connaissances dans la configuration des réseaux Internationnaux pour Protocole de communication en version 6, l'IPv6 et de sa configuration la plus adapté pour utiliser l'[IPv6 Multicast Addresses Space](https://www.iana.org/assignments/ipv6-multicast-addresses) depuis nos/vos applications pour quelles soient les mieux sécurisées au niveau du réseau et en même temps plus visible dans l'environnement IPv6 local.
+🇪🇺 To begin with, I would like to share my expertise with you (the programmers) regarding the configuration of international networks for IPv6 (Internet Protocol version 6). Specifically, I will cover the optimal configuration for utilizing the [IPv6 Multicast Addresses Space](https://www.iana.org/assignments/ipv6-multicast-addresses) within your applications, ensuring maximum network-level security while simultaneously enhancing visibility within the local environment IPv6 ; [RFC 7346: IPv6 Multicast Address Scopes](https://www.rfc-editor.org/info/rfc7346/).
+
+> 🇫🇷 Pour commencer je vais vous faire, à vous (les programmeurs) un don sur mes connaissances dans la configuration des réseaux Internationaux pour Protocole de communication en version 6, l'IPv6 et de sa configuration la plus adapté pour utiliser l'[Espace d'adressage de multidiffusion IPv6](https://www.iana.org/assignments/ipv6-multicast-addresses) depuis nos/vos applications pour quelles soient les mieux sécurisées au niveau du réseau et en même temps plus visible dans l'environnement IPv6 local ; [RFC 7346: Portées des adresses de multidiffusion IPv6](https://www.rfc-editor.org/info/rfc7346/).
 
 ### Last Network's Pages 🤠 on my GitHub !
 
