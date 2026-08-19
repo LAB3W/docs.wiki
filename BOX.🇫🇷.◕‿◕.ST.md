@@ -10,17 +10,28 @@ Selon moi ; la configuration IPv6 avec la gestion et distribution des adresses U
 Une boxe Internet sur mon réseau local ; l'adresse [IPv6 ULA](https://datatracker.ietf.org/doc/html/rfc4193) (Unique Local IPv6 Unicast Addresses) est la suivante : 
 > 🇪🇺 An internet boxe on my local network ; the [IPv6 ULA](https://datatracker.ietf.org/doc/html/rfc4193) (Unique Local IPv6 Unicast Addresses) is as follows :
 
-[BOX.LOC.🇫🇷.ISP.TLD](http://[ff00::fffe]) → IPv6 : http://[ff00::fffe] + IPv4 : [http://192.168.1.1](http://192.168.1.1)
-
-```
-ff00::fff(d-e-f)/56
-```
+[BOX.LOC.🇫🇷.ISP.TLD](http://[fe00::fffe]) → IPv6 : http://[fe00::fffe] + IPv4 : [http://192.168.1.1](http://192.168.1.1)
 
 La boxe du FAI (La boxe du Fournisseurs d'Accès Internet).
 > 🇪🇺 The ISP's box (The Internet Service Provider's box).
 
-Elle se trouve dans le réseau "`ff00::/56`" suivant de type MULTICAST :
-> 🇪🇺 It is located in the following MULTICAST network "`ff00::/56`":
+```
+fe00::fff(d-e-f)/7
+```
+
+Cette adresse IPv6 ULA est de type MULTICAST.
+> 🇪🇺 This ULA IPv6 address is of the multicast type.
+
+Elle appartient au réseau suivant : 
+> 🇪🇺 It belongs to the following network :
+
+```
+IPv6 ULA Network : fe00::/7
+IPv6 ULA Network range : fe00:0000:0000:0000:0000:0000:0000:0000-ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff
+```
+
+Elle me distribue et configure un bloc d'IPv6 GUA "`XX00::/56`" suivant de type GUA-MULTICAST :
+> 🇪🇺 It assigns and configures a block of IPv6 GUAs (`XX00::/56`) of the GUA-MULTICAST type for me:
 
 ```
 IPv6 GUA Network : 2a01:cb1d:6aa:ff00::/56
@@ -34,7 +45,6 @@ IPv6 GUA Network range : 2a01:cb1d:6aa:ff00:0000:0000:0000:0000-2a01:cb1d:6aa:ff
 Cette boxe est la boxe du fournisseur d'accès.
 > 🇪🇺 This box is the internet service provider's box.
  
-
 - Envoie des annonces de voisinages réseaux sur tous les liens "`fe80::/64`" (les ports ethernet de la boxe Internet) appartenant au réseau interne "fe80::/10" du FAI — avec un service RADvD pour la configuration de mon bloc `IPv6::/56` GUA (Global Unicast Addresses).
 > - 🇪🇺 Sends network neighbor advertisements on all "fe80::/64" links (the internet gateway's Ethernet ports) belonging to the ISP's internal "fe80::/10" network — using a RADvD service to configure my `IPv6::/56` GUA block (Global Unicast Addresses).
 - Configuration de réseaux IPv6::/64 ULA (Unique Local Addresses) en "`fcXX::/64`" pour l'anonymat (par NAT) grâce à un service DHCPv6 et délégation de blocs "IPv6::/64" GUA (Global Unicast Addresses) sur (un) des liens "`fe80::/64`" connectés à la Boxe Internet.
