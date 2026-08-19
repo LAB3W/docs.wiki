@@ -106,8 +106,8 @@ Moonlight GPS SafeSpaceLanding 🚩
 
 ---
 
-To begin with, I am going to share with you—the programmers—my knowledge regarding the configuration of international networks for IPv6 (Internet Protocol version 6).
-> Pour commencer je vais vous faire, à vous (les programmeurs) un don sur mes connaissances dans la configuration des réseaux Internationnaux pour Protocole de communication en version 6, l'IPv6.
+To begin with, I am going to share with you—the programmers—my expertise regarding the configuration of international networks for IPv6 (Internet Protocol version 6) and the setup best suited for utilizing the [IPv6 Multicast Addresses Space](https://www.iana.org/assignments/ipv6-multicast-addresses) within our (and your) applications.
+> Pour commencer je vais vous faire, à vous (les programmeurs) un don sur mes connaissances dans la configuration des réseaux Internationnaux pour Protocole de communication en version 6, l'IPv6 et de sa configuration la plus adapté pour utiliser l'[IPv6 Multicast Addresses Space](https://www.iana.org/assignments/ipv6-multicast-addresses) depuis nos/vos applications.
 
 ### Last Network's Pages 🤠 on my GitHub !
 
