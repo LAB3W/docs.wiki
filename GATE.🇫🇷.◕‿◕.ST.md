@@ -19,3 +19,7 @@ Elle se trouve dans le réseau "`::/56`" suivant :
 IPv6 GUA Network : 2a01:cb1d:6aa:b4XX::/64
 IPv6 GUA Network range : 2a01:cb1d:6aa:b4XX:0000:0000:0000:0000-2a01:cb1d:6aa:b4XX:ffff:ffff:ffff:ffff
 ```
+
+[GestióIP](http://www.gestioip.net/) > [IPv4/IPv6 subnet calculator](http://www.gestioip.net/cgi-bin/subnet_calculator.cgi)
+
+🙂
