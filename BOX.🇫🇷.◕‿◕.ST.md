@@ -45,12 +45,18 @@ Plus haut sur le réseau du FAI ; des blocs "IPv6::/48" GUA sur leur réseau ent
 Et cela en configurant au moins 1 serveur DNS délégué ayant pour IPv6 GUA une IPv6 interne au réseau personnel du client et donc du FAI faisant authorité.
 > This is achieved by configuring at least one delegated DNS server with a GUA IPv6 address that is internal to the client's and thus the authoritative ISP's network.
 
-Exemple de configuration d'un serveur DNS délégué pour un bloc "IPv6::/56" client — Sur le server DNS du FAi faisant authorité :
-> Example configuration of a delegated DNS server for a client "IPv6::/56" block — On the authoritative ISP DNS server :
+- Configuration via la boxe du FAI.
+> Configuration via the internet service provider's box.
+- Configuration d'un serveur DNS délégué pour un bloc "IPv6::/56" client.
+> Configuring a delegated DNS server for a client IPv6 /56 block.
 
 ```dns
 f.f.a.a.6.0.d.1.b.c.1.0.a.2.ip6.arpa.  NS  myserverdns.mydomain.tld
 ```
+
+Qui ajouterait la ligne du dessus sur leur serveur DNS de FAI faisant autorité.
+> Who would add the line above to their authoritative ISP DNS server.
+
 
 `myserverdns.mydomain.tld` doit être dans la plage d'adresses IPv6 GUA client : `2a01:cb1d:06aa:ff00:0000:0000:0000:0000-2a01:cb1d:06aa:ffff:ffff:ffff:ffff:ffff`
 > `myserverdns.mydomain.tld` must be within the client IPv6 GUA address range : `2a01:cb1d:06aa:ff00:0000:0000:0000:0000-2a01:cb1d:06aa:ffff:ffff:ffff:ffff:ffff`
