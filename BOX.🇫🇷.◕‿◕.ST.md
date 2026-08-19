@@ -1,8 +1,15 @@
 Pour repartir sur le sujet ; l'IPv6 et les services informatique.
 > To get back to the topic ; IPv6 and IT services.
 
-J'ai une boxe Internet sur mon réseau local ; l'adresse [IPv6 GUA](https://datatracker.ietf.org/doc/html/rfc3587) (Global Unicast Address) est la suivante : 
-> I have an internet boxe on my local network. ; the [IPv6 GUA](https://datatracker.ietf.org/doc/html/rfc3587) (Global Unicast Address) is as follows :
+Exemple de configuration réseau d'une boxe Internet.
+> Example of an internet gateway network configuration.
+
+In my opinion, the IPv6 configuration including the management and distribution of GUA (Global Unicast Addresses) should be as follows (allowing for the same configuration across all gateways) :
+> Selon moi ; la configuration IPv6 avec la gestion et distribution des addressses GUA (Global Unicats Addresses) doit être celle-ci (permettant d'avoir la même configration pour toutes les boxes) :
+
+
+Une boxe Internet sur mon réseau local ; l'adresse [IPv6 GUA](https://datatracker.ietf.org/doc/html/rfc3587) (Global Unicast Address) est la suivante : 
+> An internet boxe on my local network. ; the [IPv6 GUA](https://datatracker.ietf.org/doc/html/rfc3587) (Global Unicast Address) is as follows :
 
 BOX.🇫🇷.◕‿◕.ST
 
