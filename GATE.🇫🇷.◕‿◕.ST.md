@@ -35,7 +35,11 @@ Pour la passerelle de mon réseau local et interne, je configure cette adresse I
 ffff::fffd/7
 ```
 
-Of Type : MULTICAST
+Cette adresse IPv6 ULA est de type MULTICAST.
+> This ULA IPv6 address is of the multicast type.
+
+Elle appartient au réseau suivant : 
+> It belongs to the following network :
 
 ```
 IPv6 ULA Network : fe00::/7
