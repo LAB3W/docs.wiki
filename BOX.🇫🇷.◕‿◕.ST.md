@@ -42,6 +42,9 @@ Cette boxe est la boxe du fournisseur d'accès.
 Plus haut sur le réseau du FAI ; des blocs "IPv6::/48" GUA sur leur réseau entier "IPv6::/32" ; "IPv6::/20" GUA (Global Unicast Addresses) - Ils peuvent alors déléguer rDNS (reverse DNS IPv6) depuis une de ces machines Internes et authoritaires de leur parc d'adresses IPv6 GUA.
 > Higher up in the ISP's network, there are IPv6 GUA /48 blocks within their overall GUA "IPv6::/32" ; "IPv6::/20" network ; they can then delegate rDNS (IPv6 reverse DNS) from one of these internal, authoritative machines within their IPv6 GUA address space.
 
+Et cela en configurant au moins 1 serveur DNS délégué ayant pour IPv6 GUA une IPv6 interne au réseau personnel du client et donc du FAI faisant authorité.
+> This is achieved by configuring at least one delegated DNS server with a GUA IPv6 address that is internal to the client's and thus the authoritative ISP's network.
+
 ---
 
 #### 🤠 XX::1/64 [GATE.🇫🇷.◕‿◕.ST](https://github.com/LAB3W/docs/wiki/GATE.%F0%9F%87%AB%F0%9F%87%B7.%E2%97%95%E2%80%BF%E2%97%95.ST) -- MY ROUTER
