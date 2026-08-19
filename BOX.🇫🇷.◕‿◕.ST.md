@@ -39,8 +39,8 @@ Cette boxe est la boxe du fournisseur d'accès.
 - Configuration de réseaux IPv6::/64 ou délégation du bloc entier "IPv6::/56" sur un des liens connectés à la Boxe Internet.
 > - Configuration of IPv6 /64 networks or delegation of the entire "IPv6 /56" block to one of the links connected to the internet gateway.
 
-Plus haut sur le réseau du FAI ; des blocs "IPv6::/48" GUA sur leurs réseaux "IPv6::/32" GUA (Global Unicast Addresses).
-> Higher up in the ISP's network: "IPv6::/48" GUA blocks within their "IPv6::/32" GUA networks (Global Unicast Addresses).
+Plus haut sur le réseau du FAI ; des blocs "IPv6::/48" GUA sur leur réseau entier "IPv6::/32" GUA (Global Unicast Addresses) - Ils peuvent alors déléguer rDNS (reverse DNS IPv6) depuis une de ces machines Internes et authoritaires de leur parc d'adresses IPv6 GUA.
+> Higher up in the ISP's network, there are IPv6 GUA /48 blocks within their overall IPv6 GUA /32 network; they can then delegate rDNS (IPv6 reverse DNS) from one of these internal, authoritative machines within their IPv6 GUA address space.
 
 ---
 
