@@ -106,6 +106,17 @@ Moonlight GPS SafeSpaceLanding 🚩
 
 ---
 
+To begin with, I am going to share with you—the programmers—my knowledge regarding the configuration of international networks for IPv6 (Internet Protocol version 6).
+> Pour commencer je vais vous faire, à vous (les programmeurs) un don sur mes connaissances dans la configuration des réseaux Internationnaux pour Protocole de communication en version 6, l'IPv6.
+
+### Last Network's Pages 🤠 on my GitHub !
+
+- MY ISP's BOX : [BOX.🇫🇷.◕‿◕.ST](https://github.com/LAB3W/docs/wiki/BOX.%F0%9F%87%AB%F0%9F%87%B7.%E2%97%95%E2%80%BF%E2%97%95.ST) `00FF::FFFF/56` 
+- MY ROUTER : [GATE.🇫🇷.◕‿◕.ST](https://github.com/LAB3W/docs/wiki/GATE.%F0%9F%87%AB%F0%9F%87%B7.%E2%97%95%E2%80%BF%E2%97%95.ST)  `XX::1/64`
+- AN SERVER : [SRV.🇫🇷.◕‿◕.ST](https://github.com/LAB3W/docs/wiki/SRV.%F0%9F%87%AB%F0%9F%87%B7.%E2%97%95%E2%80%BF%E2%97%95.ST) `XX:1AB3::1/70` 
+
+> To get back to the topic ; IPv6 and IT services.
+
 ### Networks
 
 🌐 [¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Network](https://howto.zw3b.fr/linux/reseaux/), [🇫🇷 Configure a Linux workstation and/or router for internet browsing](https://howto.zw3b.fr/linux/reseaux/configurer-un-poste-linux-pour-naviguer-sur-internet) ([Translate Page](https://howto-zw3b-fr.translate.goog/linux/reseaux/configurer-un-poste-linux-pour-naviguer-sur-internet?t=dark&_x_tr_sl=fr&_x_tr_tl=en&_x_tr_hl=auto)).
@@ -176,16 +187,6 @@ dns.xn--j77hya.xn--hwgz2tba.st has IPv6 address 2a01:cb1d:6aa:b400:1ab3::1
   * [https://flows.zw3b.fr/radio](https://flows.zw3b.fr/radio) → ~~[https://📻.🇨🇦.◕‿◕.st/radio](https://xn--xu8h.xn--e77hd.xn--hwgz2tba.st/radio)~~
   * [https://📻.🇫🇷.◕‿◕.st/listen](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/listen.ogg)
   * [https://📻.🇫🇷.◕‿◕.st/reggae](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/reggae.ogg)
-
----
-
-### Last Network's Pages 🤠 on my GitHub !
-
-- MY ISP's BOX : [BOX.🇫🇷.◕‿◕.ST](https://github.com/LAB3W/docs/wiki/BOX.%F0%9F%87%AB%F0%9F%87%B7.%E2%97%95%E2%80%BF%E2%97%95.ST) `00FF::FFFF/56` 
-- MY ROUTER : [GATE.🇫🇷.◕‿◕.ST](https://github.com/LAB3W/docs/wiki/GATE.%F0%9F%87%AB%F0%9F%87%B7.%E2%97%95%E2%80%BF%E2%97%95.ST)  `XX::1/64`
-- AN SERVER : [SRV.🇫🇷.◕‿◕.ST](https://github.com/LAB3W/docs/wiki/SRV.%F0%9F%87%AB%F0%9F%87%B7.%E2%97%95%E2%80%BF%E2%97%95.ST) `XX:1AB3::1/70` 
-
-> To get back to the topic ; IPv6 and IT services.
 
 ---
 
