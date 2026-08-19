@@ -22,7 +22,7 @@ Elle se trouve dans le réseau "`ff00::/56`" suivant de type MULTICAST :
 > It is located in the following MULTICAST network "`ff00::/56`":
 
 ```
-IPv6 GUA Network : 2a01:cb1d:6aa:ff00:/56
+IPv6 GUA Network : 2a01:cb1d:6aa:ff00::/56
 IPv6 GUA Network range : 2a01:cb1d:6aa:ff00:0000:0000:0000:0000-2a01:cb1d:6aa:ffff:ffff:ffff:ffff:ffff
 ```
 
