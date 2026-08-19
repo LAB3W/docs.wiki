@@ -13,13 +13,13 @@ Une boxe Internet sur mon réseau local ; l'adresse [IPv6 GUA](https://datatrack
 BOX.🇫🇷.◕‿◕.ST
 
 ```
-00ff::ffff/56
+ff00::fff(d-e-f)/56
 ```
 
 The internet service provider's box.
 
-Elle se trouve dans le réseau "`ff00::/56`" suivant : 
-> It is located in the following network "`ff00::/56`":
+Elle se trouve dans le réseau "`ff00::/56`" suivant de type MULTICAST :
+> It is located in the following MULTICAST network "`ff00::/56`":
 
 ```
 IPv6 GUA Network : 2a01:cb1d:6aa::/56
@@ -38,6 +38,9 @@ Cette boxe est la boxe du fournisseur d'accès.
 > - Sends network neighbor advertisements on all "fe80::/64" links (the internet gateway's Ethernet ports) belonging to the ISP's internal "fe80::/10" network—using a RADvD service to configure my `IPv6::/56` GUA block.
 - Configuration de réseaux IPv6::/64 ou délégation du bloc entier IPv6::/56 sur un des liens connectés à la Boxe Internet.
 > - Configuration of IPv6 /64 networks or delegation of the entire IPv6 /56 block to one of the links connected to the internet gateway.
+
+Plus haut sur le réseau du FAI ; il devrait y avoir un "module IP fffe" 
+
 
 ---
 
