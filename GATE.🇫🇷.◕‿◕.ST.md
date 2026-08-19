@@ -29,8 +29,16 @@ Pour mon réseau local et interne, je configure cette adresse IPv6 ULA :
 > For my local and internal network, I am configuring this IPv6 ULA address :
 
 ```
-ffff::fffd
+ffff::fffd/7
 ```
+
+Of Type : MULTICAST
+
+```
+IPv6 ULA Network : fe00::/7
+IPv6 ULA Network range : fe00:0000:0000:0000:0000:0000:0000:0000-ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff
+```
+
 Il faut que j'essaie 🫠
 > I have to give it a try 🫠
 
