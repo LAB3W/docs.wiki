@@ -10,8 +10,8 @@ J'ai une machine sur mon réseau local ; l'adresse [IPv6 GUA](https://datatracke
 XX::1/64
 ```
 
-Un serveur dédié Linux Debian pour my routeur - ou - installer un routeur OpenSource.
-> 🇪🇺 A Dedicated Linux Debian for my router - or - install a OpenSource router.
+Un serveur dédié [GNU/Linux Debian](https://www.debian.org) pour mon routeur - ou - installer un routeur matériel de type OpenSource ([MikroTik](https://mikrotik.com/software) [RouterOS](https://lafibre.info/mikrotik/) - [docs](https://help.mikrotik.com/docs/spaces/ROS/pages/328059/RouterOS)).
+> 🇪🇺 A Dedicated Linux Debian for my router - or – install an open-source hardware router (such as [MikroTik](https://mikrotik.com/software) [RouterOS](https://lafibre.info/mikrotik/) – [docs](https://help.mikrotik.com/docs/spaces/ROS/pages/328059/RouterOS)).
 
 Elle se trouve dans le réseau "`::/56`" suivant : 
 > 🇪🇺 It is located in the following network "`::/56`":
