@@ -31,6 +31,11 @@ Comme le ferait un FAI ; je configure mon propre réseau interne.
 Pour la passerelle de mon réseau local et interne, je configure cette adresse IPv6 ULA (Unique Locales Addesses) :
 > 🇪🇺 For the gateway of my local and internal network, I am configuring this ULA (Unique Locales Addesses) IPv6 address :
 
+Pour ma passerelle internet sur mon réseau local ; l'adresse [IPv6 ULA](https://datatracker.ietf.org/doc/html/rfc4193) (Unique Local IPv6 Unicast Addresses) est la suivante : 
+> 🇪🇺 An internet gateway on my local network ; the [IPv6 ULA](https://datatracker.ietf.org/doc/html/rfc4193) (Unique Local IPv6 Unicast Addresses) is as follows :
+
+[GATE.LOC.🇫🇷.◕‿◕.ST](http://[ffff::fffd]) → IPv6 : http://[ffff::fffd] + IPv4 : [http://192.168.1.254](http://192.168.1.254)
+
 ```
 ffff::fffd/7
 ```
