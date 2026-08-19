@@ -31,17 +31,17 @@ I'm going to look into adding the scripts/pages from the GitHub projects to the 
 
 ---
 
-* [SRV.🇨🇦.◕‿◕.ST](https://srv.xn--e77hd.xn--hwgz2tba.st/) `::1/64`
+* [SRV.🇨🇦.◕‿◕.ST](https://srv.xn--e77hd.xn--hwgz2tba.st/) `::1/64` →
 Dedicated [Linux Debian](https://www.debian.org/) [Proxmox VM Server](https://www.proxmox.com/) with connection [ASN 16276](https://www.peeringdb.com/asn/16276) [OVHCloud](https://www.ovhcloud.com/) in Montreal (CA), Canada (UTC-4) for Load-balancing Virtual Machine Services.
-* [GATE.🇫🇷.◕‿◕.ST](https://gate.xn--j77hya.xn--hwgz2tba.st/) `::1/56` : Dedicated [Linux Debian](https://www.debian.org/) with connection [ASN 3215](https://www.peeringdb.com/asn/3215) [Orange S.A.](https://wholesale.orange.com/france/fr/) in Valdeblore (FR), France (UTC+1) for routing services.
-* [SRV.🇫🇷.◕‿◕.ST](https://srv.xn--j77hya.xn--hwgz2tba.st/) `::1/70` Dedicated [Linux Debian](https://www.debian.org/) [Proxmox VM Server](https://www.proxmox.com/) with connection [ASN 3215](https://www.peeringdb.com/asn/3215) [Orange S.A.](https://wholesale.orange.com/france/fr/) in Valdeblore (FR), France (UTC+1) for Load-balancing Virtual Machine Services.
-* [HST.🇫🇷.◕‿◕.ST](https://hst.xn--j77hya.xn--hwgz2tba.st/) `::1/128`
+* [GATE.🇫🇷.◕‿◕.ST](https://gate.xn--j77hya.xn--hwgz2tba.st/) `::1/56` → Dedicated [Linux Debian](https://www.debian.org/) with connection [ASN 3215](https://www.peeringdb.com/asn/3215) [Orange S.A.](https://wholesale.orange.com/france/fr/) in Valdeblore (FR), France (UTC+1) for routing services.
+* [SRV.🇫🇷.◕‿◕.ST](https://srv.xn--j77hya.xn--hwgz2tba.st/) `::1/70` → Dedicated [Linux Debian](https://www.debian.org/) [Proxmox VM Server](https://www.proxmox.com/) with connection [ASN 3215](https://www.peeringdb.com/asn/3215) [Orange S.A.](https://wholesale.orange.com/france/fr/) in Valdeblore (FR), France (UTC+1) for Load-balancing Virtual Machine Services.
+* [HST.🇫🇷.◕‿◕.ST](https://hst.xn--j77hya.xn--hwgz2tba.st/) `::1/128` → 
 [Linux Debian](https://www.debian.org/) [Hostinger](https://www.hostinger.com/) KVM for connection testing [ASN 47583](https://www.peeringdb.com/asn/47583) in Paris (FR), France (UTC+1).
-* [VPS.🇩🇪.IP❤10.WS](https://vps.xn--h77hc.xn--ip10-mw4b.ws/) `::1/128`
+* [VPS.🇩🇪.IP❤10.WS](https://vps.xn--h77hc.xn--ip10-mw4b.ws/) `::1/128` → 
 [Linux Debian](https://www.debian.org/) [OVHCloud](https://www.ovhcloud.com/) VPS for connection testing [ASN 16276](https://www.peeringdb.com/asn/16276) in Frankfurt (DE), Germany (UTC+1).
-* [VPS.🇬🇧.IP❤10.WS](https://vps.xn--f77hja.xn--ip10-mw4b.ws/) `::1/128`
+* [VPS.🇬🇧.IP❤10.WS](https://vps.xn--f77hja.xn--ip10-mw4b.ws/) `::1/128` → 
 [Linux Debian](https://www.debian.org/) [OVHCloud](https://www.ovhcloud.com/) VPS for connection testing [ASN 16276](https://www.peeringdb.com/asn/16276) in London (UK) - Great Britain (UTC+0).
-* [VPS.🇦🇺.IP❤10.WS](https://vps.xn--e77hib.xn--ip10-mw4b.ws/) `::1/128`
+* [VPS.🇦🇺.IP❤10.WS](https://vps.xn--e77hib.xn--ip10-mw4b.ws/) `::1/128` → 
 [Linux Debian](https://www.debian.org/) [OVHCloud](https://www.ovhcloud.com/) VPS for connection testing [ASN 16276](https://www.peeringdb.com/asn/16276) in Sydney, New South Wales, Australia (UTC+11).
 
 ![ZW3B's LAB3W :-: IPv6 ULA](https://www.zw3b.com/pub/screens/others/network_map-ipv10.jpg)
