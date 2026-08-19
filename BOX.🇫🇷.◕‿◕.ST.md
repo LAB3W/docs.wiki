@@ -57,7 +57,7 @@ Qui ajouterait la ligne ci-dessous sur leur serveur DNS de FAI faisant autorité
 > Who would add the line below to their authoritative ISP DNS server.
 
 ```dns
-f.f.a.a.6.0.d.1.b.c.1.0.a.2.ip6.arpa.  NS  myserverdns.mydomain.tld
+f.f.a.a.6.0.d.1.b.c.1.0.a.2.ip6.arpa.  NS  myserverdns.mydomain.tld.
 ```
 
 
