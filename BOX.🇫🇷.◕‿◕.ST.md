@@ -26,8 +26,8 @@ Cette boxe est la boxe du fournisseur d'accès.
 > This box is the internet service provider's box.
  
 
-- Envoie des annonces de voisinages réseaux sur tous les liens "`fe80::/64`" (les ports ethernet de la boxe Internet) avec un service RADvD qui envoie seulement pour mon bloc `IPv6::/56`
-> - Sends network neighbor advertisements on all "fe80::/64" links (the internet box's Ethernet ports) using a RADvD service that broadcasts only for my IPv6::/56 block.
+- Envoie des annonces de voisinages réseaux sur tous les liens "`fe80::/64`" (les ports ethernet de la boxe Internet) avec un service RADvD qui envoie seulement pour mon bloc `IPv6::/56` qui appartiennent au réseaux interne "fe80::/10" du FAI.
+> - Sends network neighbor advertisements on all "fe80::/64" links (the internet box's Ethernet ports) using a RADvD service that broadcasts only for my IPv6::/56 block which belong to the ISP's internal "fe80::/10" network.
 - Configuration de réseaux IPv6::/64 ou délégation du bloc entier IPv6::/56 sur un des liens connectés à la Boxe Internet.
 > - Configuration of IPv6 /64 networks or delegation of the entire IPv6 /56 block to one of the links connected to the internet gateway.
 
