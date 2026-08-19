@@ -28,8 +28,8 @@ IPv6 GUA Network range : 2a01:cb1d:6aa:b4XX:0000:0000:0000:0000-2a01:cb1d:6aa:b4
 Comme le ferait un FAI ; je configure mon propre réseau interne.
 > Just as an ISP would, I configure my own internal network.
 
-Pour mon réseau local et interne, je configure cette adresse IPv6 ULA :
-> For my local and internal network, I am configuring this IPv6 ULA address :
+Pour la passerelle de mon réseau local et interne, je configure cette adresse IPv6 ULA :
+> For the gateway of my local and internal network, I am configuring this ULA IPv6 address :
 
 ```
 ffff::fffd/7
