@@ -4,7 +4,7 @@ Pour repartir sur le sujet ; l'IPv6 et les services informatique.
 Exemple de configuration réseau d'une boxe Internet.
 > 🇪🇺 Example of an internet gateway network configuration.
 
-Selon moi ; la configuration IPv6 avec la gestion et distribution des adresses ULA (Unique Locales Addresses) GUA (Global Unicast Addresses) doit être celle-ci (permettant d'avoir la même configuration pour toutes les boxes) :
+Selon moi ; la configuration IPv6 avec la gestion et distribution des adresses ULA (Unique Locales Addresses) et GUA (Global Unicast Addresses) doit être celle-ci (permettant d'avoir la même configuration pour toutes les boxes) :
 > 🇪🇺 In my opinion, the IPv6 configuration—including the management and distribution of ULA (Unique Local Addresses) and GUA (Global Unicast Addresses) should be as follows (allowing for the same configuration across all gateways) :
 
 Une boxe Internet sur mon réseau local ; l'adresse [IPv6 ULA](https://datatracker.ietf.org/doc/html/rfc4193) (Unique Local IPv6 Unicast Addresses) est la suivante : 
