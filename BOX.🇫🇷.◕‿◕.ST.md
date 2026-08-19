@@ -34,13 +34,13 @@ Cette boxe est la boxe du fournisseur d'accès.
 > This box is the internet service provider's box.
  
 
-- Envoie des annonces de voisinages réseaux sur tous les liens "`fe80::/64`" (les ports ethernet de la boxe Internet) appartenant au réseau interne "fe80::/10" du FAI — avec un service RADvD pour la configuration de mon bloc `IPv6::/56` GUA (Global Unicast Addresses)
-> - Sends network neighbor advertisements on all "fe80::/64" links (the internet gateway's Ethernet ports) belonging to the ISP's internal "fe80::/10" network—using a RADvD service to configure my `IPv6::/56` GUA block.
+- Envoie des annonces de voisinages réseaux sur tous les liens "`fe80::/64`" (les ports ethernet de la boxe Internet) appartenant au réseau interne "fe80::/10" du FAI — avec un service RADvD pour la configuration de mon bloc `IPv6::/56` GUA (Global Unicast Addresses).
+> - Sends network neighbor advertisements on all "fe80::/64" links (the internet gateway's Ethernet ports) belonging to the ISP's internal "fe80::/10" network — using a RADvD service to configure my `IPv6::/56` GUA block (Global Unicast Addresses).
 - Configuration de réseaux IPv6::/64 ou délégation du bloc entier "IPv6::/56" sur un des liens connectés à la Boxe Internet.
 > - Configuration of IPv6 /64 networks or delegation of the entire "IPv6 /56" block to one of the links connected to the internet gateway.
 
-Plus haut sur le réseau du FAI ; des blocs "IPv6::/48" GUA sur leurs réseaux "IPv6::/32" GUA.
-> Higher up in the ISP's network: "IPv6::/48" GUA blocks within their "IPv6::/32" GUA networks.
+Plus haut sur le réseau du FAI ; des blocs "IPv6::/48" GUA sur leurs réseaux "IPv6::/32" GUA (Global Unicast Addresses).
+> Higher up in the ISP's network: "IPv6::/48" GUA blocks within their "IPv6::/32" GUA networks (Global Unicast Addresses).
 
 ---
 
