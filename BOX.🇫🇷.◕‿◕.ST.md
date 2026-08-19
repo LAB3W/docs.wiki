@@ -36,8 +36,8 @@ Cette boxe est la boxe du fournisseur d'accès.
 
 - Envoie des annonces de voisinages réseaux sur tous les liens "`fe80::/64`" (les ports ethernet de la boxe Internet) appartenant au réseau interne "fe80::/10" du FAI — avec un service RADvD pour la configuration de mon bloc `IPv6::/56` GUA (Global Unicast Addresses).
 > - Sends network neighbor advertisements on all "fe80::/64" links (the internet gateway's Ethernet ports) belonging to the ISP's internal "fe80::/10" network — using a RADvD service to configure my `IPv6::/56` GUA block (Global Unicast Addresses).
-- Configuration de réseaux IPv6::/64 ULA (Unique Local Addresses) en "`fcXX::/64`" pour l'anonymat (par NAT) et délégation de blocs "IPv6::/64" GUA (Global Unicast Addresses) sur (un) des liens "`fe80::/64`" connectés à la Boxe Internet.
-> - Configuration of IPv6 ULA (Unique Local Address) networks (`fcXX::/64`) for anonymity (via NAT) and delegation of GUA (Global Unicast Address) blocks (IPv6::/64) on "`fe80::/64`" links connected to the internet gateway.
+- Configuration de réseaux IPv6::/64 ULA (Unique Local Addresses) en "`fcXX::/64`" pour l'anonymat (par NAT) grâce à un service DHCPv6 et délégation de blocs "IPv6::/64" GUA (Global Unicast Addresses) sur (un) des liens "`fe80::/64`" connectés à la Boxe Internet.
+> - Configuration of IPv6 ULA (Unique Local Address) networks (using the `fcXX::/64` prefix) for anonymity (via NAT) using a DHCPv6 service, and delegation of GUA (Global Unicast Address) blocks (using the `IPv6::/64` prefix) over `fe80::/64` links connected to the internet gateway.
 
 Plus haut sur le réseau du FAI ; des blocs "IPv6::/48" GUA sur leur réseau entier "IPv6::/32" ; "IPv6::/20" GUA (Global Unicast Addresses) - Ils peuvent alors déléguer rDNS (reverse DNS IPv6) depuis une de ces machines Internes et authoritaires de leur parc d'adresses IPv6 GUA.
 > Higher up in the ISP's network, there are IPv6 GUA /48 blocks within their overall GUA "IPv6::/32" ; "IPv6::/20" network ; they can then delegate rDNS (IPv6 reverse DNS) from one of these internal, authoritative machines within their IPv6 GUA address space.
