@@ -20,7 +20,8 @@ IPv6 GUA Network : 2a01:cb1d:6aa:b400:1800::/70
 IPv6 GUA Network range : 2a01:cb1d:6aa:b400:1800:0000:0000:0000-2a01:cb1d:6aa:b400:1bff:ffff:ffff:ffff
 ```
 
-[GestióIP](http://www.gestioip.net/) > [IPv4/IPv6 subnet calculator](http://www.gestioip.net/cgi-bin/subnet_calculator.cgi)
+🌐 [Visualisez et créez la carte de votre réseau avec le calculateur de sous-réseaux IPv4/IPv6 de GestióIP](http://www.gestioip.net/cgi-bin/subnet_calculator.cgi).
+> 🇪🇺 🌐 [Visualize and create your network map with GestióIP's IPv4/IPv6 subnet calculator](http://www.gestioip.net/cgi-bin/subnet_calculator.cgi).
 
 En sachant que mon routeur internet personnel ; un Linux est aussi dans le même réseau "`XX00::/64`" avec l'adresse IPv6 suivante : 
 > 🇪🇺 Knowing that my personal internet router ; a Linux machine, is also on the same network "`XX00::/64`" with the following IPv6 address:
