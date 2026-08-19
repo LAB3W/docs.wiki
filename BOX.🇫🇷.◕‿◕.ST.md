@@ -50,12 +50,17 @@ Et cela en configurant au moins 1 serveur DNS délégué ayant pour IPv6 GUA une
 - Configuration d'un serveur DNS délégué pour un bloc "IPv6::/56" client.
 > Configuring a delegated DNS server for a client IPv6 /56 block.
 
+- Ajout d'un nom de serveur NS délégué pour votre bloc IPv6::/56 : "myserverdns.mydomain.tld" 
+> - Adding a delegated NS server name for your IPv6::/56 block: "myserverdns.mydomain.tld"
+
+Qui ajouterait la ligne ci-dessous sur leur serveur DNS de FAI faisant autorité.
+> Who would add the line below to their authoritative ISP DNS server.
+
 ```dns
 f.f.a.a.6.0.d.1.b.c.1.0.a.2.ip6.arpa.  NS  myserverdns.mydomain.tld
 ```
 
-Qui ajouterait la ligne du dessus sur leur serveur DNS de FAI faisant autorité.
-> Who would add the line above to their authoritative ISP DNS server.
+
 
 
 `myserverdns.mydomain.tld` doit être dans la plage d'adresses IPv6 GUA client : `2a01:cb1d:06aa:ff00:0000:0000:0000:0000-2a01:cb1d:06aa:ffff:ffff:ffff:ffff:ffff`
