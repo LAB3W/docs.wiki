@@ -60,6 +60,5 @@ J'installe un RADvD pour avoir la connectivité des liens "`fe80::/64`" de voisi
 
 ---
 
-#### 00FF::FFFF/56 [BOX.🇫🇷.◕‿◕.ST](https://github.com/LAB3W/docs/wiki/BOX.%F0%9F%87%AB%F0%9F%87%B7.%E2%97%95%E2%80%BF%E2%97%95.ST) -- BOX ISP 😁
-
-#### XX:1AB3::1/70 [SRV.🇫🇷.◕‿◕.ST](https://github.com/LAB3W/docs/wiki/SRV.%F0%9F%87%AB%F0%9F%87%B7.%E2%97%95%E2%80%BF%E2%97%95.ST) -- AN SERVER
+#### `00FF::FFFF/56` [BOX.🇫🇷.◕‿◕.ST](https://github.com/LAB3W/docs/wiki/BOX.%F0%9F%87%AB%F0%9F%87%B7.%E2%97%95%E2%80%BF%E2%97%95.ST) — BOX ISP
+#### `XX:1AB3::1/70` [SRV.🇫🇷.◕‿◕.ST](https://github.com/LAB3W/docs/wiki/SRV.%F0%9F%87%AB%F0%9F%87%B7.%E2%97%95%E2%80%BF%E2%97%95.ST) — AN SERVER
