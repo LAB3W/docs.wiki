@@ -7,8 +7,8 @@ Exemple de configuration réseau d'une boxe Internet.
 Selon moi ; la configuration IPv6 avec la gestion et distribution des adresses ULA (Unique Locales Addresses) GUA (Global Unicast Addresses) doit être celle-ci (permettant d'avoir la même configuration pour toutes les boxes) :
 > 🇪🇺 In my opinion, the IPv6 configuration—including the management and distribution of ULA (Unique Local Addresses) and GUA (Global Unicast Addresses) should be as follows (allowing for the same configuration across all gateways) :
 
-Une boxe Internet sur mon réseau local ; l'adresse [IPv6 GUA](https://datatracker.ietf.org/doc/html/rfc3587) (Global Unicast Address) est la suivante : 
-> 🇪🇺 An internet boxe on my local network. ; the [IPv6 GUA](https://datatracker.ietf.org/doc/html/rfc3587) (Global Unicast Address) is as follows :
+Une boxe Internet sur mon réseau local ; l'adresse [IPv6 ULA](https://datatracker.ietf.org/doc/html/rfc4193) (Unique Local IPv6 Unicast Addresses) est la suivante : 
+> 🇪🇺 An internet boxe on my local network ; the [IPv6 ULA](https://datatracker.ietf.org/doc/html/rfc4193) (Unique Local IPv6 Unicast Addresses) is as follows :
 
 [BOX.LOC.🇫🇷.ISP.TLD](http://[ff00::fffe]) → IPv6 : http://[ff00::fffe] + IPv4 : [http://192.168.1.1](http://192.168.1.1)
 
