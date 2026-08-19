@@ -38,7 +38,7 @@ IPv6 GUA Network : 2a01:cb1d:6aa:ff00::/56
 IPv6 GUA Network range : 2a01:cb1d:6aa:ff00:0000:0000:0000:0000-2a01:cb1d:6aa:ffff:ffff:ffff:ffff:ffff
 ```
 
-[GestióIP](http://www.gestioip.net/) > [IPv4/IPv6 subnet calculator](http://www.gestioip.net/cgi-bin/subnet_calculator.cgi)
+🌐 [Create your network map with GestióIP IPv4/IPv6 subnet calculator](http://www.gestioip.net/cgi-bin/subnet_calculator.cgi).
 
 ---
 
