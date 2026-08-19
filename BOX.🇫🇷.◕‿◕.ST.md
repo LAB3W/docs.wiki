@@ -39,3 +39,7 @@ Cette boxe est la boxe du fournisseur d'accès.
 - Configuration de réseaux IPv6::/64 ou délégation du bloc entier IPv6::/56 sur un des liens connectés à la Boxe Internet.
 > - Configuration of IPv6 /64 networks or delegation of the entire IPv6 /56 block to one of the links connected to the internet gateway.
 
+---
+
+#### 🤠 XX::1/64 [GATE.🇫🇷.◕‿◕.ST](https://github.com/LAB3W/docs/wiki/GATE.%F0%9F%87%AB%F0%9F%87%B7.%E2%97%95%E2%80%BF%E2%97%95.ST)
+#### 🤠 XX:1AB3::1/70 [SRV.🇫🇷.◕‿◕.ST](https://github.com/LAB3W/docs/wiki/SRV.%F0%9F%87%AB%F0%9F%87%B7.%E2%97%95%E2%80%BF%E2%97%95.ST)
