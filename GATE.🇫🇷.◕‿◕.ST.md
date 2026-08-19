@@ -1,8 +1,8 @@
 Pour repartir sur le sujet ; l'IPv6 et les services informatique.
-> To get back to the topic ; IPv6 and IT services.
+> 🇪🇺 To get back to the topic ; IPv6 and IT services.
 
 J'ai une machine sur mon réseau local ; l'adresse [IPv6 GUA](https://datatracker.ietf.org/doc/html/rfc3587) (Global Unicast Address) est la suivante : 
-> I have a machine on my local network ; the [IPv6 GUA](https://datatracker.ietf.org/doc/html/rfc3587) (Global Unicast Address) is as follows :
+> 🇪🇺 I have a machine on my local network ; the [IPv6 GUA](https://datatracker.ietf.org/doc/html/rfc3587) (Global Unicast Address) is as follows :
 
 [GATE.🇫🇷.◕‿◕.ST](https://gate.xn--j77hya.xn--hwgz2tba.st/) / [infos](https://gate.xn--j77hya.xn--hwgz2tba.st/infos/) /
 
@@ -10,11 +10,11 @@ J'ai une machine sur mon réseau local ; l'adresse [IPv6 GUA](https://datatracke
 XX::1/64
 ```
 
-
-A Dedicated Linux Debian for my router.
+Un serveur dédié Linux Debian pour my routeur - ou - installer un routeur OpenSource.
+> 🇪🇺 A Dedicated Linux Debian for my router - or - install a OpenSource router.
 
 Elle se trouve dans le réseau "`::/56`" suivant : 
-> It is located in the following network "`::/56`":
+> 🇪🇺 It is located in the following network "`::/56`":
 
 ```
 IPv6 GUA Network : 2a01:cb1d:6aa:b4XX::/64
@@ -26,20 +26,20 @@ IPv6 GUA Network range : 2a01:cb1d:6aa:b4XX:0000:0000:0000:0000-2a01:cb1d:6aa:b4
 ---
 
 Comme le ferait un FAI ; je configure mon propre réseau interne.
-> Just as an ISP would, I configure my own internal network.
+> 🇪🇺 Just as an ISP would, I configure my own internal network.
 
 Pour la passerelle de mon réseau local et interne, je configure cette adresse IPv6 ULA (Unique Locales Addesses) :
-> For the gateway of my local and internal network, I am configuring this ULA (Unique Locales Addesses) IPv6 address :
+> 🇪🇺 For the gateway of my local and internal network, I am configuring this ULA (Unique Locales Addesses) IPv6 address :
 
 ```
 ffff::fffd/7
 ```
 
 Cette adresse IPv6 ULA est de type MULTICAST.
-> This ULA IPv6 address is of the multicast type.
+> 🇪🇺 This ULA IPv6 address is of the multicast type.
 
 Elle appartient au réseau suivant : 
-> It belongs to the following network :
+> 🇪🇺 It belongs to the following network :
 
 ```
 IPv6 ULA Network : fe00::/7
@@ -47,16 +47,16 @@ IPv6 ULA Network range : fe00:0000:0000:0000:0000:0000:0000:0000-ffff:ffff:ffff:
 ```
 
 Il faudrait que j'essaie cette configuration ULA, qui me semble la meilleure 🫠
-> I really ought to try that ULA configuration ; it seems like the best one to me 🫠
+> 🇪🇺 I really ought to try that ULA configuration ; it seems like the best one to me 🫠
 
 ---
 
 J'installe un RADvD pour avoir la connectivité des liens "`fe80::/64`" de voisinage et pouvoir attraper les annonces du routeur sur mes postes ; 
-> I am setting up RADVD to enable neighbor-link connectivity "`fe80::/64`" and allow my workstations to receive router advertisements ;
+> 🇪🇺 I am setting up RADVD to enable neighbor-link connectivity "`fe80::/64`" and allow my workstations to receive router advertisements ;
 - soit je configure un serveur DHCPv6 (en plus de celui du FAI) pour la configuration des adresses ULA (Unique Locales Addesses) cachées derrière mon NAT ; 
-> - I can either configure a DHCPv6 server (in addition to the ISP's) to assign ULA (Unique Local Address) addresses behind my NAT ;
+> - 🇪🇺 I can either configure a DHCPv6 server (in addition to the ISP's) to assign ULA (Unique Local Address) addresses behind my NAT ;
 - soit je configure les adresses IPv6 manuellement sur mes postes.
-> - or I can configure the IPv6 addresses manually on my workstations.
+> - 🇪🇺 or I can configure the IPv6 addresses manually on my workstations.
 
 ---
 
