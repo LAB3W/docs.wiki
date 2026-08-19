@@ -45,8 +45,8 @@ Plus haut sur le réseau du FAI ; des blocs "IPv6::/48" GUA sur leur réseau ent
 Et cela en configurant au moins 1 serveur DNS délégué ayant pour IPv6 GUA une IPv6 interne au réseau personnel du client et donc du FAI faisant authorité.
 > This is achieved by configuring at least one delegated DNS server with a GUA IPv6 address that is internal to the client's and thus the authoritative ISP's network.
 
-Exemple de configuration d'un serveur DNS délégué pour un bloc "IPv6::/56" client -- Sur le server DNS du FAi faisant authorité :
-> Example configuration of a delegated DNS server for a client "IPv6::/56" block — On the authoritative ISP DNS server:
+Exemple de configuration d'un serveur DNS délégué pour un bloc "IPv6::/56" client — Sur le server DNS du FAi faisant authorité :
+> Example configuration of a delegated DNS server for a client "IPv6::/56" block — On the authoritative ISP DNS server :
 
 ```dns
 f.f.a.a.6.0.d.1.b.c.1.0.a.2.ip6.arpa.  NS  myserverdns.mydomain.tld
@@ -57,5 +57,5 @@ f.f.a.a.6.0.d.1.b.c.1.0.a.2.ip6.arpa.  NS  myserverdns.mydomain.tld
 
 ---
 
-#### 🤠 XX::1/64 [GATE.🇫🇷.◕‿◕.ST](https://github.com/LAB3W/docs/wiki/GATE.%F0%9F%87%AB%F0%9F%87%B7.%E2%97%95%E2%80%BF%E2%97%95.ST) -- MY ROUTER
-#### 🤠 XX:1AB3::1/70 [SRV.🇫🇷.◕‿◕.ST](https://github.com/LAB3W/docs/wiki/SRV.%F0%9F%87%AB%F0%9F%87%B7.%E2%97%95%E2%80%BF%E2%97%95.ST) -- AN SERVER
+#### 🤠 XX::1/64 [GATE.🇫🇷.◕‿◕.ST](https://github.com/LAB3W/docs/wiki/GATE.%F0%9F%87%AB%F0%9F%87%B7.%E2%97%95%E2%80%BF%E2%97%95.ST) — MY ROUTER
+#### 🤠 XX:1AB3::1/70 [SRV.🇫🇷.◕‿◕.ST](https://github.com/LAB3W/docs/wiki/SRV.%F0%9F%87%AB%F0%9F%87%B7.%E2%97%95%E2%80%BF%E2%97%95.ST) — AN SERVER
