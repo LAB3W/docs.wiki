@@ -46,8 +46,8 @@ IPv6 ULA Network : fe00::/7
 IPv6 ULA Network range : fe00:0000:0000:0000:0000:0000:0000:0000-ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff
 ```
 
-Il faut que j'essaie 🫠
-> I have to give it a try 🫠
+Il faudrait que j'essaie cette configuration ULA, qui me semble la meilleure 🫠
+> I really ought to try that ULA configuration ; it seems like the best one to me 🫠
 
 ---
 
