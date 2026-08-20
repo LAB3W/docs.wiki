@@ -16,6 +16,7 @@ Listen to the music (VLC, Winamp..)
 
 - [https://📻.🇫🇷.◕‿◕.st/listen](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/listen)
 - [https://📻.🇫🇷.◕‿◕.st/reggae](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/reggae)
+- [https://📻.🇫🇷.◕‿◕.st/rap](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/rap.ogg)
 
 Soundtracks Electro, Deep House, Groove, SoulFull, Funky, Reggae.
 
