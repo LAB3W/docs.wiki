@@ -188,6 +188,7 @@ dns.xn--j77hya.xn--hwgz2tba.st has IPv6 address 2a01:cb1d:6aa:b400:1ab3::1
   * [https://flows.zw3b.fr/radio](https://flows.zw3b.fr/radio) → ~~[https://📻.🇨🇦.◕‿◕.st/radio](https://xn--xu8h.xn--e77hd.xn--hwgz2tba.st/radio)~~
   * [https://📻.🇫🇷.◕‿◕.st/listen](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/listen.ogg)
   * [https://📻.🇫🇷.◕‿◕.st/reggae](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/reggae.ogg)
+  * [https://📻.🇫🇷.◕‿◕.st/rap](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/rap.ogg)
 
 ---
 
