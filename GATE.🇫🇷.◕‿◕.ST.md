@@ -13,12 +13,19 @@ XX::1/64
 Un serveur dédié [GNU/Linux Debian](https://www.debian.org) pour mon routeur - ou - installer un routeur matériel de type OpenSource ([MikroTik](https://mikrotik.com/software) [RouterOS](https://lafibre.info/mikrotik/) - [docs](https://help.mikrotik.com/docs/spaces/ROS/pages/328059/RouterOS)).
 > 🇪🇺 A Dedicated Linux Debian for my router - or – install an open-source hardware router (such as [MikroTik](https://mikrotik.com/software) [RouterOS](https://lafibre.info/mikrotik/) – [docs](https://help.mikrotik.com/docs/spaces/ROS/pages/328059/RouterOS)).
 
-Elle se trouve dans le réseau "`::/56`" suivant : 
-> 🇪🇺 It is located in the following network "`::/56`":
+Elle appartient au réseau "`::/56`" suivant : 
+> 🇪🇺 It is belongs to the network "`::/56`":
 
 ```
-IPv6 GUA Network : 2a01:cb1d:6aa:b4XX::/64
+IPv6 GUA Network : 2a01:cb1d:6aa:b4XX::/56
 IPv6 GUA Network range : 2a01:cb1d:6aa:b4XX:0000:0000:0000:0000-2a01:cb1d:6aa:b4XX:ffff:ffff:ffff:ffff
+```
+
+Elle se trouve dans le réseau "`::/64`" suivant : 
+> 🇪🇺 It is located in the following network "`::/64`":
+```
+IPv6 GUA Network : 2a01:cb1d:6aa:b400::/64
+IPv6 GUA Network range : 2a01:cb1d:6aa:b400:0000:0000:0000:0000-2a01:cb1d:6aa:b400:ffff:ffff:ffff:ffff
 ```
 
 🌐 [Visualisez et créez la carte de votre réseau avec le calculateur de sous-réseaux IPv4/IPv6 de GestióIP](http://www.gestioip.net/cgi-bin/subnet_calculator.cgi).
