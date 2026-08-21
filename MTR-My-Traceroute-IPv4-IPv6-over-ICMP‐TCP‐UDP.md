@@ -1,3 +1,9 @@
+Depending on the communication protocol, paths may vary across the globe ; "tracing the path over the HTTPS protocol" makes it possible to identify a potential attacker or man-in-the-middle spying on web requests and responses, in addition to verifying service availability on the specific port and at the IPv4 and/or IPv6 layer.
+> 🇫🇷 Pour informations selon le protocole de communication les chemins peuvent différencier à travers le monde ; "Tracer le chemin sur le protocole HTTPS" permet d'identifier un possible attaquant ou homme du milieu qui espionnerait les requêtes et rendus Web ; en plus de vérifier la disponibilité du service sur le port en question et la couche IPv4 et/ou IPv6.
+
+Discussion on LaFibre.info > MTR - My Traceroute IPv4, IPv6 over ICMP - TCP/UDP : https://lafibre.info/tcpip/mtr-my-traceroute-ipv4-ipv6-over-icmp-tcpudp
+
+---
 
 ## MTR :-: INFOS :-: SRV.🇨🇦.◕‿◕.ST (On OVH)
 
@@ -249,13 +255,6 @@ window.location.hostname == "srv.xn--j77hya.xn--hwgz2tba.st"
 	
 console.log(host);
 ```
----
-
-Depending on the communication protocol, paths may vary across the globe ; "tracing the path over the HTTPS protocol" makes it possible to identify a potential attacker or man-in-the-middle spying on web requests and responses, in addition to verifying service availability on the specific port and at the IPv4 and/or IPv6 layer.
-> 🇫🇷 Pour informations selon le protocole de communication les chemins peuvent différencier à travers le monde ; "Tracer le chemin sur le protocole HTTPS" permet d'identifier un possible attaquant ou homme du milieu qui espionnerait les requêtes et rendus Web ; en plus de vérifier la disponibilité du service sur le port en question et la couche IPv4 et/ou IPv6.
-
-Discussion on LaFibre.info > MTR - My Traceroute IPv4, IPv6 over ICMP - TCP/UDP : https://lafibre.info/tcpip/mtr-my-traceroute-ipv4-ipv6-over-icmp-tcpudp
-
 ---
 
 To run an MTR (My Traceroute) test using TCP port 443 on Windows, you cannot use native tracert or standard WinMTR because they only support ICMP. Instead, use WSL (Windows Subsystem for Linux), a third-party tool like tracetcp, or run the command via Docker
