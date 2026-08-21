@@ -40,13 +40,16 @@ ZW3B’s LAB3W : The Web’s Laboratory ; Engineering of the Internet.
 ---
 
 Additionally, if you wish, you can "copy/paste" the HTML/CSS (and JavaScript) source code from this page ("[mtr-tcp_443.html](https://srv.xn--e77hd.xn--hwgz2tba.st/infos/my-traceroute/mtr-tcp_443.html)") and this one ("[mtr-traceroute.html](https://srv.xn--e77hd.xn--hwgz2tba.st/infos/my-traceroute/traceroute.html)"), then modify the "urls[]" JavaScript values ​​with your own JSON responses and server names. I’ve put everything into a single HTML file—creating something like a dynamic HTML page to practice "fetch requests and responses"—so I can use it without PHP and keep the data up-to-date :D
+> 🇫🇷 Sinon vous pouvez si vous le souhaitez "copier/coller" le code source HTML/CSS (et JAVASCRIPT) de cette page "[mtr-tcp_443.html](https://srv.xn--e77hd.xn--hwgz2tba.st/infos/my-traceroute/mtr-tcp_443.html)" ainsi que de celle-ci "[mtr-traceroute.html](https://srv.xn--e77hd.xn--hwgz2tba.st/infos/my-traceroute/mtr-traceroute.html)" et modifier les valeurs javascript "urls []" avec vos retours "JSON" et nom de serveurs. J'ai TOUT mis (dans un seul fichier HTML pour avoir comme une page HTML dynamique ; apprendre les "requests et réponses fetch") que je puisse utiliser sans PHP ; pour avoir des données "à jour"  ;D
 
 It’s a great starting point for displaying service availability results via MTR with HTML rendering. Hope this proves useful to you 8)
+> 🇫🇷 C'est un bon départ pour les retours des disponibilté des services via MTR avec rendu HTML. Ci-cela peut vous servir  8)
 
 This is the default command that returns the "MTR" result :
+> 🇫🇷 Ceci est la commande par default qui retourne le résultat "MTR" : 
 
 ```bash
-mtr dns.google -6 -c 3 -brwz -T -P 443 --json > /var/www/html/infos/my-traceroute/mtr-json-result_srv.fr_TO_dns.google_tcp_443_ipv6.json
+# mtr dns.google -6 -c 3 -brwz -T -P 443 --json > /var/www/html/infos/my-traceroute/mtr-json-result_srv.fr_TO_dns.google_tcp_443_ipv6.json
 ```
 
 ```javascript
@@ -120,9 +123,9 @@ const urls = [
 ];
 ```
 
-I use the Linux command "jq" to add information to the JSON file—the script is as follows:
+I use the Linux command "`jq`" to add information to the JSON file — the script is as follows :
+> 🇫🇷 J'utilise la commande Linux "`jq`" pour ajouter des informations au fichier JSON - le script est le suivant :
 
-```
 ```bash
 # cat /root/mtr-command.sh
 # ---------------------------------------------------------------------------------------------
@@ -201,7 +204,11 @@ mtr dns.google -4 -c 3 -brwz -T -P 443 --json | jq --arg date "$DATE" --arg titl
 mtr dns.google -6 -c 3 -brwz -T -P 443 --json | jq --arg date "$DATE" --arg title "$TITLE" --arg desc "$DESC" --arg server "$HST" '.report.infos |= . + { "server": $server, "title": $title, "desc", $desc, "date": $date, "file": "mtr-json-result_srv-fr_TO_srv-ca_ipv4.json" }' > /var/www/html/infos/my-traceroute/mtr-json-result_srv-fr_TO_dns.google_tcp_443_ipv6.json
 ```
 
-Personally, I created two files—one for each type of traceroute—which I run every 5 minutes:
+Personally, I created two files—one for each type of traceroute—which I run every 5 minutes :
+> 🇫🇷 Personnelement j'ai fait 2 fichiers ; pour les 2 types de traceroutes.
+
+Which I launch every 5 minutes :
+> 🇫🇷 Que je lance toutes les 5 minutes :
 
 ```bash
 #|   hour (0-23)
@@ -225,6 +232,7 @@ Personally, I created two files—one for each type of traceroute—which I run 
 ---
 
 There are 2 or 3 variables to modify or delete; hope this helps ;-)
+> 🇫🇷 Il y a 2,3 variables à modifier ou supprimer ; si çà peut vous servir ;-)
 
 ```javascript
 var host="locahost";
