@@ -33,6 +33,224 @@ ZW3B’s LAB3W : The Web’s Laboratory ; Engineering of the Internet.
 
 ---
 
+Additionally, if you wish, you can "copy/paste" the HTML/CSS (and JavaScript) source code from this page ("[mtr-tcp_443.html](https://srv.xn--e77hd.xn--hwgz2tba.st/infos/my-traceroute/mtr-tcp_443.html)") and this one ("[mtr-traceroute.html](https://srv.xn--e77hd.xn--hwgz2tba.st/infos/my-traceroute/traceroute.html)"), then modify the "urls[]" JavaScript values ​​with your own JSON responses and server names. I’ve put everything into a single HTML file—creating something like a dynamic HTML page to practice "fetch requests and responses"—so I can use it without PHP and keep the data up-to-date :D
+
+It’s a great starting point for displaying service availability results via MTR with HTML rendering. Hope this proves useful to you 8)
+
+This is the default command that returns the "MTR" result :
+
+```bash
+mtr dns.google -6 -c 3 -brwz -T -P 443 --json > /var/www/html/infos/my-traceroute/mtr-json-result_srv.fr_TO_dns.google_tcp_443_ipv6.json
+```
+
+```javascript
+const urls = [
+	{
+    servers: "srv-fr",
+    description: "MTR from this server",
+    mtrs: [
+      {
+    	  id: 1,
+    	  name: "srv-ca (Canada, Montreal)",
+    	  url:
+    	      {
+    	    	  ipv4: "https://srv.fr.domain.tld/infos/my-traceroute/mtr-json-result_srv.fr_TO_srv.ca_tcp_443_ipv4.json",
+    	    	  ipv6: "https://srv.fr.domain.tld/infos/my-traceroute/mtr-json-result_srv.fr_TO_srv.ca_tcp_443_ipv6.json",
+    	      },
+      },
+      {
+          id: 2,
+           name: "dns.google (Mountain View)",
+           url:
+              {
+             	  ipv4: "https://srv.fr.domain.tld/infos/my-traceroute/mtr-json-result_srv.fr_TO_dns.google_tcp_443_ipv4.json",
+              	  ipv6: "https://srv.fr.domain.tld/infos/my-traceroute/mtr-json-result_srv.fr_TO_dns.google_tcp_443_ipv6.json",
+              },
+	    },
+        {
+       	  id: 3,
+       	  name: "lafibre.info (France, Paris)",
+       	  url:
+       	      {
+       	    	  ipv4: "https://srv.fr.domain.tld/infos/my-traceroute/mtr-json-result_srv.fr_TO_lafibre.info_tcp_443_ipv4.json",
+       	    	  ipv6: "https://srv.fr.domain.tld/infos/my-traceroute/mtr-json-result_srv.fr_TO_lafibre.info_tcp_443_ipv6.json",
+       	      },
+          }
+    	]
+	},
+	{
+	servers: "srv-ca",
+    description: "MTR from this server",
+    mtrs: [
+        {
+      	  id: 1,
+      	  name: "gate-fr (France, Valdeblore)",
+      	  url:
+      	      {
+      	    	  ipv4: "https://srv.ca.domain.tld/infos/my-traceroute/mtr-json-result_srv.ca_TO_gate.fr_tcp_443_ipv4.json",
+      	    	  ipv6: "https://srv.ca.domain.tld/infos/my-traceroute/mtr-json-result_srv.ca_TO_gate.fr_tcp_443_ipv6.json",
+      	      },
+        },
+        {
+              id: 2,
+               name: "dns.google (Mountain View)",
+               url:
+                  {
+                 	  ipv4: "https://srv.ca.domain.tld/infos/my-traceroute/mtr-json-result_srv.ca_TO_dns.google_tcp_443_ipv4.json",
+                  	  ipv6: "https://srv.ca.domain.tld/infos/my-traceroute/mtr-json-result_srv.ca_TO_dns.google_tcp_443_ipv6.json",
+                  },
+    	    },
+            {
+           	  id: 3,
+           	  name: "lafibre.info (France, Paris)",
+           	  url:
+           	      {
+           	    	  ipv4: "https://srv.ca.domain.tld/infos/my-traceroute/mtr-json-result_srv.ca_TO_lafibre.info_tcp_443_ipv4.json",
+           	    	  ipv6: "https://srv.ca.domain.tld/infos/my-traceroute/mtr-json-result_srv.ca_TO_lafibre.info_tcp_443_ipv6.json",
+           	      },
+             }
+      	]
+	}
+];
+```
+
+I use the Linux command "jq" to add information to the JSON file—the script is as follows:
+
+```
+```bash
+# cat /root/mtr-command.sh
+# ---------------------------------------------------------------------------------------------
+#!/bin/bash
+
+# Owner : ZW3B’s LAB3W : The Web’s Laboratory ; Engineering of the Internet
+# Author : O.Romain.Jaillet-ramey (orj AT lab3w.fr)
+
+# Date Created : 2026-01-05
+# Date Modified : 2026-08-12
+
+# Description : "mtr" script with JSON output and added output variables – My ICMP traceroute.
+# More : Render HTML output (copy/paste) and change the "urls" variables "/var/www/html/infos/my-traceroute/mtr-traceroute.html".
+# You could share "your" HTML page, hosted on your servers, with the relevant IT support teams.
+
+# man 8 mtr
+# man 0 jq
+
+# MTR : My Traceroute
+
+# Other example : mtr -o 'J M X LSR NA B W V' -wzbc 50 addr_IP
+
+#    ┌───┬─────────────────────┐
+#    │ L │ Loss ratio          │
+#    ├───┼─────────────────────┤
+#    │ D │ Dropped packets     │
+#    ├───┼─────────────────────┤
+#    │ R │ Received packets    │
+#    ├───┼─────────────────────┤
+#    │ S │ Sent Packets        │
+#    ├───┼─────────────────────┤
+#    │ N │ Newest RTT(ms)      │
+#    ├───┼─────────────────────┤
+#    │ B │ Min/Best RTT(ms)    │
+#    ├───┼─────────────────────┤
+#    │ A │ Average RTT(ms)     │
+#    ├───┼─────────────────────┤
+#    │ W │ Max/Worst RTT(ms)   │
+#    ├───┼─────────────────────┤
+#    │ V │ Standard Deviation  │
+#    ├───┼─────────────────────┤
+#    │ G │ Geometric Mean      │
+#    ├───┼─────────────────────┤
+#    │ J │ Current Jitter      │
+#    ├───┼─────────────────────┤
+#    │ M │ Jitter Mean/Avg.    │
+#    ├───┼─────────────────────┤
+#    │ X │ Worst Jitter        │
+#    ├───┼─────────────────────┤
+#    │ I │ Interarrival Jitter │
+#    └───┴─────────────────────┘ 
+
+# Example: -o "LSD NBAW  X"
+
+# ----
+
+HST="srv.fr.domain.tld"
+
+TITLE="MTR";
+
+DATE=$(TZ="Europe/Paris" date +"%Y-%m-%d %H:%M:%S GMT%z")
+
+# --------------------
+# MTR --count 3 ~= 10 seconds
+
+DESC="My Traceroute (over ICMP)"
+
+mtr dns.google -4 -c 3 -brwz --json | jq --arg date "$DATE" --arg title "$TITLE" --arg desc "$DESC" --arg server "$HST" '.report.infos |= . + { "server": $server, "title": $title, "desc", $desc, "date": $date, "file": "mtr-json-result_srv-fr_TO_srv-ca_ipv4.json" }' > /var/www/html/infos/my-traceroute/mtr-json-result_srv-fr_TO_dns.google_ipv4.json
+
+mtr dns.google -6 -c 3 -brwz --json | jq --arg date "$DATE" --arg title "$TITLE" --arg desc "$DESC" --arg server "$HST" '.report.infos |= . + { "server": $server, "title": $title, "desc", $desc, "date": $date, "file": "mtr-json-result_srv-fr_TO_srv-ca_ipv4.json" }' > /var/www/html/infos/my-traceroute/mtr-json-result_srv-fr_TO_dns.google_ipv6.json
+
+DESC="My Traceroute (over TCP) on port 443 (HTTPS)"
+
+mtr dns.google -4 -c 3 -brwz -T -P 443 --json | jq --arg date "$DATE" --arg title "$TITLE" --arg desc "$DESC" --arg server "$HST" '.report.infos |= . + { "server": $server, "title": $title, "desc", $desc, "date": $date, "file": "mtr-json-result_srv-fr_TO_srv-ca_ipv4.json" }' > /var/www/html/infos/my-traceroute/mtr-json-result_srv-fr_TO_dns.google_tcp_443_ipv4.json
+
+mtr dns.google -6 -c 3 -brwz -T -P 443 --json | jq --arg date "$DATE" --arg title "$TITLE" --arg desc "$DESC" --arg server "$HST" '.report.infos |= . + { "server": $server, "title": $title, "desc", $desc, "date": $date, "file": "mtr-json-result_srv-fr_TO_srv-ca_ipv4.json" }' > /var/www/html/infos/my-traceroute/mtr-json-result_srv-fr_TO_dns.google_tcp_443_ipv6.json
+```
+
+Personally, I created two files—one for each type of traceroute—which I run every 5 minutes:
+
+```bash
+#|   hour (0-23)
+#|   |     day of the month (1-31)
+#|   |     |    month of the year (1-12)
+#|   |     |    |   day of the week (0-6 with 0=Sun)
+#|   |     |    |   |   commands
+#|   |     |    |   |   |
+#---------------------------------------------------------------------------------------------------
+
+# --------------------
+# A Traceroute
+
+# MTR over ICMP
+*/5 * * * * sh /root/mtr-command-one.sh 2>/dev/null 2>&1
+
+# MTR over TCP 443
+*/5 * * * * sleep $(shuf -i 60-60 -n1) ; sh /root/mtr-command-tcp-443-one.sh 2>/dev/null 2>&1
+```
+
+---
+
+There are 2 or 3 variables to modify or delete; hope this helps ;-)
+
+```javascript
+var host="locahost";
+if(
+// SRV-CA
+window.location.hostname == "srv.xn--e77hd.xn--hwgz2tba.st"
+|| window.location.hostname == "srv.ca.xn--hwgz2tba.st"
+|| window.location.hostname == "srv.ca.xn--hwgz2tba.st"
+|| window.location.hostname == "158.69.126.137"
+|| window.location.hostname == "2607:5300:60:9389::1"
+) {
+	var host="srv-ca";
+	
+		
+}
+
+if(
+// SRV-FR
+window.location.hostname == "srv.xn--j77hya.xn--hwgz2tba.st"
+|| window.location.hostname == "srv.fr.xn--hwgz2tba.st"
+//|| window.location.hostname == "109.210.49.186"
+|| window.location.hostname == "2a01:cb1d:6aa:b400:1ab3::1"
+) {
+	var host="srv-fr";
+	
+	
+}
+	
+console.log(host);
+```
+---
+
 Depending on the communication protocol, paths may vary across the globe ; "tracing the path over the HTTPS protocol" makes it possible to identify a potential attacker or man-in-the-middle spying on web requests and responses, in addition to verifying service availability on the specific port and at the IPv4 and/or IPv6 layer.
 > 🇫🇷 Pour informations selon le protocole de communication les chemins peuvent différencier à travers le monde ; "Tracer le chemin sur le protocole HTTPS" permet d'identifier un possible attaquant ou homme du milieu qui espionnerait les requêtes et rendus Web ; en plus de vérifier la disponibilité du service sur le port en question et la couche IPv4 et/ou IPv6.
 
