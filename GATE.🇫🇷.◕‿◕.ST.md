@@ -42,11 +42,14 @@ Pour la passerelle de mon réseau local et interne, je configure cette adresse I
 Pour ma passerelle internet sur mon réseau local ; l'adresse [IPv6 ULA](https://datatracker.ietf.org/doc/html/rfc4193) (Unique Local IPv6 Unicast Addresses) est la suivante : 
 > 🇪🇺 An internet gateway on my local network ; the [IPv6 ULA](https://datatracker.ietf.org/doc/html/rfc4193) (Unique Local IPv6 Unicast Addresses) is as follows :
 
-[GATE.LOC.🇫🇷.◕‿◕.ST](http://[ffff::fffd]) → IPv6 : http://[ffff::fffd] + IPv4 : [http://192.168.1.254](http://192.168.1.254)
+[GATE.LOC.🇫🇷.◕‿◕.ST](http://[fdbe:1:ff:ff::ff:ff]) → IPv6 : http://[ffff::fffd] + IPv4 : [http://192.168.1.254](http://192.168.1.254)
 
 ```
-ffff::fffd/7
+fdbe:1:ff:ff::ff:ff/7
 ```
+
+IP address (full) | fdbe:0001:00ff:00ff:0000:0000:00ff:00ff
+-- | --
 
 Cette adresse IPv6 ULA est de type MULTICAST.
 > 🇪🇺 This ULA IPv6 address is of the multicast type.
@@ -55,8 +58,8 @@ Elle appartient au réseau suivant :
 > 🇪🇺 It belongs to the following network :
 
 ```
-IPv6 ULA Network : fe00::/7
-IPv6 ULA Network range : fe00:0000:0000:0000:0000:0000:0000:0000-ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff
+IPv6 ULA Network : fc00::/7
+IPv6 ULA Network range : fc00:0000:0000:0000:0000:0000:0000:0000-fdff:ffff:ffff:ffff:ffff:ffff:ffff:ffff
 ```
 
 Il faudrait que j'essaie cette configuration ULA, qui me semble la meilleure 🫠
