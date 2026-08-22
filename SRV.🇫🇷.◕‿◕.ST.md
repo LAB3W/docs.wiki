@@ -49,11 +49,12 @@ Déjà, il me faut de la musique à la maison disponible rapidement.
 #### My ZW3B's LAB3W :-: The Web Radio
 
 * [My ZW3B's Radio : IceCast2 / LiquidSoap](https://github.com/LAB3W/docs/wiki/My-ZW3B's-Radio)
-* [🎶](https://zw3b.tv/pub/%F0%9F%93%BB.%E2%97%95%E2%80%BF%E2%97%95.st.pls) Soundtracks Electro, Deep House, Groove, SoulFull, Funky, Reggae music.
+* [🎶](https://zw3b.tv/pub/%F0%9F%93%BB.%E2%97%95%E2%80%BF%E2%97%95.st.pls) Soundtracks Electro, Deep House, Groove, SoulFull, Funky, Reggae music and Rap FR.
 
   * [https://flows.zw3b.fr/radio](https://flows.zw3b.fr/radio) → ~~[https://📻.🇨🇦.◕‿◕.st/radio](https://xn--xu8h.xn--e77hd.xn--hwgz2tba.st/radio)~~
   * [https://📻.🇫🇷.◕‿◕.st/listen](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/listen.ogg)
   * [https://📻.🇫🇷.◕‿◕.st/reggae](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/reggae.ogg)
+  * [https://📻.🇫🇷.◕‿◕.st/rap](http://xn--xu8h.xn--j77hya.xn--hwgz2tba.st/rap.ogg)
 
 Pour interagir depuis mon poste Windows sur les radios "ambiante", j'utilise Winamp ou Mixxx pour activer le direct, changer la musique quand je suis là  ; mais je n'ai pas essayer sur la version LiquidSoap 2.4 de configurer les entrées et les authorizations d'utilsateurs.
 > 🇪🇺 To interact from my Windows machine with "ambient" radios, I use Winamp or Mixxx to activate live, change the music when I am there ; but I have not tried on LiquidSoap version 2.4 to configure the inputs and user authorizations.
