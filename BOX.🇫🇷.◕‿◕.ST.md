@@ -10,7 +10,7 @@ Selon moi ; la configuration IPv6 avec la gestion et distribution des adresses U
 Une boxe Internet sur mon réseau local ; l'adresse [IPv6 ULA](https://datatracker.ietf.org/doc/html/rfc4193) (Unique Local IPv6 Unicast Addresses) est la suivante : 
 > 🇪🇺 An internet boxe on my local network ; the [IPv6 ULA](https://datatracker.ietf.org/doc/html/rfc4193) (Unique Local IPv6 Unicast Addresses) is as follows :
 
-[BOX.LOC.🇫🇷.ISP.TLD](http://[fe00::fffe]) → IPv6 : http://[fd00:ff:ff:ff:ff:ff:ff:ff] + IPv4 : [http://192.168.1.1](http://192.168.1.1)
+[BOX.LOC.🇫🇷.ISP.TLD](http://[fd00:ff:ff:ff:ff:ff:ff:ff]) → IPv6 : http://[fd00:ff:ff:ff:ff:ff:ff:ff] + IPv4 : [http://192.168.1.1](http://192.168.1.1)
 
 La boxe du FAI (La boxe du Fournisseurs d'Accès Internet).
 > 🇪🇺 The ISP's box (The Internet Service Provider's box).
