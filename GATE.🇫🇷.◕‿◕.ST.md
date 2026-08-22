@@ -42,7 +42,7 @@ Pour la passerelle de mon réseau local et interne, je configure cette adresse I
 Pour ma passerelle internet sur mon réseau local ; l'adresse [IPv6 ULA](https://datatracker.ietf.org/doc/html/rfc4193) (Unique Local IPv6 Unicast Addresses) est la suivante : 
 > 🇪🇺 An internet gateway on my local network ; the [IPv6 ULA](https://datatracker.ietf.org/doc/html/rfc4193) (Unique Local IPv6 Unicast Addresses) is as follows :
 
-[GATE.LOC.🇫🇷.◕‿◕.ST](http://[fdbe:1:ff:ff::ff:ff]) → IPv6 : http://[ffff::fffd] + IPv4 : [http://192.168.1.254](http://192.168.1.254)
+[GATE.LOC.🇫🇷.◕‿◕.ST](http://[fdbe:1:ff:ff::ff:ff]) → IPv6 : http://[fdbe:1:ff:ff::ff:ff] + IPv4 : [http://192.168.1.254](http://192.168.1.254)
 
 ```
 fdbe:1:ff:ff::ff:ff/7
