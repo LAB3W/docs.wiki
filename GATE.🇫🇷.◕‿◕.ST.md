@@ -76,6 +76,17 @@ J'installe un RADvD pour avoir la connectivité des liens "`fe80::/64`" de voisi
 
 ---
 
+
+##### IPv6::/56 block :
+ 
+<img width="1269" height="1384" alt="image" src="https://github.com/user-attachments/assets/b0022ea7-27d6-4cdc-8e98-6863b492c7ee" />
+
+##### IPv6::/104 multicasts :
+<img width="1276" height="1282" alt="image" src="https://github.com/user-attachments/assets/843800a8-09f1-4291-bae0-3eb2ade2ada1" />
+
+
+---
+
 ### Last Network's Pages 🤠 on my GitHub !
 
 - MY ISP's BOX : [BOX.🇫🇷.◕‿◕.ST](https://github.com/LAB3W/docs/wiki/BOX.%F0%9F%87%AB%F0%9F%87%B7.%E2%97%95%E2%80%BF%E2%97%95.ST) `00FF::FFFF/56` 
