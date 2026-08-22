@@ -22,8 +22,8 @@ fd00:ff:ff:ff:ff:ff:ff:f(d-e-f)/7
 IP address (full) | fd00:00ff:00ff:00ff:00ff:00ff:00ff:00f(d-e-f)
 -- | --
 
-Cette adresse IPv6 ULA est de type MULTICAST.
-> 🇪🇺 This ULA IPv6 address is of the multicast type.
+Cette adresse IPv6 ULA est de type Unique-Local Unicast (ULA).
+> 🇪🇺 This ULA IPv6 address is of the Unique-Local Unicast (ULA).
 
 Elle appartient au réseau suivant : 
 > 🇪🇺 It belongs to the following network :
