@@ -10,13 +10,13 @@ Selon moi ; la configuration IPv6 avec la gestion et distribution des adresses U
 Une boxe Internet sur mon réseau local ; l'adresse [IPv6 ULA](https://datatracker.ietf.org/doc/html/rfc4193) (Unique Local IPv6 Unicast Addresses) est la suivante : 
 > 🇪🇺 An internet boxe on my local network ; the [IPv6 ULA](https://datatracker.ietf.org/doc/html/rfc4193) (Unique Local IPv6 Unicast Addresses) is as follows :
 
-[BOX.LOC.🇫🇷.ISP.TLD](http://[fe00::fffe]) → IPv6 : http://[fe00::fffe] + IPv4 : [http://192.168.1.1](http://192.168.1.1)
+[BOX.LOC.🇫🇷.ISP.TLD](http://[fe00::fffe]) → IPv6 : http://[fd00:ff:ff:ff:ff:ff:ff:ff] + IPv4 : [http://192.168.1.1](http://192.168.1.1)
 
 La boxe du FAI (La boxe du Fournisseurs d'Accès Internet).
 > 🇪🇺 The ISP's box (The Internet Service Provider's box).
 
 ```
-fe00::fff(d-e-f)/7
+fd00:ff:ff:ff:ff:ff:ff:f(d-e-f)/7
 ```
 
 Cette adresse IPv6 ULA est de type MULTICAST.
@@ -26,8 +26,8 @@ Elle appartient au réseau suivant :
 > 🇪🇺 It belongs to the following network :
 
 ```
-IPv6 ULA Network : fe00::/7
-IPv6 ULA Network range : fe00:0000:0000:0000:0000:0000:0000:0000-ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff
+IPv6 ULA Network : fc00::/7
+IPv6 ULA Network range : fc00:0000:0000:0000:0000:0000:0000:0000-fdff:ffff:ffff:ffff:ffff:ffff:ffff:ffff
 ```
 
 Elle me distribue et configure un bloc d'IPv6 GUA "`XX00::/56`" suivant de type GUA-MULTICAST :
