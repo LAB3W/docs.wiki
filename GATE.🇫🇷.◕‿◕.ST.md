@@ -51,8 +51,8 @@ fdbe:1:ff:ff::ff:ff/7
 IP address (full) | fdbe:0001:00ff:00ff:0000:0000:00ff:00ff
 -- | --
 
-Cette adresse IPv6 ULA est de type MULTICAST.
-> 🇪🇺 This ULA IPv6 address is of the multicast type.
+Cette adresse IPv6 ULA est de type "Unique-Local Unicast (ULA)".
+> 🇪🇺 This ULA IPv6 address is of the "Unique-Local Unicast (ULA)".
 
 Elle appartient au réseau suivant : 
 > 🇪🇺 It belongs to the following network :
