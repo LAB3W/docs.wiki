@@ -138,6 +138,7 @@ Moonlight GPS SafeSpaceLanding 🚩
 
 🌐 [¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Security](https://howto.zw3b.fr/linux/securite/), [🇫🇷 🔥 My Firewall ICMPv6 - IPv6 Netfilter](https://howto.zw3b.fr/linux/securite/comment-faire-un-reseau-ipv6-firewall-icmpv6) ([Translate Page](https://howto-zw3b-fr.translate.goog/linux/securite/comment-faire-un-reseau-ipv6-firewall-icmpv6?t=dark&_x_tr_sl=fr&_x_tr_tl=en&_x_tr_hl=auto)).
 
+[🇫🇷 🔥My Firewall IPv6 ICMPv6 - ULA / MULTICAST / SWAN](https://howto.zw3b.fr/pub/vpn/firewall-ipv6.sh.txt) 🌐 
 
 #### My 2026 Personnal Security 
 
