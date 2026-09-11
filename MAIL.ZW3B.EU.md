@@ -375,10 +375,13 @@ Certificate:
 
 #### MY ZIMBRA CONFIGURATION and POSTFIX
 
-Redémarer les services "MTA" :
+Restart services "MTA" :
 
+```
+zimbra@mail:~$ zmmtactl restart
+```
 
-Lire les logs : 
+Read logs : 
 
 ```bash
 zimbra@mail:~$ tail -f /opt/zimbra/log/*.log /var/log/zimbra.log  | ccze -A
