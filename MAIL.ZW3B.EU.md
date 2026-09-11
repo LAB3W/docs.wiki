@@ -78,8 +78,13 @@ What is Forward Secrecy : https://www.postfix.org/FORWARD_SECRECY_README.html#df
 
 #### SMTPS protocol viewed from the outside
 
-```
-# nmap --script ssl-enum-ciphers -p 465 smtp.zw3b.eu -6
+
+<details>
+<summary># nmap --script ssl-enum-ciphers -p 465 smtp.zw3b.eu -6</summary>
+
+---
+
+```bash
 Starting Nmap 7.93 ( https://nmap.org ) at 2026-09-11 13:55 CEST
 Nmap scan report for smtp.zw3b.eu (2607:5300:60:9389:17:4c1:0:1b)
 Host is up (0.10s latency).
@@ -107,9 +112,15 @@ PORT    STATE SERVICE
 
 Nmap done: 1 IP address (1 host up) scanned in 8.81 seconds
 ```
+</details>
 
-```
-# nmap --script ssl-enum-ciphers -p 465 smtp.zw3b.eu -4
+
+<details>
+<summary># nmap --script ssl-enum-ciphers -p 465 smtp.zw3b.eu -4</summary>
+
+---
+
+```bash
 Starting Nmap 7.93 ( https://nmap.org ) at 2026-09-11 13:57 CEST
 Nmap scan report for smtp.zw3b.eu (158.69.126.137)
 Host is up (0.10s latency).
@@ -138,12 +149,15 @@ PORT    STATE SERVICE
 
 Nmap done: 1 IP address (1 host up) scanned in 8.20 seconds
 ```
+</details>
 
+
+<details>
+<summary># echo | openssl s_client -showcerts -connect smtp.zw3b.eu:465 -servername smtp.zw3b.eu -tls1_2</summary>
 
 ---
 
 ```bash
-# echo | openssl s_client -showcerts -connect smtp.zw3b.eu:465 -servername smtp.zw3b.eu -tls1_2
 CONNECTED(00000003)
 depth=3 C = US, O = Internet Security Research Group, CN = ISRG Root X2
 verify return:1
@@ -209,9 +223,15 @@ SSL-Session:
 ---
 DONE
 ```
+</details>
 
-```
-# echo | openssl s_client -showcerts -connect smtp.zw3b.eu:465 -servername smtp.zw3b.eu -tls1_3
+
+<details>
+<summary># echo | openssl s_client -showcerts -connect smtp.zw3b.eu:465 -servername smtp.zw3b.eu -tls1_3</summary>
+
+---
+
+```bash
 CONNECTED(00000003)
 depth=3 C = US, O = Internet Security Research Group, CN = ISRG Root X2
 verify return:1
@@ -252,8 +272,13 @@ Verify return code: 0 (ok)
 ---
 DONE
 ```
+</details>
 
-Certificat Render : 
+
+<details>
+<summary>View the certificate used for the protocol :</summary>
+
+---
 
 ```bash
 # echo | openssl s_client -showcerts -connect smtp.zw3b.eu:465 -servername smtp.zw3b.eu -tls1_3 | openssl x509 -text -noout
@@ -344,6 +369,9 @@ Certificate:
         a1:d6:21:17:6a:f9:a8:88:dd:39:65:91:25:c4:6e:88:11:f5:
         6b:ab:8e:3d:2c:d2:93:ca:b7:52:a6:ce:e7
 ```
+</details>
+
+---
 
 #### MY ZIMBRA CONFIGURATION and POSTFIX
 
