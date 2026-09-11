@@ -1,8 +1,8 @@
 Hy,
 > Bonjour,
 
-I am setting up a mail server for my domain name "lab3w.fr".
-> J'installe un serveur de mail pour mon nom de domaine "lab3w.fr" 
+I am setting up a mail server for my domain name "lab3w.fr" and more.
+> J'installe un serveur de mail pour mon nom de domaine "lab3w.fr" et d'autres.
 
 This is where I am at the moment - I have a problem; I'm stuck at the initial configuration stage.
 > J'en suis là pour le moment - j'ai un problème ; je peut dire sur configuration initiale. 
