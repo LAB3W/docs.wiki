@@ -345,4 +345,137 @@ Certificate:
         6b:ab:8e:3d:2c:d2:93:ca:b7:52:a6:ce:e7
 ```
 
+#### MY ZIMBRA CONFIGURATION and POSTFIX
+
+Redémarer les services "MTA" :
+
+
+Lire les logs : 
+
+```bash
+zimbra@mail:~$ tail -f /opt/zimbra/log/*.log /var/log/zimbra.log  | ccze -A
+```
+
+```bash
+zimbra@mail:~$ zmprov gs $(zmhostname) | grep Port
+zimbraAdminPort: 7071
+zimbraAdminProxyPort: 9071
+zimbraCBPolicydBindPort: 10031
+zimbraChatXmppPort: 5222
+zimbraChatXmppSslPort: 5223
+zimbraChatXmppSslPortEnabled: FALSE
+zimbraClamAVListenPort: 3310
+zimbraDocumentEditingCallbackPort: 7074
+zimbraExtensionBindPort: 7072
+zimbraImapBindPort: 143
+zimbraImapProxyBindPort: 7143
+zimbraImapSSLBindPort: 993
+zimbraImapSSLProxyBindPort: 7993
+zimbraLmtpBindPort: 7025
+zimbraMailPort: 80
+zimbraMailProxyPort: 0
+zimbraMailSSLClientCertPort: 9443
+zimbraMailSSLPort: 443
+zimbraMailSSLProxyClientCertPort: 3443
+zimbraMailSSLProxyPort: 0
+zimbraMemcachedBindPort: 11211
+zimbraMessageChannelPort: 7285
+zimbraMilterBindPort: 7026
+zimbraMtaAuthPort: 7073
+zimbraMtaSmtpdClientPortLogging: no
+zimbraNotifyBindPort: 7035
+zimbraNotifySSLBindPort: 7036
+zimbraPop3BindPort: 110
+zimbraPop3ProxyBindPort: 7110
+zimbraPop3SSLBindPort: 995
+zimbraPop3SSLProxyBindPort: 7995
+zimbraRemoteImapBindPort: 8143
+zimbraRemoteImapSSLBindPort: 8993
+zimbraRemoteManagementPort: 1234
+zimbraSmtpPort: 25
+```
+
+Postfix "`main.cf`" ciphers :
+
+```bash
+zimbra@mail:~$ cat /opt/zimbra/common/conf/main.cf | grep ciphers
+lmtp_tls_ciphers = high
+smtp_tls_ciphers = high
+smtp_tls_mandatory_ciphers = high
+lmtp_tls_mandatory_ciphers = high
+lmtp_tls_exclude_ciphers =
+smtpd_tls_mandatory_ciphers = high
+smtpd_tls_ciphers = high
+smtpd_tls_exclude_ciphers = aNULL, MD5, DES, RC4, 3DES, EDH
+smtpd_tls_mandatory_exclude_ciphers = aNULL, MD5
+
+```
+
+Zimbra "`config`" ciphers : https://wiki.zimbra.com/wiki/Cipher_suites
+
+```bash
+zimbra@mail:~$ zmprov gs $(zmhostname) | grep Ciphers
+zimbraMtaLmtpTlsCiphers: high
+zimbraMtaLmtpTlsMandatoryCiphers: high
+zimbraMtaSmtpTlsCiphers: high
+zimbraMtaSmtpTlsMandatoryCiphers: high
+zimbraMtaSmtpdTlsCiphers: high
+zimbraMtaSmtpdTlsExcludeCiphers: aNULL, MD5, DES, RC4, 3DES, EDH
+zimbraMtaSmtpdTlsMandatoryCiphers: high
+zimbraReverseProxySSLCiphers: TLS_AES_256_GCM_SHA384:TLS_AES_128_GCM_SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:DHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:DHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-SHA384:ECDHE-RSA-AES256-SHA384:DHE-RSA-AES256-SHA256:ECDHE-ECDSA-AES128-SHA256:ECDHE-RSA-AES128-SHA256:DHE-RSA-AES128-SHA256:ECDHE-ECDSA-AES256-SHA:ECDHE-RSA-AES256-SHA:DHE-RSA-AES256-SHA:ECDHE-ECDSA-AES128-SHA:ECDHE-RSA-AES128-SHA:DHE-RSA-AES128-SHA:RSA-PSK-AES256-GCM-SHA384:DHE-PSK-AES256-GCM-SHA384:AES256-GCM-SHA384:PSK-AES256-GCM-SHA384:RSA-PSK-AES128-GCM-SHA256:DHE-PSK-AES128-GCM-SHA256:AES128-GCM-SHA256:PSK-AES128-GCM-SHA256:AES256-SHA256:AES128-SHA256:ECDHE-PSK-AES256-CBC-SHA384:ECDHE-PSK-AES256-CBC-SHA:SRP-RSA-AES-256-CBC-SHA:SRP-AES-256-CBC-SHA:RSA-PSK-AES256-CBC-SHA384:DHE-PSK-AES256-CBC-SHA384:RSA-PSK-AES256-CBC-SHA:DHE-PSK-AES256-CBC-SHA:AES256-SHA:PSK-AES256-CBC-SHA384:PSK-AES256-CBC-SHA:ECDHE-PSK-AES128-CBC-SHA256:ECDHE-PSK-AES128-CBC-SHA:SRP-RSA-AES-128-CBC-SHA:SRP-AES-128-CBC-SHA:RSA-PSK-AES128-CBC-SHA256:DHE-PSK-AES128-CBC-SHA256:RSA-PSK-AES128-CBC-SHA:DHE-PSK-AES128-CBC-SHA:AES128-SHA:PSK-AES128-CBC-SHA256:PSK-AES128-CBC-SHA
+
+```
+
+---
+
+The problem lies in the Zimbra configuration for OpenSSL ciphers:
+> Le problème vient dans la configuration Zimbra pour les Ciphers OpenSSL :
+
+```bash
+zimbra@mail:~$ /opt/zimbra/common/bin/openssl ciphers
+TLS_AES_256_GCM_SHA384:TLS_AES_128_GCM_SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:DHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:DHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-SHA384:ECDHE-RSA-AES256-SHA384:DHE-RSA-AES256-SHA256:ECDHE-ECDSA-AES128-SHA256:ECDHE-RSA-AES128-SHA256:DHE-RSA-AES128-SHA256:ECDHE-ECDSA-AES256-SHA:ECDHE-RSA-AES256-SHA:DHE-RSA-AES256-SHA:ECDHE-ECDSA-AES128-SHA:ECDHE-RSA-AES128-SHA:DHE-RSA-AES128-SHA:RSA-PSK-AES256-GCM-SHA384:DHE-PSK-AES256-GCM-SHA384:AES256-GCM-SHA384:PSK-AES256-GCM-SHA384:RSA-PSK-AES128-GCM-SHA256:DHE-PSK-AES128-GCM-SHA256:AES128-GCM-SHA256:PSK-AES128-GCM-SHA256:AES256-SHA256:AES128-SHA256:ECDHE-PSK-AES256-CBC-SHA384:ECDHE-PSK-AES256-CBC-SHA:SRP-RSA-AES-256-CBC-SHA:SRP-AES-256-CBC-SHA:RSA-PSK-AES256-CBC-SHA384:DHE-PSK-AES256-CBC-SHA384:RSA-PSK-AES256-CBC-SHA:DHE-PSK-AES256-CBC-SHA:AES256-SHA:PSK-AES256-CBC-SHA384:PSK-AES256-CBC-SHA:ECDHE-PSK-AES128-CBC-SHA256:ECDHE-PSK-AES128-CBC-SHA:SRP-RSA-AES-128-CBC-SHA:SRP-AES-128-CBC-SHA:RSA-PSK-AES128-CBC-SHA256:DHE-PSK-AES128-CBC-SHA256:RSA-PSK-AES128-CBC-SHA:DHE-PSK-AES128-CBC-SHA:AES128-SHA:PSK-AES128-CBC-SHA256:PSK-AES128-CBC-SHA
+```
+
+I do not see the algorithms "TLS_AES_256_GCM_SHA384" and "TLS_CHACHA20_POLY1305_SHA256"—it seems to me that the OpenSSL library needs to be updated.
+> Je ne vois pas les Algorithmes : "TLS_AES_256_GCM_SHA384", "TLS_CHACHA20_POLY1305_SHA256" - Il me semble qu'il faut mettre à jour la bibliothèques OpenSSL.
+
+---
+
+Personnal configurations  informations : 
+
+```
+# CIPHERS LIST HIGH / STRENGTH
+zimbra@mail:~$ postconf tls_high_cipherlist
+tls_high_cipherlist = aNULL:-aNULL:HIGH:@STRENGTH
+```
+
+```
+zimbra@mail:~$ /opt/zimbra/common/sbin/postconf | grep -E "smtpd_tls(_mandatory|)_ciphers"
+smtpd_tls_ciphers = high
+smtpd_tls_mandatory_ciphers = high
+tlsproxy_tls_ciphers = $smtpd_tls_ciphers
+tlsproxy_tls_mandatory_ciphers = $smtpd_tls_mandatory_ciphers
+```
+
+```
+zimbra@mail:~$ /opt/zimbra/common/sbin/postconf | grep -E "smtpd_tls(_mandatory|)_protocols"
+smtpd_tls_mandatory_protocols = !SSLv2, !SSLv3
+smtpd_tls_protocols = >=TLSv1.2
+tlsproxy_tls_mandatory_protocols = $smtpd_tls_mandatory_protocols
+tlsproxy_tls_protocols = $smtpd_tls_protocols
+```
+
+```
+zimbra@mail:~$ /opt/zimbra/common/sbin/postconf | grep -E "smtp(_|d_)tls_security_level|smtp_dns_support_level"
+postscreen_tls_security_level = $smtpd_tls_security_level
+smtp_dns_support_level = dnssec
+smtp_tls_security_level = dane
+smtpd_tls_security_level = may
+tlsproxy_client_level = $smtp_tls_security_level
+tlsproxy_tls_security_level = $smtpd_tls_security_level
+```
+
+
+
+
 Romain.
