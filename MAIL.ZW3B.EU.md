@@ -11,6 +11,9 @@ This is where I am at the moment - I have a problem; I'm stuck at the initial co
 It is Zimbra 10 ; I used..
 > C'est un Zimbra 10 ; j'ai utilisé..
 
+I have the account [LAB3W.ORJ](https://forums.zimbra.org/memberlist.php?mode=viewprofile&u=310944) on their discussion forum.
+> J'ai le compte [LAB3W.ORJ](https://forums.zimbra.org/memberlist.php?mode=viewprofile&u=310944) sur leur forum de discussions.
+
 SMTP/POP/IMAP transaction security is paramount.
 > La sécurité des transactions SMTP/POP/IMAP est primordiale.
 
