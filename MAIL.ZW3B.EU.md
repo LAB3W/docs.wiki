@@ -14,6 +14,12 @@ It is Zimbra 10 ; I used..
 SMTP/POP/IMAP transaction security is paramount.
 > La sécurité des transactions SMTP/POP/IMAP est primordiale.
 
+> [!NOTE]
+> I have already configured DNSSEC for my domain names and TLSA records for DANE on my network for certain application services (HTTPS/SMTPS).
+>> J'ai déjà configuré sur mon réseau DNSSEC sur mes noms de domaines et les champs TLSA pour DANE pour certains services de mes applications (HTTPS/SMPTPS).
+>
+> Infos :
+🌐 [¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Servers](https://howto.zw3b.fr/linux/serveurs/), [🇫🇷 BIND9 Masters and Slaves Configuration](https://howto.zw3b.fr/linux/serveurs/configuration-bind9-master-and-slaves) ([Translate Page](https://howto-zw3b-fr.translate.goog/linux/serveurs/configuration-bind9-master-and-slaves?t=dark&_x_tr_sl=fr&_x_tr_tl=en&_x_tr_hl=auto))
 
 ## Zimbra - MTA + Webmail : mail.zw3b.eu
 
@@ -31,7 +37,8 @@ DMARC: After ensuring proper DKIM and SPF compliance ; How to configure your act
 
 > * Comment avoir DNS Records DMARC enabled - DKIM SPF ? 
 DMARC : Après la bonne conformité DKIM,SPF ; Comment configurer votre politique visiblement active qui spécifie "serveur récepteur : si tu recois un mail d'un de mes domaines ; sur 100% des emails que tu recois, je te demande de vérifier leur bonne signature ; je souhaite que les mails signés soient acceptés normalement, les autres en quarantaine ou jetés selon ma politique".
-* https://howto.zw3b.fr/linux/serveurs/comment-avoir-dns-records-dmarc-enabled-dkim-spf
+
+🌐 [¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Servers](https://howto.zw3b.fr/linux/serveurs/), [🇫🇷 How to enable DNS Records DMARC - DKIM SPF?](https://howto.zw3b.fr/linux/serveurs/comment-avoir-dns-records-dmarc-enabled-dkim-spf) ([Translate Page](https://howto-zw3b-fr.translate.goog/linux/serveurs/linux/serveurs/comment-avoir-dns-records-dmarc-enabled-dkim-spf?t=dark&_x_tr_sl=fr&_x_tr_tl=en&_x_tr_hl=auto))
 
 Example of how to verify the secure connection type (exchange) using Nmap / OpenSSL – Cipher suites :
 > Exemple pour vérifier le type (l'échange) de connexion sécurisé avec Nmap / OpenSSL - Suites de chiffrement : 
