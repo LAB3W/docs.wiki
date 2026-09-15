@@ -536,7 +536,7 @@ And On Zimbra forum :
 
 I was looking for this script again -- "`acme-certif-date_verification.bash`" -- DANE / DNSSEC signatures : valid or not valid ? [commentaire 45](https://www.debian-fr.org/t/dane-dnssec-signatures-valid-or-not-valid/86932/45) sur le forum Debian-FR.org.
 
-The "`acme-certif-date_verification.bash`" script updates Let's Encrypt TLS certificates for Zimbra across my servers, as well as the TLSA records for the "web" (i.e., "_443._tcp.vhost.domain.tld") and "mail" (i.e., "`_25._tcp.vhost.domain.tld`") certificates using "nsupdate".
+The "`acme-certif-date_verification.bash`" script updates Let's Encrypt TLS certificates for Zimbra across my servers, as well as the TLSA records for the "web" (i.e., "`_443._tcp.vhost.domain.tldv`") and "mail" (i.e., "`_25._tcp.vhost.domain.tld`") certificates using "`nsupdate`".
 
 If that helps 🤠
 
