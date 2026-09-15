@@ -538,7 +538,7 @@ I was looking for this script again -- "`acme-certif-date_verification.bash`" --
 
 The "`acme-certif-date_verification.bash`" script updates Let's Encrypt TLS certificates for Zimbra across my servers, as well as the TLSA records for the "web" (i.e., "`_443._tcp.vhost.domain.tldv`") and "mail" (i.e., "`_25._tcp.vhost.domain.tld`") certificates using "`nsupdate`".
 
-[Result : ZW3B.EU - DNSSEC and SMTP DANE TLS adoption survey (updated daily, by ~21:00 UTC)](https://stats.dnssec-tools.org/explore/?zw3b.eu)
+[Result : LAB3W.FR - DNSSEC and SMTP DANE TLS adoption survey (updated daily, by ~21:00 UTC)](https://stats.dnssec-tools.org/explore/?lab3w.fr)
 
 If that helps 🤠
 
