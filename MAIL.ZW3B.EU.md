@@ -546,14 +546,15 @@ If that helps 🤠
 ---
 
 <details>
-<summary>For informations "/var/log/zimbra.log" - Connection with key-exchange :</summary>
+<summary>For informations "/var/log/zimbra.log" - Connection with key-exchange</summary>
 
 ---
+
+TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits) key-exchange X25519 server-signature ECDSA (P-384)
 
 ```bash
 ==> /var/log/zimbra.log <==
 
-# connection with TLSv1.3 with key-exchange  ---
 Sep 15 14:07:17 mail postfix/postscreen[999013]: CONNECT from [10.105.0.1]:60222 to [10.104.0.2]:25
 Sep 15 14:07:17 mail postfix/postscreen[999013]: ALLOWLISTED [10.105.0.1]:60222
 
@@ -565,8 +566,42 @@ Sep 15 14:07:17 mail postfix/smtpd[1012714]: DBD5DE6094: client=unknown[10.105.0
 # message...
 
 ```
-
 </details>
+
+
+<details>
+<summary>For informations "/var/log/zimbra.log" - Connection with key-exchange</summary>
+
+---
+
+TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits) key-exchange X25519 server-signature ECDSA (P-384) server-digest SHA384
+
+The command test of a server : 
+
+```bash
+
+⛔🔜 root@srv-fr.h1:~ # echo | openssl s_client -starttls smtp -showcerts -connect smtp.zw3b.eu:25 -servername smtp.zw3b.eu
+```
+
+The logs in the server "zimbra" : 
+
+```bash
+zimbra@mail:~$ tail -f /var/log/zimbra.log
+
+==> /var/log/zimbra.log <==
+
+Sep 15 14:35:46 mail postfix/postscreen[999013]: CONNECT from [2a01:cb1d:6aa:b400:1ab3:116:0:1]:34030 to [2607:5300:60:9389:17:4c1:0:1b]:25
+Sep 15 14:35:46 mail postfix/postscreen[999013]: PASS OLD [2a01:cb1d:6aa:b400:1ab3:116:0:1]:34030
+
+Sep 15 14:35:46 mail postfix/smtpd[1032130]: connect from unknown[2a01:cb1d:6aa:b400:1ab3:116:0:1]
+Sep 15 14:35:46 mail postfix/smtpd[1032130]: Anonymous TLS connection established from unknown[2a01:cb1d:6aa:b400:1ab3:116:0:1]: TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits) key-exchange X25519 server-signature ECDSA (P-384) server-digest SHA384
+Sep 15 14:35:46 mail postfix/smtpd[1032130]: lost connection after STARTTLS from unknown[2a01:cb1d:6aa:b400:1ab3:116:0:1]
+Sep 15 14:35:46 mail postfix/smtpd[1032130]: disconnect from unknown[2a01:cb1d:6aa:b400:1ab3:116:0:1] ehlo=1 starttls=1 commands=2
+```
+</details>
+
+
+
 
 
 Romain.
