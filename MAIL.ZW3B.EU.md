@@ -543,4 +543,30 @@ Result a other : [ZW3B.EU - DNSSEC and SMTP DANE TLS adoption survey (updated da
 
 If that helps 🤠
 
+---
+
+<details>
+<summary>For informations "/var/log/zimbra.log" - Connection with key-exchange :</summary>
+
+---
+
+```bash
+==> /var/log/zimbra.log <==
+
+# connection with TLSv1.3 with key-exchange  ---
+Sep 15 14:07:17 mail postfix/postscreen[999013]: CONNECT from [10.105.0.1]:60222 to [10.104.0.2]:25
+Sep 15 14:07:17 mail postfix/postscreen[999013]: ALLOWLISTED [10.105.0.1]:60222
+
+Sep 15 14:07:17 mail postfix/smtpd[1012714]: connect from unknown[10.105.0.1]
+Sep 15 14:07:17 mail postfix/smtpd[1012714]: Anonymous TLS connection established from unknown[10.105.0.1] TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits) key-exchange X25519 server-signature ECDSA (P-384)
+Sep 15 14:07:17 mail postfix/smtpd[1012714]: NOQUEUE: filter: RCPT from unknown[10.105.0.1] <root@ww2.zw3b.eu>: Sender address triggers FILTER smtp-amavis:[::1]:10026; from=<root@ww2.zw3b.eu> to=<addr-mail@domain.tld> proto=ESMTP helo=<ww2.zw3b.eu>
+Sep 15 14:07:17 mail postfix/smtpd[1012714]: DBD5DE6094: client=unknown[10.105.0.1]
+
+# message...
+
+```
+
+</details>
+
+
 Romain.
