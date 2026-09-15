@@ -524,5 +524,20 @@ And while we're at it, let's include "ML-KEM" too 😉
 > With ML-DSA-44 validation enabled, 1.1.1.1 lets us test both challenges at Internet scale: carrying larger DNS responses and preventing fallback to conventional signatures.
 
 
+Note of 2026-09-15 :
+
+I created this article on Debian-FR.org in November 2023 – on [DANE DNS-SEC TLSA on RR smtp.domain.tld](https://www.debian-fr.org/t/dane-dns-sec-tlsa-on-rr-smtp-domain-tld/89117).
+
+And On Zimbra forum :
+
+* [Let's Encrypt certicates - ca.pem (old certif) <-> commercial_3.pem](https://forums.zimbra.org/viewtopic.php?p=311698#p311698)
+* [Authentication-Results: [..] (amavis); dkim=neutral reason="invalid (unsupported algorithm ed25519-sha256)"](https://forums.zimbra.org/viewtopic.php?t=72379)
+* And "today" : [Installing Zimbra 10 and precautions](https://forums.zimbra.org/viewtopic.php?p=318636#p318636)
+
+I was looking for this script again -- "`acme-certif-date_verification.bash`" -- DANE / DNSSEC signatures : valid or not valid ? [commentaire 45](https://www.debian-fr.org/t/dane-dnssec-signatures-valid-or-not-valid/86932/45) sur le forum Debian-FR.org.
+
+The "`acme-certif-date_verification.bash`" script updates Let's Encrypt TLS certificates for Zimbra across my servers, as well as the TLSA records for the "web" (i.e., "_443._tcp.vhost.domain.tld") and "mail" (i.e., "`_25._tcp.vhost.domain.tld`") certificates using "nsupdate".
+
+If that helps 🤠
 
 Romain.
