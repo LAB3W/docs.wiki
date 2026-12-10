@@ -9,23 +9,24 @@
 
 ```bash
 # Example - ISP Country
-FR | subnet-level I | `2a01:cb1d::/32` 	| `2a01:cb1d:0000:0000:0000:0000:0000:0000-2a01:cb1d:ffff:ffff:ffff:ffff:ffff:ffff` |  (256 networks `/40`)
+FR | subnet-level I | `2a01:cb1d::/32` 	| `2a01:cb1d:0000:0000:0000:0000:0000:0000-2a01:cb1d:ffff:ffff:ffff:ffff:ffff:ffff` |  (256 networks `/40`) - (GLOBAL-UNICAST-ADDRESS IPV6)
 
 # Example - ISP City
-VA | subnet-level II | `2a01:cb1d:836::/48`		| `2a01:cb1d:0836:0000:0000:0000:0000:0000-2a01:cb1d:0836:ffff:ffff:ffff:ffff:ffff` (4 networks `/50`)
-RO | subnet-level III | `2a01:cb1d:836:8000::/50`	| `2a01:cb1d:0836:8000:0000:0000:0000:0000-2a01:cb1d:0836:bfff:ffff:ffff:ffff:ffff` (16,384 networks `/64`)
+VA | subnet-level II | `2a01:cb1d:836::/48`		| `2a01:cb1d:0836:0000:0000:0000:0000:0000-2a01:cb1d:0836:ffff:ffff:ffff:ffff:ffff` (4 networks `/50`) - (GLOBAL-UNICAST-ADDRESS IPV6)
+RO | subnet-level III | `2a01:cb1d:836:8000::/50`	| `2a01:cb1d:0836:8000:0000:0000:0000:0000-2a01:cb1d:0836:bfff:ffff:ffff:ffff:ffff` (16,384 networks `/64`) - (GLOBAL-UNICAST-ADDRESS IPV6)
 										| |
 										| +-- `FF` (MULTICAST) `::/7`
 										| | 
 										| +-- `FE` (ICMPv6) `80` LINK-LOCAL-UNICAST `::/7` = `C0` (Site-Local scoped address prefix `::/10`) + `00` (RESERVED `::/10`)
 										| |\
-										| | +- `C` (client) `/8`
-										| | +- `D` (dlink) `/8`
-										| | +- `E` (encrypted) `/10` 		
-										| | +- (`F-0`) (....) `/7`
+										| | +- (`F-0`) (....) `/7` - Unique-Local Unicast (Unique Local Address (ULA)
+										| | +- `C` (client) `/8` - Unique-Local Unicast (Unique Local Address (ULA)
+										| | +- `D` (dlink) `/8` - Unique-Local Unicast (Unique Local Address (ULA)
+										| | +- `E` (encrypted) `/10` - Unique-Local Unicast (Unique Local Address (ULA)
+										| | +- `8` (encrypted) `/10` - Unique-Local Unicast (Unique Local Address (ULA)
 
 # Example - The citizen's Internet Service Provider
-ST | subnet-level IV |  `2a01:cb1d:836:874d::1/64`		| `22a01:cb1d:0836:874d:0000:0000:0000:0000-2a01:cb1d:0836:874d:ffff:ffff:ffff:ffff`  (1,099,511,627,776 networks `/104` MULTICASTs OF 16,777,216 addresses `/128`))	- 
+ST | subnet-level IV |  `2a01:cb1d:836:874d::1/64`		| `22a01:cb1d:0836:874d:0000:0000:0000:0000-2a01:cb1d:0836:874d:ffff:ffff:ffff:ffff`  (1,099,511,627,776 networks `/104` MULTICASTs OF 16,777,216 addresses `/128`)) - (GLOBAL-UNICAST-ADDRESS IPV6) 
 ```
 
 🛠 [GestióIP : IPv4/IPv6 subnet calculator](http://www.gestioip.net/cgi-bin/subnet_calculator.cgi)
