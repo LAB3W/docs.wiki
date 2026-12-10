@@ -31,7 +31,7 @@ RO | subnet-level III | `2a01:cb1d:836:8000::/50`	| `2a01:cb1d:0836:8000:0000:00
 										| |
 										| | +- (`F-0`) (....) `/7` - Unique-Local Unicast (Unique Local Address (ULA)
 										| | 
-
+										| |
 										| | 
 
 # Example - The citizen's Internet Service Provider
@@ -41,6 +41,8 @@ ST | subnet-level IV |  `2a01:cb1d:836:874d::1/64`		| `22a01:cb1d:0836:874d:0000
 										  | +-- `FA` (RESERVED) `::/7` - `fa00:0000:0000:0000:0000:0000:0000:0000-fbff:ffff:ffff:ffff:ffff:ffff:ffff:ffff`
 										  | +-- HOME LAB
 										  | +-- `FF` (MULTICAST) `::/8` - `ff00:0000:0000:0000:0000:0000:0000:0000-ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff`
+										| |
+										| + -- NEIGHBOR
 ```
 
 🛠 [GestióIP : IPv4/IPv6 subnet calculator](http://www.gestioip.net/cgi-bin/subnet_calculator.cgi)
