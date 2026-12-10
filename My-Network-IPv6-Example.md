@@ -9,14 +9,13 @@
 
 ```bash
 FR | subnet-level I | `2a01:cb1d::/32` 			| `2a01:cb1d:0000:0000:0000:0000:0000:0000-2a01:cb1d:ffff:ffff:ffff:ffff:ffff:ffff` |  (256 networks `/40`)
-
-
+| - | - | - |
 VA | s | `2a01:cb1d:836::/48`			| `2a01:cb1d:0836:0000:0000:0000:0000:0000-2a01:cb1d:0836:ffff:ffff:ffff:ffff:ffff` (4 networks `/50`)
 RO | s | `2a01:cb1d:836:8000::/50`		| `2a01:cb1d:0836:8000:0000:0000:0000:0000-2a01:cb1d:0836:bfff:ffff:ffff:ffff:ffff` (16,384 networks `/64`)
 						| |
-						| +-- `FF` (MULTICAST)
+						| +-- `FF` (MULTICAST) `::/7`
 						| | 
-						| +-- `FE` (ICMPv6)
+						| +-- `FE` (ICMPv6) `80` LINK-LOCAL-UNICAST `::/7` = `C0` (Site-Local scoped address prefix `::/10`) + `00` (RESERVED `::/10`)
 						| |\
 						| | +- `C` (client) `/8`
 						| | +- `D` (dlink) `/8`
