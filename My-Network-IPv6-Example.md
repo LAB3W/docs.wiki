@@ -23,7 +23,7 @@ RO | subnet-level III | `2a01:cb1d:836:8000::/50`	| `2a01:cb1d:0836:8000:0000:00
 										| +- `FD` (dlink) `/8` - Unique-Local Unicast (Unique Local Address (ULA)
 										| +- `FE` (encrypted) `/10` - Unique-Local Unicast (Unique Local Address (ULA)
 										| |    |  \
-										| |    |   + `80` (ICMPv6) `` LINK-LOCAL-UNICAST `::/7` 
+										| |    |   + `80` (ICMPv6) LINK-LOCAL-UNICAST `::/7` 
 										| |    |   + `C0` (Site-Local scoped address prefix `::/10`)
 										| |    |   + `00` (RESERVED `::/10`)
 										| |    |   
