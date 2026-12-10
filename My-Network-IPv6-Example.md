@@ -1,19 +1,168 @@
+> [!NOTE]
+> **strongSwan** Docs : [IPv6 and the Neighbor Discovery Protocol](https://docs.strongswan.org/docs/latest/config/IPv6Ndp.html)
+>
+> Overview
+> 
+> When using IPv6 a potential pitfall is that traffic selectors of established tunnels might also cover packets used by the Neighbor Discovery Protocol (NDP), in particular if all traffic is tunneled (traffic selector is `::/0`). Thus looking up link layer addresses of peers and routers might fail or locally assigned IP addresses might disappear.
+
 # Network IPv6 Example
 
 ```bash
-VA : 2a01:cb1d:836::/48			2a01:cb1d:0836:0000:0000:0000:0000:0000-2a01:cb1d:0836:ffff:ffff:ffff:ffff:ffff (4 networks /50)
-RO : 2a01:cb1d:836:8000::/50		2a01:cb1d:0836:8000:0000:0000:0000:0000-2a01:cb1d:0836:bfff:ffff:ffff:ffff:ffff (16,384 networks /64)
-					|
-					+-- FF (MULTICAST)
-					| 
-					+-- FE (ICMPv6)
-					|\
-					| +- C (client) /8
-					| +- D (dlink) /8
-					| +- E (encrypted) /10 		
-					| +- (F-0) (....) /10
+FR | subnet-level I | 2a01:cb1d::/32 			| 2a01:cb1d:0000:0000:0000:0000:0000:0000-2a01:cb1d:ffff:ffff:ffff:ffff:ffff:ffff |  (256 networks /40)
 
-ST : 2a01:cb1d:836:874d::1/64		2a01:cb1d:0836:8000:0000:0000:0000:0000-2a01:cb1d:0836:bfff:ffff:ffff:ffff:ffff  (72,057,594,037,927,936 networks /104 (16,777,216 addresses /128))	
+
+VA | s | 2a01:cb1d:836::/48			| 2a01:cb1d:0836:0000:0000:0000:0000:0000-2a01:cb1d:0836:ffff:ffff:ffff:ffff:ffff (4 networks /50)
+RO | s | 2a01:cb1d:836:8000::/50		|  2a01:cb1d:0836:8000:0000:0000:0000:0000-2a01:cb1d:0836:bfff:ffff:ffff:ffff:ffff (16,384 networks /64)
+					| |
+					| +-- FF (MULTICAST)
+					| | 
+					| +-- FE (ICMPv6)
+					| |\
+					| | +- C (client) /8
+					| | +- D (dlink) /8
+					| | +- E (encrypted) /10 		
+					| | +- (F-0) (....) /10
+
+ST | s |  2a01:cb1d:836:874d::1/64		2a01:cb1d:0836:8000:0000:0000:0000:0000-2a01:cb1d:0836:bfff:ffff:ffff:ffff:ffff  (72,057,594,037,927,936 networks /104 (16,777,216 addresses /128))	
 ```
 
 🤠
+
+---
+
+#### IPv6 Addressing Architecture - [2.7. Multicast Addresses](https://www.rfc-editor.org/rfc/rfc4291.html#section-2.7)
+
+An IPv6 multicast address is an identifier for a group of interfaces (typically on different nodes).  An interface may belong to any number of multicast groups.  Multicast addresses have the following format :
+
+|||||
+| :--: | :--: | :--: | :--: |
+|   8    |  4 |  4 |                  112 bits                   |
+|11111111|_flgs_|_scop_|                  _group ID_                   |
+
+binary 11111111 at the start of the address identifies the address as being a multicast address.
+
+||||||
+| :--: | :--: | :--: | :--: | :--: |
+|_flgs_ is a set of 4 flags : |`0`|`R`|`P`|`T`|
+
+The high-order flag is reserved, and must be initialized to 0.
+
+- _T_ = `0` indicates a permanently-assigned ("well-known") multicast address, assigned by the Internet Assigned Numbers Authority (IANA).
+- _T_ = `1` indicates a non-permanently-assigned ("transient" or "dynamically" assigned) multicast address.
+
+* The _P_ flag's definition and usage can be found in [[RFC3306](https://www.rfc-editor.org/rfc/rfc3306)].
+* The _R_ flag's definition and usage can be found in [[RFC3956](https://www.rfc-editor.org/rfc/rfc3956)].
+
+_scop_ is a 4-bit multicast scope value used to limit the scope of the multicast group.  The values are as follows :
+
+> [!IMPORTANT]
+> `0`  reserved
+> `1`  Interface-Local scope
+> `2`  Link-Local scope
+> `3`  reserved
+> `4`  Admin-Local scope
+> `5`  Site-Local scope
+> `6`  (unassigned)
+> `7`  (unassigned)
+> `8`  Organization-Local scope
+> `9`  (unassigned)
+> `A`  (unassigned)
+> `B`  (unassigned)
+> `C`  (unassigned)
+> `D`  (unassigned)
+> `E`  Global scope
+> `F`  reserved
+
+* _Interface-Local scope_ (`1`) spans only a single interface on a node **and is useful only for loopback transmission of multicast**.
+* _Link-Local multicast scope_ (`2`) spans the same topological region as the corresponding unicast scope.
+* _Admin-Local scope_ (`4`) is the smallest scope that must be administratively configured, i.e., not automatically derived from physical connectivity or other, non-multicast-related configuration.
+* _Site-Local scope_ (`5`) is intended to span a single site.
+* _Organization-Local scope_ (`8`) is intended to span multiple sites belonging to a single organization.
+* scopes labeled "(_unassigned_)" are available for administrators to define additional multicast regions
+* _group ID_ identifies the multicast group, either permanent or transient, within the given scope.  Additional definitions of the multicast group ID field structure are provided in [[RFC3306](https://www.rfc-editor.org/rfc/rfc3306)].
+
+The "meaning" of a permanently-assigned multicast address is independent of the scope value.  For example, if the "NTP servers group" is assigned a permanent multicast address with a group ID of 101 (hex), then
+
+**FF01**:0:0:0:0:0:0:101 means all NTP (Network Time Protocol) servers on the **same interface** (i.e., the same node) as the sender.
+**FF02**:0:0:0:0:0:0:101 means all NTP (Network Time Protocol) servers on the **same link** as the sender.
+**FF05**:0:0:0:0:0:0:101 means all NTP (Network Time Protocol) servers in the **same site** as the sender.
+**FF0E**:0:0:0:0:0:0:101 means all NTP (Network Time Protocol) servers in the **Internet**.
+
+Non-permanently-assigned multicast addresses are meaningful only within a given scope.  For example, a group identified by the non-permanent, site-local multicast address `FF15:0:0:0:0:0:0:101` at one site bears no relationship to a group using the same address at a different site, nor to a non-permanent group using the same _group ID_ with a different scope, nor to a permanent group with the same _group ID_.
+
+Routers must not forward any multicast packets beyond of the scope indicated by the _scop_ field in the destination multicast address.
+
+Nodes must not originate a packet to a multicast address whose scop field contains the reserved value `0` ; if such a packet is received, it must be silently dropped.  Nodes should not originate a packet to a multicast address whose _scop_ field contains the reserved value `F` ; if such a packet is sent or received, it must be treated the same as packets destined to a global (_scop_ `E`) multicast address.
+
+
+
+##### IPv6 Addressing Architecture - [2.7.1. Pre-Defined Multicast Addresses](https://www.rfc-editor.org/rfc/rfc4291.html#section-2.7.1)
+
+The following well-known multicast addresses are pre-defined.  The group IDs defined in this section are defined for explicit scope values.
+
+Use of these group IDs for any other scope values, with the T flag equal to 0, is not allowed.
+
+|||
+| :--: | :--: |
+|Reserved Multicast Addresses : |FF00:0:0:0:0:0:0:0|
+||FF01:0:0:0:0:0:0:0|
+||FF02:0:0:0:0:0:0:0|
+||FF03:0:0:0:0:0:0:0|
+||FF04:0:0:0:0:0:0:0|
+||FF05:0:0:0:0:0:0:0|
+||FF06:0:0:0:0:0:0:0|
+||FF07:0:0:0:0:0:0:0|
+||FF08:0:0:0:0:0:0:0|
+||FF09:0:0:0:0:0:0:0|
+||FF0A:0:0:0:0:0:0:0|
+||FF0B:0:0:0:0:0:0:0|
+||FF0C:0:0:0:0:0:0:0|
+||FF0D:0:0:0:0:0:0:0|
+||FF0E:0:0:0:0:0:0:0|
+||FF0F:0:0:0:0:0:0:0|
+
+The above multicast addresses are reserved and shall never be assigned to any multicast group.
+
+|||
+| :--: | :--: |
+|All Nodes Addresses : |FF01:0:0:0:0:0:0:1|
+||FF02:0:0:0:0:0:0:1|
+
+The above multicast addresses identify the group of all IPv6 nodes, within scope **1** (interface-local) or **2** (link-local).
+
+|||
+| :--: | :--: |
+|All Routers Addresses : |FF01:0:0:0:0:0:0:2|
+||FF02:0:0:0:0:0:0:2|
+||FF05:0:0:0:0:0:0:2|
+
+The above multicast addresses identify the group of all IPv6 routers, within scope **1** (interface-local), **2** (link-local), or **5** (site-local).
+
+|||
+| :--: | :--: |
+|Solicited-Node Address :  |FF02:0:0:0:0:1:FF**XX:XXXX**|
+
+_Solicited-Node multicast address_ are computed as a function of a node's unicast and anycast addresses.  A Solicited-Node multicast    address is formed by taking the low-order 24 bits of an address (unicast or anycast) and appending those bits to the prefix    "FF02:0:0:0:0:1:FF00::/104" resulting in a multicast address in the range range "FF02:0:0:0:0:1:FF**00:0000**" to "FF02:0:0:0:0:1:FF**FF:FFFF**".
+
+For example, the _Solicited-Node multicast address_ corresponding to the IPv6 address `4037::01:800:200E:8C6C` is `FF02::1:FF0E:8C6C`. IPv6 addresses that differ only in the high-order bits (e.g., due to multiple high-order prefixes associated with different aggregations) will map to the same Solicited-Node address, thereby reducing the number of multicast addresses a node must join.
+
+A node is required to compute and join (on the appropriate interface) the associated Solicited-Node multicast addresses for all unicast and anycast addresses that have been configured for the node's interfaces (manually or automatically).
+
+----
+
+Example, I think 😉
+
+My bloc client : ``FFFF:FFFF:FFFF:FF15::/64``
+
+|ISP|Addresses&nbsp;that&nbsp;i&nbsp;administer|Prefix&nbsp;length|My Desc|
+| -- | -- | -- | -- |
+|FFFF:FFFF:FFFF:FF**15**|**0000:0000:0000:0000**|`/64`|My Multicast client block  that can access anything|
+||FF**15:0000:0000:0000**|`/80`|In the IPv6::/64 block, lots of addresses "nodes or routers, NTP etc." |
+||FFFF:FFFF:**1500:0000**|`/104`|A one multicast block that can access all IPv6::/112; IPv6::/124 blocks with lots of "node or router, NTP etc. addresses.|
+
+🛠 [GestióIP : IPv4/IPv6 subnet calculator](http://www.gestioip.net/cgi-bin/subnet_calculator.cgi)
+
+
+
+
+
