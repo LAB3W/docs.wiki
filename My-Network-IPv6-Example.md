@@ -14,15 +14,15 @@ FR | subnet-level I | `2a01:cb1d::/32` 	| `2a01:cb1d:0000:0000:0000:0000:0000:00
 # Example - ISP City
 VA | subnet-level II | `2a01:cb1d:836::/48`		| `2a01:cb1d:0836:0000:0000:0000:0000:0000-2a01:cb1d:0836:ffff:ffff:ffff:ffff:ffff` (4 networks `/50`)
 RO | subnet-level III | `2a01:cb1d:836:8000::/50`	| `2a01:cb1d:0836:8000:0000:0000:0000:0000-2a01:cb1d:0836:bfff:ffff:ffff:ffff:ffff` (16,384 networks `/64`)
-						| |
-						| +-- `FF` (MULTICAST) `::/7`
-						| | 
-						| +-- `FE` (ICMPv6) `80` LINK-LOCAL-UNICAST `::/7` = `C0` (Site-Local scoped address prefix `::/10`) + `00` (RESERVED `::/10`)
-						| |\
-						| | +- `C` (client) `/8`
-						| | +- `D` (dlink) `/8`
-						| | +- `E` (encrypted) `/10` 		
-						| | +- (`F-0`) (....) `/7`
+										| |
+										| +-- `FF` (MULTICAST) `::/7`
+										| | 
+										| +-- `FE` (ICMPv6) `80` LINK-LOCAL-UNICAST `::/7` = `C0` (Site-Local scoped address prefix `::/10`) + `00` (RESERVED `::/10`)
+										| |\
+										| | +- `C` (client) `/8`
+										| | +- `D` (dlink) `/8`
+										| | +- `E` (encrypted) `/10` 		
+										| | +- (`F-0`) (....) `/7`
 
 # Example - The citizen's Internet Service Provider
 ST | subnet-level IV |  `2a01:cb1d:836:874d::1/64`		| `22a01:cb1d:0836:874d:0000:0000:0000:0000-2a01:cb1d:0836:874d:ffff:ffff:ffff:ffff`  (1,099,511,627,776 networks `/104` MULTICASTs OF 16,777,216 addresses `/128`))	- 
