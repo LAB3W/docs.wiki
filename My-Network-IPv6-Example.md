@@ -34,6 +34,41 @@ ST | subnet-level IV |  `2a01:cb1d:836:874d::1/64`		| `22a01:cb1d:0836:874d:0000
 
 ---
 
+```
+# /etc/sysctl.conf
+
+net.ipv6.conf.net0.forwarding = 1
+net.ipv6.conf.net0.autoconf = 0
+net.ipv6.conf.net0.accept_redirects = 1
+net.ipv6.conf.net0.accept_ra = 2
+net.ipv6.conf.net0.proxy_ndp = 0
+net.ipv6.conf.net0.accept_source_route = 0
+
+net.ipv6.conf.vlan0.forwarding = 1
+net.ipv6.conf.vlan0.autoconf = 0
+net.ipv6.conf.vlan0.accept_redirects = 1
+net.ipv6.conf.vlan0.accept_ra = 2
+net.ipv6.conf.vlan0.proxy_ndp = 0
+net.ipv6.conf.vlan0.accept_source_route = 0
+```
+
+Configure "`accept_ra` on `2`" if you want forwarding between network interfaces with Router Association - Make the interfaces visible to the downstream RADvD (Router Advertisement Daemon) router. Example above the interface "`net0`" is connected and visible to the router automatically but not "`vlan0`" by default (`0` or `1`) 
+
+Configure "`proxy_ndp` on `1`" if you want to send packets from a network interface to NDP such as ICMPv6 packets of `133` (Router Solicitation), `134` (Router Advertisement), `135` (Neighbor Solicitation), `136` (Neighbor Advertisement), `137` (Redirect Message) etc.
+
+> [!NOTE]
+> Redirect (R): `137`
+> Could be used by routers to send hosts a better first hop router for a destination (from a link-local address to the source address of the packet that triggered the redirect).
+
+IANA : [Internet Control Message Protocol version 6 (ICMPv6) Parameters](https://www.iana.org/assignments/icmpv6-parameters/icmpv6-parameters.xhtml) _Last Updated : 2024-12-20_  - [Crypto-Types](https://www.iana.org/assignments/icmpv6-parameters/icmpv6-parameters.xhtml#icmpv6-crypto-types) Reference : [[RFC8928](https://www.rfc-editor.org/rfc/rfc8928.html)].
+
+----
+
+IANA : [IPv6 Multicast Address Space Registry](https://www.iana.org/assignments/ipv6-multicast-addresses/ipv6-multicast-addresses.xhtml) - [Variable Scope Multicast Addresses](https://www.iana.org/assignments/ipv6-multicast-addresses/ipv6-multicast-addresses.xhtml#variable) : Network Time Protocol (NTP) Reference [[RFC5905](https://www.iana.org/go/rfc5905)]
+
+> _Note of Me - According to the IETF doc for the addresses of all these multicast blocks and for info on this page, I copy/paste this here :_
+> [RFC4291 : IP Version 6 Addressing Architecture](https://www.rfc-editor.org/rfc/rfc4291.html) (February 2006)
+
 #### IPv6 Addressing Architecture - [2.7. Multicast Addresses](https://www.rfc-editor.org/rfc/rfc4291.html#section-2.7)
 
 An IPv6 multicast address is an identifier for a group of interfaces (typically on different nodes).  An interface may belong to any number of multicast groups.  Multicast addresses have the following format :
