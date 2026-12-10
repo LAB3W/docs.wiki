@@ -8,10 +8,10 @@
 # Network IPv6 Example
 
 ```bash
-# Example - Country
+# Example - ISP Country
 FR | subnet-level I | `2a01:cb1d::/32` 	| `2a01:cb1d:0000:0000:0000:0000:0000:0000-2a01:cb1d:ffff:ffff:ffff:ffff:ffff:ffff` |  (256 networks `/40`)
 
-# Example - City
+# Example - ISP City
 VA | subnet-level II | `2a01:cb1d:836::/48`		| `2a01:cb1d:0836:0000:0000:0000:0000:0000-2a01:cb1d:0836:ffff:ffff:ffff:ffff:ffff` (4 networks `/50`)
 RO | subnet-level III | `2a01:cb1d:836:8000::/50`	| `2a01:cb1d:0836:8000:0000:0000:0000:0000-2a01:cb1d:0836:bfff:ffff:ffff:ffff:ffff` (16,384 networks `/64`)
 						| |
@@ -24,8 +24,11 @@ RO | subnet-level III | `2a01:cb1d:836:8000::/50`	| `2a01:cb1d:0836:8000:0000:00
 						| | +- `E` (encrypted) `/10` 		
 						| | +- (`F-0`) (....) `/7`
 
-ST | subnet-level IV |  `2a01:cb1d:836:874d::1/64`		| `2a01:cb1d:0836:8000:0000:0000:0000:0000-2a01:cb1d:0836:bfff:ffff:ffff:ffff:ffff`  (72,057,594,037,927,936 networks `/104` (16,777,216 addresses `/128`))	
+# Example - The citizen's Internet Service Provider
+ST | subnet-level IV |  `2a01:cb1d:836:874d::1/64`		| `22a01:cb1d:0836:874d:0000:0000:0000:0000-2a01:cb1d:0836:874d:ffff:ffff:ffff:ffff`  (1,099,511,627,776 networks `/104` MULTICASTs OF 16,777,216 addresses `/128`))	- 
 ```
+
+🛠 [GestióIP : IPv4/IPv6 subnet calculator](http://www.gestioip.net/cgi-bin/subnet_calculator.cgi)
 
 🤠
 
