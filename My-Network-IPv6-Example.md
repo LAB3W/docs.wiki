@@ -52,6 +52,11 @@ ST | subnet-level  V |  `2a01:cb1d:836:874d::1/64`		| `2a01:cb1d:0836:874d:0000:
 
 🤠
 
+🇪🇺 Whois  ?
+> 🇫🇷 Qui suis-je ?
+
+
+
 ```bash
 jeu. déc. 10 03:54:51 ⛔🔜 root@srv-fr : ~ # whois 2a01:cb1d:836:874d::1
 % This is the RIPE Database query service.
