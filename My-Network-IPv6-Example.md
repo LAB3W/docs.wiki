@@ -18,7 +18,7 @@ VA | subnet-level II | `2a01:cb1d:836::/48`	| `2a01:cb1d:0836:0000:0000:0000:000
 RO | subnet-level III | `2a01:cb1d:836:8000::/50`	| `2a01:cb1d:0836:8000:0000:0000:0000:0000-2a01:cb1d:0836:bfff:ffff:ffff:ffff:ffff` (16,384 networks `/64`) - (GLOBAL-UNICAST-ADDRESS IPV6)
 										| |
 										| +-- `FA` (RESERVED) `::/7` - `fa00:0000:0000:0000:0000:0000:0000:0000-fbff:ffff:ffff:ffff:ffff:ffff:ffff:ffff`
-
+										| |
 										| +- `FC` (client) `/8` - Unique-Local Unicast (Unique Local Address (ULA)
 										| +- `FD` (dlink) `/8` - Unique-Local Unicast (Unique Local Address (ULA)
 										| +- `FE` (encrypted) `/10` - Unique-Local Unicast (Unique Local Address (ULA)
@@ -35,7 +35,6 @@ RO | subnet-level III | `2a01:cb1d:836:8000::/50`	| `2a01:cb1d:0836:8000:0000:00
 										| | 
 										| |
 										| | 
-
 # Example - The citizen's Internet Service Provider
 ST | subnet-level IV |  `2a01:cb1d:836:8700::1/56`		| `2a01:cb1d:0836:8700:0000:0000:0000:0000-2a01:cb1d:0836:87ff:ffff:ffff:ffff:ffff`  (256 networks `/64` MULTICASTs OF 16,777,216 addresses `/128`)) - (GLOBAL-UNICAST-ADDRESS IPV6) 
 ST | subnet-level  V |  `2a01:cb1d:836:874d::1/64`		| `2a01:cb1d:0836:874d:0000:0000:0000:0000-2a01:cb1d:0836:874d:ffff:ffff:ffff:ffff`  (1,099,511,627,776 networks `/104` MULTICASTs OF 16,777,216 addresses `/128`)) - (GLOBAL-UNICAST-ADDRESS IPV6) 
