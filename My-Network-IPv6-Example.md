@@ -15,7 +15,8 @@ FR | subnet-level I | `2a01:cb1d::/32` 	| `2a01:cb1d:0000:0000:0000:0000:0000:00
 VA | subnet-level II | `2a01:cb1d:836::/48`		| `2a01:cb1d:0836:0000:0000:0000:0000:0000-2a01:cb1d:0836:ffff:ffff:ffff:ffff:ffff` (4 networks `/50`) - (GLOBAL-UNICAST-ADDRESS IPV6)
 RO | subnet-level III | `2a01:cb1d:836:8000::/50`	| `2a01:cb1d:0836:8000:0000:0000:0000:0000-2a01:cb1d:0836:bfff:ffff:ffff:ffff:ffff` (16,384 networks `/64`) - (GLOBAL-UNICAST-ADDRESS IPV6)
 										| |
-										| +-- `FF` (MULTICAST) `::/7`
+										| +-- `FA` (RESERVED) `::/7` - `fa00:0000:0000:0000:0000:0000:0000:0000-fbff:ffff:ffff:ffff:ffff:ffff:ffff:ffff`
+										| +-- `FF` (MULTICAST) `::/7` - `fe00:0000:0000:0000:0000:0000:0000:0000-ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff`
 										| | 
 										| +-- `FE` (ICMPv6) `80` LINK-LOCAL-UNICAST `::/7` = `C0` (Site-Local scoped address prefix `::/10`) + `00` (RESERVED `::/10`)
 										| |\
