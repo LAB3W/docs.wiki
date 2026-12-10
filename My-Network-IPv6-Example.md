@@ -7,6 +7,7 @@
 
 # Network IPv6 Example
 
+
 ```bash
 # Example - ISP Country
 FR | subnet-level I | `2a01:cb1d::/32` 	| `2a01:cb1d:0000:0000:0000:0000:0000:0000-2a01:cb1d:ffff:ffff:ffff:ffff:ffff:ffff` |  (256 networks `/40`) - (GLOBAL-UNICAST-ADDRESS IPV6)
@@ -35,7 +36,8 @@ RO | subnet-level III | `2a01:cb1d:836:8000::/50`	| `2a01:cb1d:0836:8000:0000:00
 										| | 
 
 # Example - The citizen's Internet Service Provider
-ST | subnet-level IV |  `2a01:cb1d:836:874d::1/64`		| `22a01:cb1d:0836:874d:0000:0000:0000:0000-2a01:cb1d:0836:874d:ffff:ffff:ffff:ffff`  (1,099,511,627,776 networks `/104` MULTICASTs OF 16,777,216 addresses `/128`)) - (GLOBAL-UNICAST-ADDRESS IPV6) 
+ST | subnet-level IV |  `2a01:cb1d:836:8700::1/56`		| `2a01:cb1d:0836:8700:0000:0000:0000:0000-2a01:cb1d:0836:87ff:ffff:ffff:ffff:ffff`  (256 networks `/64` MULTICASTs OF 16,777,216 addresses `/128`)) - (GLOBAL-UNICAST-ADDRESS IPV6) 
+ST | subnet-level  V |  `2a01:cb1d:836:874d::1/64`		| `2a01:cb1d:0836:874d:0000:0000:0000:0000-2a01:cb1d:0836:874d:ffff:ffff:ffff:ffff`  (1,099,511,627,776 networks `/104` MULTICASTs OF 16,777,216 addresses `/128`)) - (GLOBAL-UNICAST-ADDRESS IPV6) 
 										  | | 
 										  | +-- ISP
 										  | +-- `FA` (RESERVED) `::/7` - `fa00:0000:0000:0000:0000:0000:0000:0000-fbff:ffff:ffff:ffff:ffff:ffff:ffff:ffff`
@@ -48,6 +50,97 @@ ST | subnet-level IV |  `2a01:cb1d:836:874d::1/64`		| `22a01:cb1d:0836:874d:0000
 🛠 [GestióIP : IPv4/IPv6 subnet calculator](http://www.gestioip.net/cgi-bin/subnet_calculator.cgi)
 
 🤠
+
+```bash
+jeu. déc. 10 03:54:51 ⛔🔜 root@srv-fr : ~ # whois 2a01:cb1d:836:874d::1
+% This is the RIPE Database query service.
+% The objects are in RPSL format.
+%
+% The RIPE Database is subject to Terms and Conditions.
+% See https://docs.db.ripe.net/terms-conditions.html
+
+% Note: this output has been filtered.
+%       To receive output for a database update, use the "-B" flag.
+
+% Information related to '2a01:c000::/20'
+
+% Abuse contact for '2a01:c000::/20' is 'gestionip.ft@orange.com'
+
+inet6num:       2a01:c000::/20
+netname:        FR-TELECOM-20051230
+country:        FR
+org:            ORG-FT2-RIPE
+admin-c:        HJ2944-RIPE
+tech-c:         BRX1-RIPE
+status:         ALLOCATED-BY-RIR
+mnt-by:         RIPE-NCC-HM-MNT
+mnt-by:         FT-BRX
+mnt-routes:     FT-BRX
+created:        2024-07-22T11:04:09Z
+last-modified:  2026-10-22T10:05:35Z
+source:         RIPE # Filtered
+
+organisation:   ORG-FT2-RIPE
+org-name:       Orange S.A.
+country:        FR
+reg-nr:         380 129 866  R.C.S. NANTERRE
+org-type:       LIR
+address:        44 Avenue de la République
+address:        92326
+address:        Chatillon Cedex
+address:        FRANCE
+phone:          +33
+admin-c:        HC5303-RIPE
+admin-c:        BRX1-RIPE
+mnt-ref:        OLEANE-NOC
+mnt-ref:        FT-BRX
+mnt-ref:        RAIN-TRANSPAC
+mnt-ref:        RIPE-NCC-HM-MNT
+mnt-by:         RIPE-NCC-HM-MNT
+mnt-by:         FT-BRX
+abuse-c:        BRX1-RIPE
+created:        2004-04-17T11:23:51Z
+last-modified:  2026-05-13T07:31:03Z
+source:         RIPE # Filtered
+
+role:           Local Internet Registry Orange fr.telecom
+address:        Orange
+address:        111, quai du Président Roosevelt
+address:        92130 ISSY-LES-MOULINEAUX
+admin-c:        HC5303-RIPE
+tech-c:         HJ2944-RIPE
+tech-c:         LR7754-RIPE
+abuse-mailbox:  gestionip.ft@orange.com
+nic-hdl:        BRX1-RIPE
+mnt-by:         FT-BRX
+created:        1970-01-01T00:00:00Z
+last-modified:  2025-12-22T09:10:32Z
+source:         RIPE # Filtered
+
+person:         Herve JEANNE
+address:        Orange France
+address:        Orange/OF/DTSI/DTR/RSB/DIP/ICC
+nic-hdl:        HJ2944-RIPE
+phone:          +336
+mnt-by:         FT-BRX
+created:        2025-09-08T14:06:26Z
+last-modified:  2025-09-10T06:55:00Z
+source:         RIPE
+
+% Information related to '2a01:c000::/20AS5511'
+
+route6:         2a01:c000::/20
+descr:          Orange S.A.
+origin:         AS5511
+mnt-by:         FT-BRX
+mnt-routes:     FT-BRX
+mnt-routes:     MNT-AS47377
+created:        2024-04-30T07:32:03Z
+last-modified:  2024-04-30T07:32:03Z
+source:         RIPE
+
+% This query was served by the RIPE Database Query Service version 1.125 (DEXTER)
+``` 
 
 ---
 
