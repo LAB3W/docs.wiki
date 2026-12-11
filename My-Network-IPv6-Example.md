@@ -16,34 +16,34 @@ FR | subnet-level I | `2a01:cb1d::/32` 	|
 # Example - ISP City
 VA | subnet-level II | `2a01:cb1d:836::/48`	| `2a01:cb1d:0836:0000:0000:0000:0000:0000-2a01:cb1d:0836:ffff:ffff:ffff:ffff:ffff` (4 networks `/50`) - (GLOBAL-UNICAST-ADDRESS IPV6)
 RO | subnet-level III | `2a01:cb1d:836:8000::/50`	| `2a01:cb1d:0836:8000:0000:0000:0000:0000-2a01:cb1d:0836:bfff:ffff:ffff:ffff:ffff` (16,384 networks `/64`) - (GLOBAL-UNICAST-ADDRESS IPV6)
-										| |
-										| +-- `FA` (RESERVED) `::/7` - `fa00:0000:0000:0000:0000:0000:0000:0000-fbff:ffff:ffff:ffff:ffff:ffff:ffff:ffff`
-										| |
-										| +- `FC` (client) `/8` - Unique-Local Unicast (Unique Local Address (ULA)
-										| +- `FD` (dlink) `/8` - Unique-Local Unicast (Unique Local Address (ULA)
-										| +- `FE` (encrypted) `/10` - Unique-Local Unicast (Unique Local Address (ULA)
-										| |    |  \
-										| |    |   + `80` (ICMPv6) LINK-LOCAL-UNICAST `::/7` 
-										| |    |   + `C0` (Site-Local scoped address prefix `::/10`)
-										| |    |   + `00` (RESERVED `::/10`)
-										| |    |   
-										| |    +- `8` (encrypted) `/10` - Unique-Local Unicast (Unique Local Address (ULA)
-										| |
-										| +-- `FF` (MULTICAST) `::/8` - `ff00:0000:0000:0000:0000:0000:0000:0000-ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff`
-										| |
-										| | +- (`F-0`) (....) `/7` - Unique-Local Unicast (Unique Local Address (ULA)
-										| | 
-										| |
+   |				  |					| |
+   |				  |					| +-- `FA` (RESERVED) `::/7` - `fa00:0000:0000:0000:0000:0000:0000:0000-fbff:ffff:ffff:ffff:ffff:ffff:ffff:ffff`
+   |				  |					| |
+   |				  |					| +- `FC` (client) `/8` - Unique-Local Unicast (Unique Local Address (ULA)
+   |				  |					| +- `FD` (dlink) `/8` - Unique-Local Unicast (Unique Local Address (ULA)
+   |				  |					| +- `FE` (encrypted) `/10` - Unique-Local Unicast (Unique Local Address (ULA)
+   |				  |					| |    |  \
+   |				  |					| |    |   + `80` (ICMPv6) LINK-LOCAL-UNICAST `::/7` 
+   |				  |					| |    |   + `C0` (Site-Local scoped address prefix `::/10`)
+   |				  |					| |    |   + `00` (RESERVED `::/10`)
+   |				  |					| |    |   
+   |				  |					| |    +- `8` (encrypted) `/10` - Unique-Local Unicast (Unique Local Address (ULA)
+   |				  |					| |
+   |				  |					| +-- `FF` (MULTICAST) `::/8` - `ff00:0000:0000:0000:0000:0000:0000:0000-ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff`
+   |				  |					| |
+   |				  |					| | +- (`F-0`) (....) `/7` - Unique-Local Unicast (Unique Local Address (ULA)
+   |				  |					| | 
+   |				  |					| |
 # Example - The citizen's Internet Service Provider
-ST | subnet-level IV |  `2a01:cb1d:836:8700::1/56`		| `2a01:cb1d:0836:8700:0000:0000:0000:0000-2a01:cb1d:0836:87ff:ffff:ffff:ffff:ffff`  (256 networks `/64` MULTICASTs OF 16,777,216 addresses `/128`)) - (GLOBAL-UNICAST-ADDRESS IPV6) 
-ST | subnet-level  V |  `2a01:cb1d:836:874d::1/64`		| `2a01:cb1d:0836:874d:0000:0000:0000:0000-2a01:cb1d:0836:874d:ffff:ffff:ffff:ffff`  (1,099,511,627,776 networks `/104` MULTICASTs OF 16,777,216 addresses `/128`)) - (GLOBAL-UNICAST-ADDRESS IPV6) 
-										| | | 
-										| | +-- ISP
-										| | +-- `FA` (RESERVED) `::/7` - `fa00:0000:0000:0000:0000:0000:0000:0000-fbff:ffff:ffff:ffff:ffff:ffff:ffff:ffff`
-										| | +-- HOME LAB
-										| | +-- `FF` (MULTICAST) `::/8` - `ff00:0000:0000:0000:0000:0000:0000:0000-ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff`
-										| |
-										| + -- NEIGHBOR
+ST | subnet-level IV |  `2a01:cb1d:836:8700::1/56`	| `2a01:cb1d:0836:8700:0000:0000:0000:0000-2a01:cb1d:0836:87ff:ffff:ffff:ffff:ffff`  (256 networks `/64` MULTICASTs OF 16,777,216 addresses `/128`)) - (GLOBAL-UNICAST-ADDRESS IPV6) 
+ST | subnet-level  V |  `2a01:cb1d:836:874d::1/64`	| `2a01:cb1d:0836:874d:0000:0000:0000:0000-2a01:cb1d:0836:874d:ffff:ffff:ffff:ffff`  (1,099,511,627,776 networks `/104` MULTICASTs OF 16,777,216 addresses `/128`)) - (GLOBAL-UNICAST-ADDRESS IPV6) 
+   |				  |					| | | 
+   |				  |					| | +-- ISP
+   |				  |					| | +-- `FA` (RESERVED) `::/7` - `fa00:0000:0000:0000:0000:0000:0000:0000-fbff:ffff:ffff:ffff:ffff:ffff:ffff:ffff`
+   |				  |					| | +-- HOME LAB
+   |				  |					| | +-- `FF` (MULTICAST) `::/8` - `ff00:0000:0000:0000:0000:0000:0000:0000-ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff`
+   |				  |					| |
+   |				  |					| + -- NEIGHBOR
 ```
 
 🛠 [GestióIP : IPv4/IPv6 subnet calculator](http://www.gestioip.net/cgi-bin/subnet_calculator.cgi)
