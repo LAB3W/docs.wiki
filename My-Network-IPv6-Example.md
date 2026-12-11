@@ -30,8 +30,8 @@ RO | subnet-level III | `2a01:cb1d:836:8000::/50`	| `2a01:cb1d:0836:8000:0000:00
    |				  |					| |    +-- `8` (encrypted) `/10` - Unique-Local Unicast (Unique Local Address (ULA)
    |				  |					| |
    |				  |					| +-- `FF` (MULTICAST) `::/8` - `ff00:0000:0000:0000:0000:0000:0000:0000-ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff`
-   |				  |					| |
-   |				  |					| | +-- (`F-0`) (....) `/7` - Unique-Local Unicast (Unique Local Address (ULA)
+   |				  |					| |     |
+   |				  |					| |     +-- (`F-0`) (....) `/7` - Unique-Local Unicast (Unique Local Address (ULA)
    |				  |					| | 
    |				  |					| |
 # Example - The citizen's Internet Service Provider
