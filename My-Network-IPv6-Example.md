@@ -17,14 +17,14 @@ FR | subnet-level I | `2a01:cb1d::/32` 	|
 VA | subnet-level II | `2a01:cb1d:836::/48`	| `2a01:cb1d:0836:0000:0000:0000:0000:0000-2a01:cb1d:0836:ffff:ffff:ffff:ffff:ffff` (4 networks `/50`) - (GLOBAL-UNICAST-ADDRESS IPV6)
 RO | subnet-level III | `2a01:cb1d:836:8000::/50`	| `2a01:cb1d:0836:8000:0000:0000:0000:0000-2a01:cb1d:0836:bfff:ffff:ffff:ffff:ffff` (16,384 networks `/64`) - (GLOBAL-UNICAST-ADDRESS IPV6)
    |				  |					| |
-   |				  |					| +-- `FA` (RESERVED) `::/7` - `fa00:0000:0000:0000:0000:0000:0000:0000-fbff:ffff:ffff:ffff:ffff:ffff:ffff:ffff`
+   |				  |					| +-- `FA` (RESERVED) `::/7` - `fa00:0000:0000:0000:0000:0000:0000:0000-fbff:ffff:ffff:ffff:ffff:ffff:ffff:ffff` ; `F(A-B)0::/8`)
    |				  |					| |
    |				  |					| +-- `FC` (client) `/8` - Unique-Local Unicast (Unique Local Address (ULA)
    |				  |					| +-- `FD` (dlink) `/8` - Unique-Local Unicast (Unique Local Address (ULA)
    |				  |					| +-- `FE` (encrypted) `/10` - Unique-Local Unicast (Unique Local Address (ULA)
    |				  |					| |     |  \
    |				  |					| |     |   + `80` (ICMPv6) LINK-LOCAL-UNICAST `::/7` 
-   |				  |					| |     |   + `C0` (Site-Local scoped address prefix `::/10` ; `FE(C-D-E-F)0::/16`)
+   |				  |					| |     |   + `C0` (Site-Local scoped address prefix `::/10` ; `FE(C-D-E-F)00::/16`)
    |				  |					| |     |   + `00` (RESERVED `::/10`)
    |				  |					| |     |   
    |				  |					| |     +-- `8` (encrypted) `/10` - Unique-Local Unicast (Unique Local Address (ULA)
