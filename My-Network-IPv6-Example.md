@@ -22,12 +22,12 @@ RO | subnet-level III | `2a01:cb1d:836:8000::/50`	| `2a01:cb1d:0836:8000:0000:00
    |				  |					| +-- `FC` (client) `/8` - Unique-Local Unicast (Unique Local Address (ULA)
    |				  |					| +-- `FD` (dlink) `/8` - Unique-Local Unicast (Unique Local Address (ULA)
    |				  |					| +-- `FE` (encrypted) `/10` - Unique-Local Unicast (Unique Local Address (ULA)
-   |				  |					| |    |  \
-   |				  |					| |    |   + `80` (ICMPv6) LINK-LOCAL-UNICAST `::/7` 
-   |				  |					| |    |   + `C0` (Site-Local scoped address prefix `::/10` ; `FE(C-D-E-F)0::/16`)
-   |				  |					| |    |   + `00` (RESERVED `::/10`)
-   |				  |					| |    |   
-   |				  |					| |    +-- `8` (encrypted) `/10` - Unique-Local Unicast (Unique Local Address (ULA)
+   |				  |					| |     |  \
+   |				  |					| |     |   + `80` (ICMPv6) LINK-LOCAL-UNICAST `::/7` 
+   |				  |					| |     |   + `C0` (Site-Local scoped address prefix `::/10` ; `FE(C-D-E-F)0::/16`)
+   |				  |					| |     |   + `00` (RESERVED `::/10`)
+   |				  |					| |     |   
+   |				  |					| |     +-- `8` (encrypted) `/10` - Unique-Local Unicast (Unique Local Address (ULA)
    |				  |					| |
    |				  |					| +-- `FF` (MULTICAST) `::/8` - `ff00:0000:0000:0000:0000:0000:0000:0000-ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff`
    |				  |					| |     |
