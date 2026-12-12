@@ -12,6 +12,16 @@ It operates primarily on Linux (and partially on BSD) using the Neighbor Discove
 # facilitating the association between routers (via Router Advertisements, or RAs) and nodes (via Router Solicitations, or RS).
 
 interface vlan0 {
+        # L'option IgnoreIfMissing on; (dont la valeur par défaut est on dans les versions récentes de radvd, après avoir été off historiquement) 
+        # indique à radvd de ne pas planter ou refuser de démarrer si l'interface réseau spécifiée n'existe pas encore au moment du lancement du service.
+
+        # IgnoreIfMissing off; : Si une seule des interfaces déclarées dans /etc/radvd.conf est absente au démarrage, 
+        # radvd affiche une erreur fatale dans les logs et refuse complètement de démarrer.
+        
+        # IgnoreIfMissing on; : Si une interface dynamique (comme un tunnel WireGuard wg0, un lien PPPoE ppp0, un pont Docker, un VLAN 
+        # ou une clé Wi-Fi USB) n'est pas encore créée lorsque radvd démarre au boot, 
+        # le démon ignore simplement cette interface et continue de fonctionner pour les autres interfaces. 
+        # Dès que l'interface manquante apparaît dans le système, radvd la détecte automatiquement (via Netlink) et commence à y diffuser ses annonces.
         IgnoreIfMissing on;
 
         # Active l'envoi périodique des annonces de routeur (RA)
