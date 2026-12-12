@@ -1,4 +1,9 @@
-# RADvD File
+## RADvD (Router Advertisement Daemon)
+
+RADvD (Router Advertisement Daemon) is an open-source daemon that broadcasts IPv6 router advertisements on a local network to enable stateless address autoconfiguration (SLAAC) for machines.
+It operates primarily on Linux (and partially on BSD) using the Neighbor Discovery Protocol (NDP, RFC 2461 / RFC 4861).
+
+### My File `/etc/radvd.conf`
 
 ```bash
 # /etc/radvd.conf
@@ -149,9 +154,11 @@ interface vlan0 {
 ```
 
 ----
+
+### Configuration of "`sysctl net.ipv6.conf.*.*`" variables :
+
 ```
 # /etc/sysctl.conf
-
 net.ipv6.conf.net0.forwarding = 1
 net.ipv6.conf.net0.autoconf = 0
 net.ipv6.conf.net0.accept_redirects = 1
