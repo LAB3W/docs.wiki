@@ -148,6 +148,8 @@ source:         RIPE
 
 ---
 
+##### Configuration of "`sysctl net.ipv6.conf.*.*`" variables :
+
 ```
 # /etc/sysctl.conf
 
