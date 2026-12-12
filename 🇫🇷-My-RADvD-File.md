@@ -97,8 +97,18 @@ interface srvbr0 {
         # Annonce également un serveur DNS dynamique (:: prend l'IPv6 de vlan0)
         RDNSS ::
         {
-                AdvRDNSSLifetime 180;
+                # AdvRDNSSLifetime <= 2*MaxRtrAdvInterval permettrait une suppression plus rapide des serveurs DNS obsolètes.
+                # AdvRDNSSLifetime 180;
+                AdvRDNSSLifetime 120;
         };
+
+        # Intervalles d'envoi en secondes (min et max)
+        MinRtrAdvInterval 30; # d:30
+        MaxRtrAdvInterval 100; # d:100
+
+        # Intervalles courts pour réagir rapidement en cas de changement de préfixe
+        # MinRtrAdvInterval 15;
+        # MaxRtrAdvInterval 60;
 
         # Préfixe IPv6 à distribuer aux clients
         prefix 2a01:cb1d:836:8700:1ab3:116::/80 {
@@ -186,11 +196,35 @@ interface srvbr0 {
         # RDNSS 2001:4860:4860::8888 2606:4700:4700::1111      
         RDNSS 2a01:cb1d:836:8700:1ab3::1 2607:5300:60:9389:15:1:a:1000 2607:5300:60:9389:15:2:a:1000 
         {        
-                AdvRDNSSLifetime 300;        
+                # AdvRDNSSLifetime <= 2*MaxRtrAdvInterval permettrait une suppression plus rapide des serveurs DNS obsolètes.
+                # AdvRDNSSLifetime 300;
+                AdvRDNSSLifetime 200;
+     
         };
 };
 ```
 
+```bash
+⛔🔜 root@gate:~ # systemctl status radvd
+● radvd.service - Router advertisement daemon for IPv6
+     Loaded: loaded (/lib/systemd/system/radvd.service; enabled; preset: enabled)
+     Active: active (running) since Sat 2026-12-12 06:38:11 CET; 2min 59s ago
+       Docs: man:radvd(8)
+    Process: 2025485 ExecStartPre=/usr/sbin/radvd --logmethod stderr_clean --configtest (code=exited, status=0/SUCCESS)
+    Process: 2025487 ExecStart=/usr/sbin/radvd --logmethod stderr_clean (code=exited, status=0/SUCCESS)
+   Main PID: 2025488 (radvd)
+      Tasks: 2 (limit: 4591)
+     Memory: 488.0K
+        CPU: 44ms
+     CGroup: /system.slice/radvd.service
+             ├─2025488 /usr/sbin/radvd --logmethod stderr_clean
+             └─2025489 /usr/sbin/radvd --logmethod stderr_clean
+
+déc. 12 06:38:11 gate systemd[1]: Starting radvd.service - Router advertisement daemon for IPv6...
+déc. 12 06:38:11 gate radvd[2025485]: config file, /etc/radvd.conf, syntax ok
+déc. 12 06:38:11 gate radvd[2025487]: version 2.19 started
+déc. 12 06:38:11 gate systemd[1]: Started radvd.service - Router advertisement daemon for IPv6.
+```
 ----
 
 ### Configuration of "`sysctl net.ipv6.conf.*.*`" variables :
