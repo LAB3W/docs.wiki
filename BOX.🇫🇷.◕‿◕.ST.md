@@ -50,7 +50,7 @@ Cette boxe est la boxe du fournisseur d'accès.
 > 🇪🇺 This box is the internet service provider's box.
  
 - Envoie des annonces de voisinages réseaux sur tous les liens "`fe80::/64`" (les ports ethernet de la boxe Internet) appartenant au réseau interne "fe80::/10" du FAI — avec un service RADvD pour la configuration de mon bloc `IPv6::/56` GUA (Global Unicast Addresses).
-> - 🇪🇺 Sends network neighbor advertisements on all "fe80::/64" links (the internet gateway's Ethernet ports) belonging to the ISP's internal "fe80::/10" network — using a RADvD service to configure my `IPv6::/56` GUA block (Global Unicast Addresses).
+> - 🇪🇺 Sends network neighbor advertisements on all "`fe80::/64`" links (the internet gateway's Ethernet ports) belonging to the ISP's internal "fe80::/10" network — using a RADvD service to configure my `IPv6::/56` GUA block (Global Unicast Addresses).
 - Configuration de réseaux IPv6::/64 ULA (Unique Local Addresses) en "`fcXX::/64`" pour l'anonymat (par NAT) grâce à un service DHCPv6.
 > - 🇪🇺 Configuration of IPv6 ULA (Unique Local Address) networks (using the `fcXX::/64` prefix) for anonymity (via NAT) using a DHCPv6 service.
 - Délégation de blocs "IPv6::/64" GUA (Global Unicast Addresses) sur (un) des liens "`fe80::/64`" connectés à la Boxe Internet.
@@ -70,8 +70,8 @@ Et cela en configurant au moins 1 serveur DNS délégué ayant pour IPv6 GUA une
 - Configuration d'un serveur DNS délégué pour un bloc "IPv6::/56" client.
 > 🇪🇺 Configuring a delegated DNS server for a client IPv6 /56 block.
 
-- Ajout d'un nom de serveur NS délégué pour votre bloc IPv6::/56 : "**myserverdns.mydomain.tld**" 
-> - 🇪🇺 Adding a delegated NS server name for your IPv6::/56 block : "**myserverdns.mydomain.tld**"
+- Ajout d'un nom de serveur NS délégué pour votre bloc IPv6::/56 : "**my-serverdns.mydomain.tld**" 
+> - 🇪🇺 Adding a delegated NS server name for your IPv6::/56 block : "**my-serverdns.mydomain.tld**"
 
 Qui ajouterait la ligne ci-dessous sur leur serveur DNS de FAI faisant autorité.
 > 🇪🇺 Who would add the line below to their authoritative ISP DNS server.
