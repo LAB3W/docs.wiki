@@ -77,7 +77,8 @@ Qui ajouterait la ligne ci-dessous sur leur serveur DNS de FAI faisant autorité
 > 🇪🇺 Who would add the line below to their authoritative ISP DNS server.
 
 ```dns
-f.f.a.a.6.0.d.1.b.c.1.0.a.2.ip6.arpa.  NS  myserverdns.mydomain.tld.
+f.f.6.3.8.0.d.1.b.c.1.0.a.2.ip6.arpa.  NS  my-serverdns.mydomain.tld.
+f.f.a.a.6.0.d.1.b.c.1.0.a.2.ip6.arpa.  NS  a-neighbor-serverdns.mydomain.tld.
 ```
 
 `myserverdns.mydomain.tld` doit être dans la plage d'adresses IPv6 GUA client : `2a01:cb1d:06aa:ff00:0000:0000:0000:0000-2a01:cb1d:06aa:ffff:ffff:ffff:ffff:ffff`
