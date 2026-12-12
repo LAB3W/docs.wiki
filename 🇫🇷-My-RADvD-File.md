@@ -11,7 +11,7 @@ It operates primarily on Linux (and partially on BSD) using the Neighbor Discove
 # RadvD is used to send ICMPv6 packets for neighbor discovery, 
 # facilitating the association between routers (via Router Advertisements, or RAs) and nodes (via Router Solicitations, or RS).
 
-interface vlan0 {
+interface srvbr0 {
         # L'option IgnoreIfMissing on; (dont la valeur par défaut est on dans les versions récentes de radvd, après avoir été off historiquement) 
         # indique à radvd de ne pas planter ou refuser de démarrer si l'interface réseau spécifiée n'existe pas encore au moment du lancement du service.
 
@@ -61,11 +61,11 @@ interface vlan0 {
         # (si ce bloc est omis, le routeur répondra à n'importe quel client qui le sollicite)
         clients
         {
-                # srv%gatebr0
+                # %srvbr0%gatebr0
                 fe80::21b:21ff:febc:c70e;
-                # srv%vmbr0
+                # %srvbr0%vmbr0
                 fe80::a8c4:abff:fea0:393b;
-                # srv%vmbr1
+                # %srvbr0%vmbr1
                 fe80::14f3:3eff:fe8c:f93;
         };
 
@@ -77,10 +77,10 @@ interface vlan0 {
         MinRtrAdvInterval 15;
         MaxRtrAdvInterval 60;
 
-        # Indique à radvd de détecter automatiquement le préfixe /64 attribué à net0
+        # Indique à radvd de détecter automatiquement le préfixe /64 attribué à "netbr0"
         prefix ::/64
         {
-                Base6Interface net0;
+                Base6Interface netbr0;
 
                 AdvOnLink on;
                 AdvAutonomous on;        
@@ -197,21 +197,21 @@ interface vlan0 {
 
 ```
 # /etc/sysctl.conf
-net.ipv6.conf.net0.forwarding = 1
-net.ipv6.conf.net0.autoconf = 0
-net.ipv6.conf.net0.accept_redirects = 1
-net.ipv6.conf.net0.accept_dad = 0
-net.ipv6.conf.net0.accept_ra = 2
-net.ipv6.conf.net0.proxy_ndp = 0
-net.ipv6.conf.net0.accept_source_route = 0
+net.ipv6.conf.netbr0.forwarding = 1
+net.ipv6.conf.netbr0.autoconf = 0
+net.ipv6.conf.netbr0.accept_redirects = 1
+net.ipv6.conf.netbr0.accept_dad = 0
+net.ipv6.conf.netbr0.accept_ra = 2
+net.ipv6.conf.netbr0.proxy_ndp = 0
+net.ipv6.conf.netbr0.accept_source_route = 0
 
-net.ipv6.conf.vlan0.forwarding = 1
-net.ipv6.conf.vlan0.autoconf = 0
-net.ipv6.conf.vlan0.accept_redirects = 1
-net.ipv6.conf.vlan0.accept_dad = 0
-net.ipv6.conf.vlan0.accept_ra = 2
-net.ipv6.conf.vlan0.proxy_ndp = 1
-net.ipv6.conf.vlan0.accept_source_route = 0
+net.ipv6.conf.srvbr0.forwarding = 1
+net.ipv6.conf.srvbr0.autoconf = 0
+net.ipv6.conf.srvbr0.accept_redirects = 1
+net.ipv6.conf.srvbr0.accept_dad = 0
+net.ipv6.conf.srvbr0.accept_ra = 2
+net.ipv6.conf.srvbr0.proxy_ndp = 1
+net.ipv6.conf.srvbr0.accept_source_route = 0
 ```
 
 Configure "`accept_ra` on `2`" if you want forwarding between network interfaces with Router Association - Make the interfaces visible to the downstream RADvD (Router Advertisement Daemon) router. Example above the interface "`net0`" is connected and visible to the router automatically but not "`vlan0`" by default (`0` or `1`) 
