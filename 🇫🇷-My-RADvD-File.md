@@ -127,7 +127,7 @@ interface srvbr0 {
                 # il résout directement son adresse MAC via le protocole NDP (Neighbor Discovery Protocol) et lui parle en direct sur le réseau local.
                 AdvOnLink on; # d:on
 
-                AdvAutonomous on; # Permet aux clients de générer leur IP (SLAAC)
+                # AdvAutonomous on; # Permet aux clients de générer leur IP (SLAAC)
                 # Désactive SLAAC (sinon le client aura une IP SLAAC + une IP DHCPv6)
                 AdvAutonomous off;
 
@@ -187,7 +187,7 @@ interface srvbr0 {
                 # il résout directement son adresse MAC via le protocole NDP (Neighbor Discovery Protocol) et lui parle en direct sur le réseau local.
                 AdvOnLink on; # d:on
 
-                AdvAutonomous on; # Permet aux clients de générer leur IP (SLAAC)
+                # AdvAutonomous on; # Permet aux clients de générer leur IP (SLAAC)
                 # Désactive SLAAC (sinon le client aura une IP SLAAC + une IP DHCPv6)
                 AdvAutonomous off;
         };
