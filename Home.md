@@ -161,10 +161,17 @@ dns.ipv10.net has IPv6 address 2607:5300:60:9389:15:2:a:1000
 
 At home for test zones DNS reverse IPv6 "`c.f.ip6.arpa`" (ULA) and "`c.e.f.ip6.arpa`" (SLA) ; Parent Zone Delegation to Child-zones.. 
 
-```
+```bash
 ⛔🔜 root@hst-fr:~ # host dns.🇫🇷.◕‿◕.st
-dns.xn--j77hya.xn--hwgz2tba.st has address 109.210.49.186
-dns.xn--j77hya.xn--hwgz2tba.st has IPv6 address 2a01:cb1d:6aa:b400:1ab3::1
+dns.xn--j77hya.xn--hwgz2tba.st has address 90.116.202.16
+dns.xn--j77hya.xn--hwgz2tba.st has IPv6 address 2a01:cb1d:836:8700:1ab3::1
+```
+
+```bash
+⛔🔜 root@hst-fr:~ # dig -x 2607:5300:60:9389:15:1:0:1 @dns.google +short
+☕.🟨.srv.🇨🇦.◕‿◕.st.
+⛔🔜 root@hst-fr:~ # dig -x fc00:5300:60:9389:15:1:0:1 @dns.fr.xn--hwgz2tba.st +short
+☕.🟨.srv.🇨🇦.◕‿◕.st.
 ```
 
 🌐 [¿How to? 'Or' ¿What to do? ](https://howto.zw3b.fr/), [OS GNU/Linux](https://howto.zw3b.fr/linux/), [Servers](https://howto.zw3b.fr/linux/serveurs/), [🇫🇷 BIND9 Masters and Slaves Configuration](https://howto.zw3b.fr/linux/serveurs/configuration-bind9-master-and-slaves)  ([Translate Page](https://howto-zw3b-fr.translate.goog/linux/serveurs/configuration-bind9-master-and-slaves?t=dark&_x_tr_sl=fr&_x_tr_tl=en&_x_tr_hl=auto))
