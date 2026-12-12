@@ -162,6 +162,7 @@ interface vlan0 {
 net.ipv6.conf.net0.forwarding = 1
 net.ipv6.conf.net0.autoconf = 0
 net.ipv6.conf.net0.accept_redirects = 1
+net.ipv6.conf.net0.accept_dad = 0
 net.ipv6.conf.net0.accept_ra = 2
 net.ipv6.conf.net0.proxy_ndp = 0
 net.ipv6.conf.net0.accept_source_route = 0
@@ -169,8 +170,9 @@ net.ipv6.conf.net0.accept_source_route = 0
 net.ipv6.conf.vlan0.forwarding = 1
 net.ipv6.conf.vlan0.autoconf = 0
 net.ipv6.conf.vlan0.accept_redirects = 1
+net.ipv6.conf.vlan0.accept_dad = 0
 net.ipv6.conf.vlan0.accept_ra = 2
-net.ipv6.conf.vlan0.proxy_ndp = 0
+net.ipv6.conf.vlan0.proxy_ndp = 1
 net.ipv6.conf.vlan0.accept_source_route = 0
 ```
 
