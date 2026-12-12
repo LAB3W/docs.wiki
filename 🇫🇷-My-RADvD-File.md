@@ -111,7 +111,7 @@ interface srvbr0 {
 
                 # (Client Isolation / Réseaux publics)
                 # Réseaux NBMA (Non-Broadcast Multiple Access) 
-                AdvOnLink off; # d:on
+                # AdvOnLink off; # d:on
                 # Le client ajoute automatiquement une route directe vers ce sous-réseau dans sa table de routage. 
                 # S'il veut joindre une autre machine du même préfixe (par exemple 2001:db8:1234:1::50), 
                 # il résout directement son adresse MAC via le protocole NDP (Neighbor Discovery Protocol) et lui parle en direct sur le réseau local.
