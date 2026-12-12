@@ -16,8 +16,8 @@ Elle se trouve dans le réseau "`XX:1800::/70`" suivant :
 > 🇪🇺 It is located in the following network "`XX:1800::/70`":
 
 ```
-IPv6 GUA Network : 2a01:cb1d:6aa:b400:1800::/70
-IPv6 GUA Network range : 2a01:cb1d:6aa:b400:1800:0000:0000:0000-2a01:cb1d:6aa:b400:1bff:ffff:ffff:ffff
+IPv6 GUA Network : 2a01:cb1d:836:8700:1800::/70
+IPv6 GUA Network range : 2a01:cb1d:836:8700:1800:0000:0000:0000-2a01:cb1d:836:8700:1bff:ffff:ffff:ffff
 ```
 
 🌐 [Visualisez et créez la carte de votre réseau avec le calculateur de sous-réseaux IPv4/IPv6 de GestióIP](http://www.gestioip.net/cgi-bin/subnet_calculator.cgi).
