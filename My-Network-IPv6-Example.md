@@ -170,6 +170,8 @@ Configure "`accept_ra` on `2`" if you want forwarding between network interfaces
 
 Configure "`proxy_ndp` on `1`" if you want to send packets from a network interface to NDP such as ICMPv6 packets of `133` (Router Solicitation), `134` (Router Advertisement), `135` (Neighbor Solicitation), `136` (Neighbor Advertisement), `137` (Redirect Message) etc.
 
+[🇫🇷 My RADvD File](https://github.com/LAB3W/docs/wiki/%F0%9F%87%AB%F0%9F%87%B7-My-RADvD-File) Router Advertisement Daemon (Periodic advertisements (RA), Response to solicitations (RS), Automatic configuration).
+
 > [!NOTE]
 > Redirect (R): `137`
 > Could be used by routers to send hosts a better first hop router for a destination (from a link-local address to the source address of the packet that triggered the redirect).
