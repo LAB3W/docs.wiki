@@ -14,14 +14,50 @@ It operates primarily on Linux (and partially on BSD) using the Neighbor Discove
 interface vlan0 {
         IgnoreIfMissing on;
 
+        # Active l'envoi périodique des annonces de routeur (RA)
+        AdvSendAdvert on;
+
         # Indique aux clients de demander une adresse IP à un serveur DHCPv6
         AdvManagedFlag on;
 
         # Souvent activé en complément pour les autres options (DNS, NTP, etc.)
         AdvOtherConfigFlag on;
 
-        # Active l'envoi périodique des annonces de routeur (RA)
-        AdvSendAdvert on;
+        # AdvSourceLLAddress on; radvd inclut l'adresse MAC de l'interface du routeur dans l'annonce (RA). 
+        # Les clients peuvent donc contacter le routeur immédiatement sans faire de requête NDP (Neighbor Solicitation) préalable.
+        AdvSourceLLAddress on; # d:on
+
+        # AdvSourceLLAddress off; Vous forcez radvd à ne pas envoyer cette adresse MAC 
+        # (utile uniquement sur les interfaces sans adresse MAC comme des tunnels, ou pour certains scénarios VRRP).
+        # AdvSourceLLAddress off; # d:on
+
+        # UnicastOnly off; Le routeur diffuse périodiquement ses annonces en multicast (vers l'adresse ff02::1, tous les nœuds du lien) 
+        # et répond également en multicast aux requêtes Router Solicitation (RS) des clients qui viennent de se connecter. 
+        # C'est le mode normal sur Ethernet et Wi-Fi.
+
+        # UnicastOnly on; : Le routeur désactive complètement les annonces périodiques 
+        # et ne répond qu'en unicast (directement à l'adresse du demandeur) lorsqu'un client lui envoie explicitement un message Router Solicitation (RS)
+        # UnicastOnly off; # d:off
+
+        # Désactive les annonces périodiques multicast (ff02::1).
+        # Le routeur répond uniquement en unicast lorsqu'un client envoie un Router Solicitation (RS).
+        UnicastOnly on;
+
+        # Les réponses aux sollicitations (RS) d'un client qui vient de se connecter
+        # sont envoyées en unicast uniquement à ce client (comportement par défaut)
+        AdvRASolicitedUnicast on; # d:on
+
+        # Optionnel : restreint les réponses unicast uniquement aux clients listés ci-dessous
+        # (si ce bloc est omis, le routeur répondra à n'importe quel client qui le sollicite)
+        clients
+        {
+                # srv%gatebr0
+                fe80::21b:21ff:febc:c70e;
+                # srv%vmbr0
+                fe80::a8c4:abff:fea0:393b;
+                # srv%vmbr1
+                fe80::14f3:3eff:fe8c:f93;
+        };
 
         # Intervalles d'envoi en secondes (min et max)
         # MinRtrAdvInterval 30; # d:30
@@ -30,14 +66,6 @@ interface vlan0 {
         # Intervalles courts pour réagir rapidement en cas de changement de préfixe
         MinRtrAdvInterval 15;
         MaxRtrAdvInterval 60;
-        
-        AdvSourceLLAddress off; # d:on
-
-        UnicastOnly off; # d:off
-
-#       DeprecatePrefix on; # d:off
-        
-        AdvRASolicitedUnicast on; # d:on
 
         # Indique à radvd de détecter automatiquement le préfixe /64 attribué à net0
         prefix ::/64
@@ -53,7 +81,7 @@ interface vlan0 {
                 AdvValidLifetime 3600;     # 1 heure
 
                 # Envoie immédiatement une annonce avec durée de vie = 0 lors d'un changement
-                DeprecatePrefix on;
+                DeprecatePrefix on; # d:off
         };
 
         # Annonce également un serveur DNS dynamique (:: prend l'IPv6 de vlan0)
